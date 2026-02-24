@@ -1,0 +1,39 @@
+Rever a questÕ DOS DADOS DA TAbela
+
+METER TEXTO CORRIDO
+
+POPULATION MAIS SIMPLES
+
+MOSTRAR O QUE ESTA EM FALTA NA CIENCIA
+
+SIMPLIFICAR TABELA
+
+DIVIDIR TABELA EM SECÇOES EM TEXTO CORRIDO
+
+RESEARCH QUESTION TEM QUE SER MAIS
+
+GANT CHART MAIS DETALHADO
+
+PROBLEM STATEMENT REPETIDO
+
+capitulo 3 e 4 repetidos
+
+ter cuidado com dados poison
+
+criar pipeline para testar com creditos google
+
+definir jogos/campeonatos que vao ser utilizados
+
+começar a trabalhar
+
+o codigo não é importante, rever as perguntas, metodologia de como vou responder as perguntas
+
+tese nao é o codigo, testes utilizados
+
+comparar uso com LLMs e sem LLMs
+
+Comparar diferentes implementações 
+
+nunca vou ter resultados espetaculares, 
+
+ver API GPT, 

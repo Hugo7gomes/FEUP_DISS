@@ -1,0 +1,12 @@
+Approach:
+
+Classification problem with 3 possible outcomes (W/D/L)
+Prediction target: Result of the Home team
+
+Datasets
+
+First: 
+Default dataset with purely statistical data
+
+Second:
+Default dataset with statistical data and an extra column with a critical analysis with 3 possible outcomes (HomeTeamWin/HomeTeamLose/Draw), according to paper 10 in included 

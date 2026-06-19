@@ -1,0 +1,16 @@
+Que tipo de NN utilizar 
+passar primeiro o texto por um LLM, para depois passar a NN
+Pegar no email da autorização e colocar no site da tese
+
+Statistical Poisson Neural Network - NN a usar para o modelo
+
+discutir com CHATGPT o porque de usar cada biblioteca e o porque de cada rede
+
+
+atualizar estado da arte, adicionar NLProcessing e separar os dois e ver o que existe na interseção
+
+
+-----------Paper Importante na area --------------------
+
+“Modelling Association Football Scores” by Mark J. Dixon and Stuart G. Coles (1997)
+

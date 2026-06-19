@@ -1,0 +1,84 @@
+Perceber melhor forma de uniformizar os dados por causa de perceber qual das equipas jogou em casa nos ultimos jogos
+
+
+Exemplo de como dar os dados à NN:
+For each previous match:
+[
+  goals_for,
+  goals_against,
+  goal_difference,
+  result,              # win/draw/loss or points: 3/1/0
+  was_home,
+  opponent_rating,  # classificação da equipa naquele momento
+  days_since_match,
+  competition_strength
+]
+
+deviamos agrupar os jogos no modelo, arranjar uma forma de os separar de forma eficiente
+
+Experimentar adicionar colunas com medias de golos/XGoals por jogo
+
+Ver como cartoes vermelhos podem influenciar o jogo
+Numero de remates
+% posse de bola
+Opponent Strength
+Ver como funciona ELO e se podera afetar a forma como a tabela ficaria 
+
+POSSIVEL USAR
+
+goals_for
+goals_against
+goal_difference
+points
+was_home
+opponent_rating
+rating_difference_at_time
+days_since_match
+xg_for
+xg_against
+red_cards_for
+red_cards_against
+
+home_team_rating
+away_team_rating
+rating_difference
+home_advantage
+rest_days_home
+rest_days_away
+travel_distance, if available
+competition
+season phase
+injury/suspension features, if available
+
+
+Possivelmente usar isto
+home_seq = last N games of home team
+away_seq = last N games of away team
+
+home_embedding = SequenceEncoder(home_seq)
+away_embedding = SequenceEncoder(away_seq)
+
+features = [
+  home_embedding,
+  away_embedding,
+  home_embedding - away_embedding,
+  static_match_features
+]
+
+prediction = MLP(features)
+
+
+N = 10 previous matches
+per-match features = 8 to 12
+model = GRU or fixed-slot MLP baseline
+target = home goals and away goals
+loss = Poisson or negative log likelihood
+
+Criar uma forma de tentar avaliar os resultados das previsões
+Começar com os ultimos 5 jogos e experimentar alterar 
+
+
+Quando adicionar LLMs adicionar coisas como moral da equipa
+
+
+

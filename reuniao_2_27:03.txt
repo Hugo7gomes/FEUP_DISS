@@ -1,0 +1,17 @@
+ver no estado da arte se ha alguem a fazer o resultado do jogo com o 11 inicial
+
+https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1705198/full
+
+
+passar o llm pelsd noticias e incrementar ao modelo base
+llm extrair em numero a confiança
+irrelevante o quao bom é o modelo base, o objetivo é ver se melhors ou nao
+
+https://www.sciencedirect.com/science/article/abs/pii/S0169207021001084#:~:text=We%20performed%20a%20comprehensive%20set%20of%20experiments,profitable%20strategies%20based%20on%20machine%20learning%20algorithms.
+
+pytorch para fazer LLM 
+
+
+procurar na net projetos que usem NN
+
+https://colab.research.google.com/ usar creditos para correr a NN

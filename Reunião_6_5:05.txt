@@ -1,0 +1,2 @@
+situation update
+base de dados terminada e começar modelos

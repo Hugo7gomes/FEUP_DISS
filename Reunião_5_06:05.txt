@@ -1,0 +1,43 @@
+Discussão sobre adiar defesa da tese para setembro
+
+
+We ask for your attention to the tasks below, which must be completed by **May 8th**. We need a timely completion to move your process forward. Otherwise, we can not guarantee your defense this semester. For both tasks, you should validate the information with your supervisors.
+1) Report the current status of the work:
+
+- access the “Report Progress” form available at
+- If you are completing your dissertation this semester, select “On-time”.
+
+- If you wish to apply for a postponement epoch, make sure to check the conditions available at https://fe.up.pt/meic/dissertations/2526/info/process/postponement/.
+- When in doubt, select “On-time” for now. Later, you can make another progress report.
+2) At SIGARRA, update/confirm the information relating to your dissertation by:
+
+- accessing, in your personal page, your M.EIC data page (the “looking glass”)
+- access the “Project/Dissertation/Thesis”/”Projetos/Dissertações/Teses” option
+- there, select “Project Details”/”Detalhes do Projeto”
+- lastly, select “Alterar Dados”
+
+There, you must fill in all the following fields (even if SIGARRA presents some as optional):
+
+- Final Title
+- English Title, if the Final Title is in Portuguese
+- Language
+- Scientific area
+- Keywords
+
+Note that, without these details, you will not be able to submit your dissertation documents.
+
+You can find important information regarding the dissertation process at https://fe.up.pt/meic/dissertations/2526/info. If you have any questions, contact us through https://fe.up.pt/meic/tkt/open.php.
+
+Best regards,
+
+Alexandre Valle
+Daniel Mendes
+
+
+
+Pedir ao gemini para fazer schema do json para ajudar a passar o ficheiro 
+
+
+falar com o llm para dizer qual a metrica pela qual vamoa avaliar
+
+perceber qual tipo de NN usar e saber que redes existem e explorar vantagens e desvantageens

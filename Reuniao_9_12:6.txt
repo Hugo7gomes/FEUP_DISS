@@ -1,0 +1,5 @@
+Discutir como testar os resultados tendo em conta que a epoca ja acabou
+
+nao passar o nome das equipas, pois pode influenciar o resultado
+
+ameaças de validação

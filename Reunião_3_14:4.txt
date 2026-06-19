@@ -1,0 +1,15 @@
+Reunião 14/4
+
+fazer o modelo base
+
+adicionar um valor de confiança atraves de llm e dar isso á NN
+
+fazer um terceiro modelo com o LLM em que lhe dou apenas oa dados e lhe peço para simplesmente me dizer o resultado
+
+mandar mensagem ao professor de PDIS 
+
+falar com o CHATGPT sobre quL O MELHOR MODELO para utilizar e quais sao os melhores dados para utilizar
+
+pedir ao codex para por o dataset em sqlite e pedir normalizar o dataset
+
+ordenar por data e pedir os ultimos 5 jogos

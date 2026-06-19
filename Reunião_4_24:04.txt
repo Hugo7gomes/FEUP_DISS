@@ -1,0 +1,23 @@
+estatisticas, llm pelo meio com features, outro llm resultado
+
+STATS -> MOD -> RES
+
+STATS -> LLM -> FEATS -> MOD -> RES
+
+STATS -> LLM -> FEATS + STATS -> MOD -> RES
+
+STATS -> LLM -> RES
+
+STATS + NEWS-> LLM -> RES
+
+STATS + NEWS -> LLM -> FEATS + STATS -> MOD -> RES
+
+Testar 
+
+https://iaedu.pt/pt  chatGPT 4o
+
+mostrar que com este gratuito quais sao os 2 modelos com meelhor performance
+
+STATS + NEWS -> LLM -> FEATS + STATS -> MOD -> RES
+
+Se este for o melhor, comparar qual o desempenho se tirar as news fora

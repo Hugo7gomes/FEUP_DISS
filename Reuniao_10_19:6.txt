@@ -1,0 +1,2 @@
+discussao sobre quais os proximos passos
+base de dados 100% implementada e modelo inicial praticamente acabado

@@ -1,0 +1,12 @@
+1 experiencia- perguntar diretamente ao llm o que é que ele consegue prever atraves de noticias (dados llm)
+2 experiencia- feature normais + resultados do llm
+3 experiencia- dadas as noticias qual achas que é o resultado
+4 experiencia- tentar usar algo com sentiment analysis
+
+analisar cada experiencia isoladamente
+
+tese dia 17/07 ver 
+
+poetry python/uv python
+
+agosto 

@@ -7,3 +7,10 @@ https://www.zerozero.pt/api/v1/getPredictorEditionInfo/AppKey/7k9p2m4x8q3v6n1r5t
 detalhes de cada jogo:
 
 getPredictorMatchInfo/AppKey/{self.app_key}/MatchID/{match_id}
+
+
+https://www.zerozero.pt/api/v1/getPredictorMatchNews/AppKey/7k9p2m4x8q3v6n1r5t0y9z2w7b8c4f6d/MatchID/{match_id}
+
+
+api key do gpt: https://chat.iaedu.pt/pt/chat/lite/cmk4blgt38pdygr01jh0x6ntc/elrM95-2y7ZImeBYGwSig
+

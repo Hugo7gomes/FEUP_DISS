@@ -1,0 +1,32 @@
+resumo de trabalho: 
+começar o modelo utilizando llm's
+exemplo de request para api do gpt
+
+const endpoint = "https://api.iaedu.pt/agent-chat//api/v1/agent/cmor5objoex9gfp01vm7p95jh/stream";
+
+const formData = new FormData();
+
+// Required Fields
+formData.append("channel_id", "cms3eaqnl2brmke01e53rd06y");
+formData.append("thread_id", "6zEaTSc8j_V12Ue3PHcKM");
+formData.append("user_info", "{}"); // Mandatory field, where you can enter user information
+formData.append("message", "What is the value of X?");
+
+// Optionally you can add these fields:
+// user_id: string
+// user_context: string object with any key-value pairs
+// image: File
+// Check documentation for more examples.
+
+const response = await fetch(endpoint, {
+  method: "POST",
+  headers: {
+    "Content-Type": "multipart/form-data",
+    'x-api-key': "[REDACTED]",
+  },
+  body: formData,
+});
+
+
+pensar qual a melhor forma de integrar isto no codigo
+usar qual modelo?

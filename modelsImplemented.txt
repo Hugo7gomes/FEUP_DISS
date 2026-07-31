@@ -1,0 +1,15 @@
+NEWS -> LLM -> RES + STATS -> MOD -> RES ✔️
+
+LLM -> STATS -> RES 
+
+STATS -> MOD -> RES
+
+STATS -> LLM -> FEATS -> MOD -> RES
+
+STATS -> LLM -> FEATS + STATS -> MOD -> RES
+
+STATS -> LLM -> RES
+
+STATS + NEWS-> LLM -> RES
+
+STATS + NEWS -> LLM -> FEATS + STATS -> MOD -> RES

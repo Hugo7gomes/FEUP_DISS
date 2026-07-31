@@ -1,0 +1,15 @@
+pedir ao llm qual a opiniao em relação a confiança da equipa
+
+
+passar 5 jogos da equipa
+numerro de jogos que ja jogaram, numero de golos marcados e sofridos
+passar 5 jogos entre as equipas e passar jogs entre as 2 equipas
+
+passar na mesma os dados estatisticos + noticias, pedir ao llm mais dados como confiança, cansaço da equipa
+
+testra se o llm por si so, é melhor quw um NN
+
+Baseline
+baseline + dados llm news
+llm + dados estatisticos = resultado
+llm + news + dados estatisticos = resultado 

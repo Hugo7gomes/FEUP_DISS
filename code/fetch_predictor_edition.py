@@ -62,19 +62,23 @@ def save_json_atomic(data: object, output_path: Path) -> None:
 
 
 def edition_filename(data: object, edition_id: int) -> str:
-    """Build a safe filename from data.edition.name_edition."""
+    """Build a standardized filename using the season in the edition name."""
     try:
         name = data["data"]["edition"]["name_edition"]  # type: ignore[index]
     except (KeyError, TypeError):
         name = None
 
-    if not isinstance(name, str) or not name.strip():
-        name = f"predictor_edition_{edition_id}"
+    if isinstance(name, str):
+        season_match = re.search(
+            r"\b((?:19|20)\d{2})\s*[/_-]\s*((?:19|20)?\d{2})\b",
+            name,
+        )
+        if season_match:
+            start_year, end_year = season_match.groups()
+            return f"Liga Portugal Betclic {start_year}-{end_year[-2:]}.json"
 
-    # Slashes and other reserved filename characters cannot be used literally.
-    safe_name = re.sub(r'[\\/:*?"<>|]+', "-", name.strip())
-    safe_name = re.sub(r"\s+", " ", safe_name).strip(" .-")
-    return f"{safe_name or f'predictor_edition_{edition_id}'}.json"
+    # Keep an identifiable fallback if the API response has no recognizable season.
+    return f"Liga Portugal Betclic edition-{edition_id}.json"
 
 
 def parse_args() -> argparse.Namespace:

@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.5,
+  "away_availability": 0.5,
+  "home_morale": 0.8,
+  "away_morale": 0.7,
+  "home_tactical_outlook": 0.9,
+  "away_tactical_outlook": 0.8,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.8,
+  "news_balance": 0.6,
+  "evidence_strength": 0.9,
+  "article_count": 7,
+  "has_prematch_news": 1,
+  "summary": "Benfica confident at home, all players available, high morale, tactical advantage. Braga motivated for third place, lineup largely certain, no fatigue concerns."
+}

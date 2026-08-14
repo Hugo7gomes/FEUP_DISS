@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.5,
+  "away_availability": 0.5,
+  "home_morale": 0.3,
+  "away_morale": 0.4,
+  "home_tactical_outlook": 0.2,
+  "away_tactical_outlook": 0.3,
+  "home_fatigue": 0.1,
+  "away_fatigue": 0.2,
+  "lineup_certainty": 0.6,
+  "news_balance": 0.0,
+  "evidence_strength": 0.4,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Casa Pia AC faces GD Chaves in a crucial match; both sides need points to avoid relegation. The game is highlighted by the presence of experienced referees and VAR officials, with Nuno Almeida and João Pinheiro scheduled to officiate upcoming fixtures."
+}

@@ -1,0 +1,16 @@
+{
+  "home_availability": 1.0,
+  "away_availability": -1.0,
+  "home_morale": 1.0,
+  "away_morale": -1.0,
+  "home_tactical_outlook": 0.5,
+  "away_tactical_outlook": -0.5,
+  "home_fatigue": 0.5,
+  "away_fatigue": -0.5,
+  "lineup_certainty": 0.8,
+  "news_balance": 0.8,
+  "evidence_strength": 0.9,
+  "article_count": 5,
+  "has_prematch_news": 1,
+  "summary": "Braga has played three games, unbeaten, with rhythm and a known lineup. Amadora is new, with many changes and a new coach, likely less prepared and fatigued."
+}

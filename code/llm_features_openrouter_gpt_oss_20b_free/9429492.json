@@ -1,0 +1,16 @@
+{
+  "home_availability": 1.0,
+  "away_availability": 1.0,
+  "home_morale": 1.0,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 1.0,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.5,
+  "news_balance": 1.0,
+  "evidence_strength": 1.0,
+  "article_count": 6,
+  "has_prematch_news": 1,
+  "summary": "Sporting confident, new signings ready, key players fit; Famalicão shows talent but no injury concerns. No fatigue or lineup doubts for Sporting beyond midfield competition."
+}

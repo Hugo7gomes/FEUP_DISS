@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.3,
+  "away_availability": 0.4,
+  "home_morale": -0.5,
+  "away_morale": 0.3,
+  "home_tactical_outlook": -0.4,
+  "away_tactical_outlook": 0.4,
+  "home_fatigue": 0.3,
+  "away_fatigue": -0.2,
+  "lineup_certainty": 0.6,
+  "news_balance": 0.5,
+  "evidence_strength": 0.6,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Amadora on five-game winless run, Benfica recent loss but still strong; lineup uncertainty for Benfica with Musa and Carreras; evidence leans toward Benfica."
+}

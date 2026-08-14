@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.5,
+  "away_availability": -0.7,
+  "home_morale": -0.4,
+  "away_morale": -0.6,
+  "home_tactical_outlook": 0.3,
+  "away_tactical_outlook": -0.4,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.5,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.0,
+  "evidence_strength": 0.7,
+  "article_count": 4,
+  "has_prematch_news": 1,
+  "summary": "Moreirense faces illness, missing key players, and recent loss; Estoril has recent defeats but better home record. Both teams show low morale and uncertain lineups."
+}

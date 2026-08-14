@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.5,
+  "away_morale": -0.5,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.5,
+  "evidence_strength": 0.6,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Rio Ave shows improved morale after recent wins; Est. Amadora in slump with recent defeats and key player absence."
+}

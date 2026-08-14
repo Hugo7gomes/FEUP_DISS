@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.0,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": -1.0,
+  "away_fatigue": 1.0,
+  "lineup_certainty": 0.5,
+  "news_balance": 0.5,
+  "evidence_strength": 0.6,
+  "article_count": 5,
+  "has_prematch_news": 1,
+  "summary": "Porto faces fatigue from a tight schedule; key players João Mário and Francisco Conceição doubtful. Famalicão has recent stability but no major injuries. Tactical plans appear similar for both sides."
+}

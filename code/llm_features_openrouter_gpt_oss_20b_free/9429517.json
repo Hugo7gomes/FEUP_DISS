@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.8,
+  "away_morale": 0.2,
+  "home_tactical_outlook": -0.7,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": -1.0,
+  "evidence_strength": 0.3,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "GD Chaves in poor form, no win 9 games, low morale, negative tactical outlook. Boavista recent win, no loss 2 games, better morale, neutral tactics. No lineup info."
+}

@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.5,
+  "away_morale": 0.5,
+  "home_tactical_outlook": -0.3,
+  "away_tactical_outlook": 0.3,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.2,
+  "evidence_strength": 0.6,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Vitória SC faces a managerial change and morale dip after Moreno’s exit, while Gil Vicente enjoys a strong start and confidence from a 5-0 win. No lineup details available."
+}

@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.2,
+  "away_morale": -0.2,
+  "home_tactical_outlook": 0.1,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.5,
+  "news_balance": 0.1,
+  "evidence_strength": 0.6,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Est. Amadora shows slight morale boost and stable lineup; Vitória SC faces recent Conference League exit, slight morale dip. Tactical plans modestly favor home. No fatigue concerns noted."
+}

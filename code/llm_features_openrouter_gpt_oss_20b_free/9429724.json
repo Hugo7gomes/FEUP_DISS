@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.3,
+  "away_availability": -0.2,
+  "home_morale": 0.5,
+  "away_morale": 0.4,
+  "home_tactical_outlook": 0.4,
+  "away_tactical_outlook": 0.3,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.6,
+  "news_balance": 0.1,
+  "evidence_strength": 0.7,
+  "article_count": 5,
+  "has_prematch_news": 1,
+  "summary": "Sporting faces key injuries but recent strong form; Estoril confident under Seabra, missing Mateus Fernandes; both sides have tactical plans, moderate fatigue."
+}

@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.0,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.5,
+  "news_balance": 0.2,
+  "evidence_strength": 0.6,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Moreirense has home advantage and solid defense but recent goal drought; Rio Ave shows improved form with new signings and motivation. Minor absences noted; no fatigue or injury crisis reported."
+}

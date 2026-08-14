@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.5,
+  "away_morale": 0.2,
+  "home_tactical_outlook": -0.3,
+  "away_tactical_outlook": 0.2,
+  "home_fatigue": 0.5,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.6,
+  "news_balance": -0.5,
+  "evidence_strength": 0.7,
+  "article_count": 4,
+  "has_prematch_news": 1,
+  "summary": "Braga faces recent losses, nine goals conceded, injuries to Marín and Bruma, coach Artur Jorge uncertain. Farense has fewer goals conceded, missing Rui Costa, but overall morale slightly better."
+}

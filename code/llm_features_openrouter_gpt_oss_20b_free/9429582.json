@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.2,
+  "away_availability": -0.3,
+  "home_morale": 0.3,
+  "away_morale": -0.5,
+  "home_tactical_outlook": 0.4,
+  "away_tactical_outlook": -0.2,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.8,
+  "news_balance": 0.3,
+  "evidence_strength": 1.0,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Moreirense keeps core lineup, Boavista faces suspensions and injuries. Boavista’s week marred by wage disputes, affecting morale. Home side shows stronger tactical setup and recent clean sheet record."
+}

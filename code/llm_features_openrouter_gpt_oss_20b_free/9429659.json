@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.7,
+  "away_availability": 0.7,
+  "home_morale": 0.3,
+  "away_morale": 0.6,
+  "home_tactical_outlook": 0.2,
+  "away_tactical_outlook": 0.4,
+  "home_fatigue": 0.2,
+  "away_fatigue": -0.3,
+  "lineup_certainty": 0.3,
+  "news_balance": 0.5,
+  "evidence_strength": 0.6,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Rio Ave missing seven players, including key defenders, reducing availability. Away squad fully fit. Rio Ave’s recent form shows defensive solidity but limited attack. Arouca enjoys strong lineup and rest advantage."
+}

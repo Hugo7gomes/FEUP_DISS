@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.5,
+  "away_morale": 0.8,
+  "home_tactical_outlook": 0.3,
+  "away_tactical_outlook": 0.9,
+  "home_fatigue": 0.2,
+  "away_fatigue": -0.3,
+  "lineup_certainty": 0.7,
+  "news_balance": 0.6,
+  "evidence_strength": 0.7,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Estoril motivated for survival, Sporting chasing record, lineup tweaks, high morale for both, Sporting better rested."
+}

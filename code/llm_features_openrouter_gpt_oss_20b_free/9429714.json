@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.6,
+  "away_availability": 0.6,
+  "home_morale": -0.4,
+  "away_morale": 0.0,
+  "home_tactical_outlook": -0.5,
+  "away_tactical_outlook": 0.3,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.5,
+  "news_balance": 1.0,
+  "evidence_strength": 0.7,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Boavista missing several key players and salary issues noted; Porto has full squad and no reported concerns."
+}

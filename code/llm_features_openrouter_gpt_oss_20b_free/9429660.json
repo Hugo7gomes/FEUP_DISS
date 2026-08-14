@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.5,
+  "away_availability": -0.5,
+  "home_morale": 0.5,
+  "away_morale": 0.3,
+  "home_tactical_outlook": 0.2,
+  "away_tactical_outlook": 0.1,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.3,
+  "news_balance": 0.2,
+  "evidence_strength": 0.6,
+  "article_count": 5,
+  "has_prematch_news": 1,
+  "summary": "Vitória SC has two consecutive wins but Villanueva and Arcanjo injured; Sporting faces injuries to Coates and St. Juste, affecting lineup certainty."
+}

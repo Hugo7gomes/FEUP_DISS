@@ -1,0 +1,16 @@
+{
+  "home_availability": 1.0,
+  "away_availability": 1.0,
+  "home_morale": 1.0,
+  "away_morale": -0.5,
+  "home_tactical_outlook": 1.0,
+  "away_tactical_outlook": -0.3,
+  "home_fatigue": -0.5,
+  "away_fatigue": 0.3,
+  "lineup_certainty": 1.0,
+  "news_balance": 0.5,
+  "evidence_strength": 0.8,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Sporting confident, well rested, high lineup certainty; Portimonense uncertain, lower morale, possible fatigue, rotation risk. Home advantage highlighted in articles."
+}

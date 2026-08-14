@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": -0.2,
+  "home_morale": 0.2,
+  "away_morale": 0.3,
+  "home_tactical_outlook": 0.3,
+  "away_tactical_outlook": 0.4,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.2,
+  "lineup_certainty": 0.5,
+  "news_balance": 0.3,
+  "evidence_strength": 0.6,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Coates and Pote miss Sporting; Est. Amadora confident; Sporting managing suspensions; both sides preparing for key fixtures."
+}

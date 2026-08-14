@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.0,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.0,
+  "evidence_strength": 0.7,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Portimonense has not won at home in 7 games, conceding 10 goals in last 3 home matches; Moreirense has not won away in 4 games, losing 5 of last 6 away fixtures."
+}

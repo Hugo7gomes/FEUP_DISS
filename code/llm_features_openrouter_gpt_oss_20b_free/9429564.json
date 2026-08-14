@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.3,
+  "away_availability": -0.3,
+  "home_morale": 0.2,
+  "away_morale": 0.1,
+  "home_tactical_outlook": 0.1,
+  "away_tactical_outlook": 0.1,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.6,
+  "news_balance": 0.0,
+  "evidence_strength": 0.6,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Rio Ave missing Joca and Boateng; Moreirense absent Dinis Pinto, Alhassane Sylla, Rafael Santos. Both teams have recent wins, but Rio Ave’s attack is weak. No fatigue info."
+}

@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.5,
+  "away_morale": 0.3,
+  "home_tactical_outlook": -0.4,
+  "away_tactical_outlook": 0.1,
+  "home_fatigue": 0.5,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.6,
+  "news_balance": -0.2,
+  "evidence_strength": 0.6,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Vizela in poor form with 9 games winless, 3 straight losses, 14 goals conceded. VSC has only one loss in last 10, motivated after recent defeat. Matheus Pereira absent for VSC; minor lineup changes for Vizela."
+}

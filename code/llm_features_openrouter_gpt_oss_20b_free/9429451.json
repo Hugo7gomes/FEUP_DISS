@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.8,
+  "away_availability": 0.8,
+  "home_morale": 0.5,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 0.5,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.8,
+  "news_balance": 0.2,
+  "evidence_strength": 0.7,
+  "article_count": 7,
+  "has_prematch_news": 1,
+  "summary": "Porto missing Gonçalo Borges, Moreirense unchanged. Porto confident, tactical compactness; Moreirense double pivot. No fatigue or injury reports for key players."
+}

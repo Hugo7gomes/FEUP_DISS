@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.5,
+  "away_availability": 0.3,
+  "home_morale": -0.4,
+  "away_morale": 0.4,
+  "home_tactical_outlook": -0.3,
+  "away_tactical_outlook": 0.2,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.2,
+  "news_balance": -0.2,
+  "evidence_strength": 0.6,
+  "article_count": 6,
+  "has_prematch_news": 1,
+  "summary": "Gil Vicente in poor form, 6 games winless, new interim coach, low morale and tactical uncertainty. Sporting faces injuries/suspensions but strong recent form and higher morale."
+}

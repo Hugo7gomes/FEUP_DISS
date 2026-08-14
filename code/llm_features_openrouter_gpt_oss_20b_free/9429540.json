@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.5,
+  "away_morale": 0.5,
+  "home_tactical_outlook": -0.3,
+  "away_tactical_outlook": 0.3,
+  "home_fatigue": 0.2,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.5,
+  "evidence_strength": 0.6,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Braga faces recent negative results and defensive concerns; Boavista maintains a positive streak and confidence. No major injuries reported for either side. Braga shows slight fatigue from Champions League clash. Evidence leans toward Boavista."
+}

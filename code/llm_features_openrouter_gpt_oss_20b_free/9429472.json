@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.5,
+  "away_morale": 0.5,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": 1.0,
+  "evidence_strength": 0.2,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Portimonense suffered a 5-0 loss, dampening morale; Boavista won 3-2, boosting morale. No specific injury or tactical info available. No lineup certainty reported."
+}

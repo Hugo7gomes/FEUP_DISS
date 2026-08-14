@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.5,
+  "away_availability": -0.3,
+  "home_morale": -0.7,
+  "away_morale": 0.8,
+  "home_tactical_outlook": -0.4,
+  "away_tactical_outlook": 0.6,
+  "home_fatigue": 0.2,
+  "away_fatigue": -0.1,
+  "lineup_certainty": 0.4,
+  "news_balance": 1.0,
+  "evidence_strength": 1.0,
+  "article_count": 7,
+  "has_prematch_news": 1,
+  "summary": "GD Chaves lack recent wins, key players absent, low morale. Sporting strong form, 6 wins, few absences, high confidence. Both teams have lineup uncertainties, but Sporting favoured."
+}

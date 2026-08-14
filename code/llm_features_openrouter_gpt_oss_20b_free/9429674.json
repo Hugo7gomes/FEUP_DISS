@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 1.0,
+  "away_morale": -1.0,
+  "home_tactical_outlook": 0.5,
+  "away_tactical_outlook": -0.5,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": 1.0,
+  "evidence_strength": 0.8,
+  "article_count": 4,
+  "has_prematch_news": 1,
+  "summary": "Arouca unbeaten, 8 goals in last 3 games; Gil Vicente winless in 6 matches, defensive concerns. No injury or fatigue reports. Evidence strongly favors Arouca."
+}

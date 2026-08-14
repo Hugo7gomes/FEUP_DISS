@@ -1,0 +1,16 @@
+{
+  "home_availability": 1.0,
+  "away_availability": 1.0,
+  "home_morale": 0.8,
+  "away_morale": -0.6,
+  "home_tactical_outlook": 0.7,
+  "away_tactical_outlook": -0.5,
+  "home_fatigue": -0.8,
+  "away_fatigue": 0.2,
+  "lineup_certainty": 0.8,
+  "news_balance": 1.0,
+  "evidence_strength": 1.0,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "FC Porto has recent win, strong defense, few injuries, positive morale. Estoril faces seven-game winless streak, key injuries, negative morale, defensive issues. Home advantage confirmed."
+}

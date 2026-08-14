@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.25,
+  "away_availability": 0.0,
+  "home_morale": -0.65,
+  "away_morale": -0.45,
+  "home_tactical_outlook": 0.05,
+  "away_tactical_outlook": -0.25,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.15,
+  "lineup_certainty": 0.2,
+  "news_balance": -0.05,
+  "evidence_strength": 0.65,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Estoril have three straight defeats, 13 conceded, but scored every match and miss Mangala. Vizela have three losses in five, poor defence, all away defeats, and cite a difficult calendar."
+}

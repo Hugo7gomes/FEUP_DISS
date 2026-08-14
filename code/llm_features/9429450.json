@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.2,
+  "away_availability": -0.45,
+  "home_morale": 0.15,
+  "away_morale": -0.15,
+  "home_tactical_outlook": 0.15,
+  "away_tactical_outlook": 0.05,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.1,
+  "lineup_certainty": 0.55,
+  "news_balance": 0.05,
+  "evidence_strength": 0.68,
+  "article_count": 5,
+  "has_prematch_news": 1,
+  "summary": "Moreirense has Pedro Aparício unavailable but expects lineup continuity. FC Porto miss Pepe, Veron and Evanilson, with Sérgio Conceição absent from the bench after the Supertaça defeat."
+}

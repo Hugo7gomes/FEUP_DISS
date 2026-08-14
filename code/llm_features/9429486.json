@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.35,
+  "away_availability": -0.25,
+  "home_morale": 0.15,
+  "away_morale": 0.45,
+  "home_tactical_outlook": 0.15,
+  "away_tactical_outlook": 0.25,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.65,
+  "news_balance": -0.25,
+  "evidence_strength": 0.65,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Rio Ave tem ausência forçada de reforços, mas plano e onze-base consistente. FC Porto chega com duas vitórias, baixas de Veron, Evanilson e Baró, Otávio saiu, e reforços prontos."
+}

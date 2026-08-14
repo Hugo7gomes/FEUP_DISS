@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.2,
+  "away_availability": -0.55,
+  "home_morale": 0.2,
+  "away_morale": -0.25,
+  "home_tactical_outlook": 0.2,
+  "away_tactical_outlook": -0.15,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.72,
+  "news_balance": 0.3,
+  "evidence_strength": 0.78,
+  "article_count": 5,
+  "has_prematch_news": 1,
+  "summary": "Pedro Aparício is unavailable, but Moreirense expect a largely stable XI. Porto miss Pepe, Evanilson, Veron and their suspended coach; changes are possible after the Super Cup defeat."
+}

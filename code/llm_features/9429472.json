@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.35,
+  "away_availability": -0.2,
+  "home_morale": -0.65,
+  "away_morale": 0.7,
+  "home_tactical_outlook": -0.15,
+  "away_tactical_outlook": 0.35,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.25,
+  "news_balance": -0.55,
+  "evidence_strength": 0.65,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Portimonense entered after a 5-0 league loss, while Boavista had a motivating 3-2 win. Seck, Jasper and Abascal had physical issues, with expected lineup changes."
+}

@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.35,
+  "away_availability": -0.15,
+  "home_morale": -0.3,
+  "away_morale": -0.1,
+  "home_tactical_outlook": -0.15,
+  "away_tactical_outlook": 0.25,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.35,
+  "news_balance": -0.25,
+  "evidence_strength": 0.55,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Murilo Souza’s injury creates uncertainty in Gil Vicente’s XI, with Martim Neto an option. Portimonense lost Mohamed Diaby but Sylvester Jasper impressed. Both teams suffered early League Cup eliminations against second-tier opposition."
+}

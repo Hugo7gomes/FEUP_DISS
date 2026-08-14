@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.25,
+  "away_availability": -0.65,
+  "home_morale": 0.65,
+  "away_morale": -0.55,
+  "home_tactical_outlook": 0.35,
+  "away_tactical_outlook": -0.45,
+  "home_fatigue": 0.35,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.62,
+  "news_balance": 0.72,
+  "evidence_strength": 0.86,
+  "article_count": 5,
+  "has_prematch_news": 1,
+  "summary": "Braga arrive after a 3-0 European win, with Djaló available but possible rotation. Famalicão lack Iván Jaime and suspended Gustavo Sá; newcomers remain under-adapted, while Dobre is expected to play despite physical difficulties."
+}

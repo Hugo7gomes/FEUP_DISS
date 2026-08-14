@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.2,
+  "away_availability": -0.35,
+  "home_morale": 0.35,
+  "away_morale": -0.55,
+  "home_tactical_outlook": 0.45,
+  "away_tactical_outlook": -0.35,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.65,
+  "news_balance": 0.55,
+  "evidence_strength": 0.75,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Famalicão chega sem perder há dois jogos, invicto em casa e com onze provável inalterado. Arouca não vence há cinco jogos, sofre golos há sete e tem dúvidas físicas em Quaresma e Esgaio."
+}

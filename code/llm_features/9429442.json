@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.25,
+  "away_availability": -0.1,
+  "home_morale": 0.45,
+  "away_morale": 0.2,
+  "home_tactical_outlook": 0.4,
+  "away_tactical_outlook": -0.1,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.1,
+  "lineup_certainty": 0.25,
+  "news_balance": 0.45,
+  "evidence_strength": 0.65,
+  "article_count": 7,
+  "has_prematch_news": 1,
+  "summary": "Articles cite Sporting’s stable core, title ambition, planned preseason and Gyokeres arrival, with Ugarte’s replacement missing. Vizela has a new coach, much change, motivation, and likely defensive/quick-transition approach."
+}

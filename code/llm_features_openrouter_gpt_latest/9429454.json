@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.15,
+  "away_availability": -0.45,
+  "home_morale": -0.1,
+  "away_morale": -0.2,
+  "home_tactical_outlook": 0.45,
+  "away_tactical_outlook": -0.4,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.15,
+  "news_balance": 0.4,
+  "evidence_strength": 0.68,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Rio Ave retain a familiar squad despite a registration ban. Chaves changed coach and lost several key players. Both were eliminated from the League Cup; no lineup or fatigue details were provided."
+}

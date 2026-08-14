@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.75,
+  "away_availability": 0.0,
+  "home_morale": 0.65,
+  "away_morale": 0.15,
+  "home_tactical_outlook": 0.45,
+  "away_tactical_outlook": 0.15,
+  "home_fatigue": -0.1,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.65,
+  "news_balance": 0.45,
+  "evidence_strength": 0.75,
+  "article_count": 6,
+  "has_prematch_news": 1,
+  "summary": "Sporting have only St. Juste absent, Diomande and Gyokeres fit, and confidence from a positive start. Moreirense are organized and confident but face their hardest away test."
+}

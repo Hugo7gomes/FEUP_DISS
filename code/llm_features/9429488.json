@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.25,
+  "away_availability": -0.75,
+  "home_morale": 0.45,
+  "away_morale": 0.45,
+  "home_tactical_outlook": -0.1,
+  "away_tactical_outlook": -0.35,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.45,
+  "news_balance": 0.25,
+  "evidence_strength": 0.75,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Braga have eight first-team absences, including Ricardo Horta and Abel Ruiz; Moreirense miss Kodisang. Moreirense are motivated after beating Chaves, while Braga are unbeaten in five and have won all away matches this season."
+}

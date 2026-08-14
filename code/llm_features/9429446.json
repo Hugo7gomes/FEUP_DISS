@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.25,
+  "away_availability": -0.2,
+  "home_morale": -0.25,
+  "away_morale": 0.05,
+  "home_tactical_outlook": -0.15,
+  "away_tactical_outlook": 0.1,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.25,
+  "news_balance": -0.1,
+  "evidence_strength": 0.45,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Ambas as equipas foram eliminadas cedo da Taça da Liga. Gil Vicente tem dúvidas no onze por lesão de Murilo; Portimonense perdeu Diaby, mas Jasper deu bons sinais ofensivos."
+}

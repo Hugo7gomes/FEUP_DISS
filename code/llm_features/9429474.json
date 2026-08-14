@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.2,
+  "away_availability": 0.0,
+  "home_morale": 0.05,
+  "away_morale": -0.25,
+  "home_tactical_outlook": 0.15,
+  "away_tactical_outlook": 0.05,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.55,
+  "news_balance": 0.35,
+  "evidence_strength": 0.55,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Otávio was not called up; Porto may start Nico, Pepê and Toni, while Farense lost 0-3 first round and José Mota expects changes, rigor and aggression."
+}

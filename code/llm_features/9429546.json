@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.35,
+  "away_availability": 0.0,
+  "home_morale": -0.55,
+  "away_morale": 0.45,
+  "home_tactical_outlook": 0.1,
+  "away_tactical_outlook": 0.2,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.45,
+  "news_balance": -0.35,
+  "evidence_strength": 0.65,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Moreirense chega com duas derrotas, sem Maracás e deverá regressar ao 4-3-3. Farense vem de vitória 3-1 sobre o Braga com moral alta, mas perdeu os dois jogos fora."
+}

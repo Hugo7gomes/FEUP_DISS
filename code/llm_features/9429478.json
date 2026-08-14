@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.55,
+  "away_morale": -0.35,
+  "home_tactical_outlook": 0.3,
+  "away_tactical_outlook": -0.25,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.35,
+  "news_balance": 0.55,
+  "evidence_strength": 0.65,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Vitória estreava Paulo Turra after a league win, with likely continuity but lineup uncertainty. Vizela sought a first league win under Pablo Villar, showed defensive weaknesses, though Essende had scored in both rounds."
+}

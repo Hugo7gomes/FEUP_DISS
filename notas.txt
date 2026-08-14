@@ -30,3 +30,6 @@ const response = await fetch(endpoint, {
 
 pensar qual a melhor forma de integrar isto no codigo
 usar qual modelo?
+
+
+https://openrouter.ai/docs/quickstart

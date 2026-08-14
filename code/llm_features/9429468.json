@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.35,
+  "away_availability": 0.2,
+  "home_morale": -0.35,
+  "away_morale": 0.35,
+  "home_tactical_outlook": -0.25,
+  "away_tactical_outlook": 0.25,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.1,
+  "lineup_certainty": 0.45,
+  "news_balance": -0.45,
+  "evidence_strength": 0.6,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Chaves perdeu na abertura e não terá Bruno Langa; Cafú Phete e Leandro Sanca dificilmente entram. Braga apurou-se na Champions e descansou Al Musrati, Ricardo Horta e Bruma, embora também tenha perdido na liga."
+}

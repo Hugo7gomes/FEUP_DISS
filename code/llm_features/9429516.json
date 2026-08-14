@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.1,
+  "away_availability": 0.0,
+  "home_morale": 0.8,
+  "away_morale": -0.8,
+  "home_tactical_outlook": 0.65,
+  "away_tactical_outlook": -0.65,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.15,
+  "news_balance": 0.75,
+  "evidence_strength": 0.75,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Articles report Boavista unbeaten, combative and productive despite no registered reinforcements. Chaves are winless, have four league defeats, poor defensive numbers, and their coach has not found a winning direction."
+}

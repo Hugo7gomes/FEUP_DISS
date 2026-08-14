@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.25,
+  "away_availability": 0.0,
+  "home_morale": -0.35,
+  "away_morale": -0.15,
+  "home_tactical_outlook": 0.05,
+  "away_tactical_outlook": 0.35,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.15,
+  "news_balance": -0.2,
+  "evidence_strength": 0.45,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Vizela face market distractions with Kiko Bondoso near departure, defensive errors but good attacking volume. Gil Vicente are on consecutive losses, yet articles cite attractive football and decent cohesion."
+}

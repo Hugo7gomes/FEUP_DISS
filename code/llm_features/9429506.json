@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": -0.35,
+  "home_morale": 0.15,
+  "away_morale": 0.65,
+  "home_tactical_outlook": -0.35,
+  "away_tactical_outlook": 0.5,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.6,
+  "news_balance": -0.35,
+  "evidence_strength": 0.65,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Estoril had strong home scoring/form but recent offensive concerns and possible need for changes. Boavista were unbeaten, high-scoring and tactically consistent, though with registration constraints and a shorter squad."
+}

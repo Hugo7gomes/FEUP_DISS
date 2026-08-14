@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.45,
+  "away_availability": 0.45,
+  "home_morale": 0.15,
+  "away_morale": 0.2,
+  "home_tactical_outlook": 0.15,
+  "away_tactical_outlook": 0.2,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.6,
+  "news_balance": -0.15,
+  "evidence_strength": 0.68,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Famalicão não conta com Iván Jaime e Théo; Puma pode regressar. Moreirense está na máxima força, deve manter base e procura mais audácia; Famalicão quer dominar e defender mais longe."
+}

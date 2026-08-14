@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.25,
+  "away_availability": 0.0,
+  "home_morale": -0.35,
+  "away_morale": 0.55,
+  "home_tactical_outlook": -0.2,
+  "away_tactical_outlook": 0.45,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.35,
+  "news_balance": -0.55,
+  "evidence_strength": 0.65,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Articles cite Farense losing three of four, Braga unbeaten in six and winning four away, while Zach Muscat’s expulsion moves Artur Jorge into Farense’s XI."
+}

@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.35,
+  "away_availability": -0.15,
+  "home_morale": 0.35,
+  "away_morale": 0.05,
+  "home_tactical_outlook": 0.35,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.55,
+  "news_balance": 0.3,
+  "evidence_strength": 0.75,
+  "article_count": 4,
+  "has_prematch_news": 1,
+  "summary": "Porto have several injury doubts/absences but Taremi stayed and Francisco Conceição trained. Arouca are unbeaten, yet winless in three, with Opoku sidelined amid exit talk and a defensive setup expected."
+}

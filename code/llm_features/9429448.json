@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.25,
+  "away_availability": -0.35,
+  "home_morale": 0.25,
+  "away_morale": -0.25,
+  "home_tactical_outlook": 0.35,
+  "away_tactical_outlook": -0.2,
+  "home_fatigue": -0.1,
+  "away_fatigue": 0.2,
+  "lineup_certainty": 0.55,
+  "news_balance": 0.35,
+  "evidence_strength": 0.65,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Estrela tem plantel estável, provável 3x4x3 e regressa a casa. Vitória chega após eliminação europeia, com André Amaro vendido, Handel castigado, mas Tomás Ribeiro e Nuno Santos recuperados."
+}

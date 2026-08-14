@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.35,
+  "away_availability": 0.0,
+  "home_morale": -0.35,
+  "away_morale": 0.55,
+  "home_tactical_outlook": 0.15,
+  "away_tactical_outlook": 0.45,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.55,
+  "news_balance": -0.35,
+  "evidence_strength": 0.75,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Estrela lost opening league games without scoring but has coach/player returns; Estoril won after the opener and scores freely, with possible tactical/lineup changes after successful in-game adjustments."
+}

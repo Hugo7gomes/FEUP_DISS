@@ -1,0 +1,123 @@
+{
+  "error_code": "0",
+  "error_text": "",
+  "data": [
+    {
+      "id": "811908",
+      "title": "Já há horários para a última jornada da I Liga e há «maratona» no sábado",
+      "large_text": "<p>A Liga Portugal revelou, este domingo &agrave; noite, os hor&aacute;rios para a 34&ordf; e &uacute;ltima jornada da Liga Portugal Betclic, principal escal&atilde;o do futebol portugu&ecirc;s.</p>\r\n\r\n<p>Numa jornada onde ficaremos a conhecer o campe&atilde;o nacional, mas tamb&eacute;m as equipas que descem, quem vai ao play-off de manuten&ccedil;&atilde;o e quem fica com as &uacute;ltimas vagas de acesso &agrave;s provas europeias, h&aacute; muitas contas a ser feitas e, por isso, muitos jogos a terem de ser realizado em simult&acirc;neo.</p>\r\n\r\n<p>Assim, a jornada arranca na sexta-feira, 16 de maio, com dois jogos em simult&acirc;neo, os &uacute;nicos onde n&atilde;o h&aacute; contas decisivas a ser feitas, o Famalic&atilde;o x Casa Pia e o Rio Ave x Gil Vicente, ambos a arrancarem pelas 19 horas de Portugal Continental.</p>\r\n\r\n<p>Contudo, &eacute; no s&aacute;bado, 17 de maio, que haver&aacute; uma aut&ecirc;ntica &laquo;maratona&raquo;, e decisiva, de jogos. Sete duelos, todos eles com arranque pelas 18 horas de Portugal Continental. Desde a luta pelo t&iacute;tulo, com os jogos de Benfica e Sporting, passando pela luta europeia, nos duelos de Vit&oacute;ria SC e Santa Clara, assim como de SC Braga e FC Porto, e acabando na acesa luta pela manuten&ccedil;&atilde;o, com Estrela da Amadora, Boavista, Farense e AFS envolvidos. Tudo se decidir&aacute; &agrave; mesma hora.</p>\r\n\r\n<p>Veja <a href=\"https://www.zerozero.pt/competicao/liga-portuguesa?fase=198039&amp;jornada_in=34\" target=\"_blank\"><strong>AQUI</strong></a> os hor&aacute;rios completos da 34&ordf; jornada.</p>\r\n",
+      "start_day": "2025-05-11 23:34:52",
+      "fk_agrupamento": "65",
+      "fk_keyword": "38",
+      "agrupamento_descr": "PT - I Liga",
+      "keyword_descr": "Oficial"
+    },
+    {
+      "id": "814718",
+      "title": "Já são conhecidos os árbitros da última jornada da Liga Portugal Betclic",
+      "large_text": "<p>A <a href=\"https://www.zerozero.pt/competicao/liga-portuguesa\" target=\"_blank\"><strong>34.&ordf; jornada</strong></a>, e &uacute;ltima, da Liga Portugal Betclic come&ccedil;a esta sexta-feira, dia 16 de maio, e termina no s&aacute;bado, dia 17.</p>\r\n\r\n<p>O conselho de arbitragem divulgou, esta quarta-feira, os &aacute;rbitros nomeados para cada um dos jogos da derradeira ronda do campeonato primodivision&aacute;rio portugu&ecirc;s.</p>\r\n\r\n<p>Destaque, claro est&aacute;, para F&aacute;bio Ver&iacute;ssimo que vai apitar o <a href=\"https://www.zerozero.pt/jogo/2025-05-17-sporting-vitoria-sc/10240219\" target=\"_blank\"><strong>Sporting - Vit&oacute;ria SC</strong></a> (se os le&otilde;es vencerem s&atilde;o campe&otilde;es e os vimaranenses ainda lutam pela Europa) e Miguel Nogueira que vai apitar o <a href=\"https://www.zerozero.pt/jogo/2025-05-17-sc-braga-benfica/10240217\" target=\"_blank\"><strong>SC Braga - SL Benfica</strong></a> (as &aacute;guias precisam de uma escorregadela do rival de Alvalade para serem campe&atilde;s).</p>\r\n\r\n<p>{ARBITROS_JORNADA|ESQ|187713|34}</p>\r\n",
+      "start_day": "2025-05-14 19:03:52",
+      "fk_agrupamento": "65",
+      "fk_keyword": "0",
+      "agrupamento_descr": "PT - I Liga"
+    },
+    {
+      "id": "815649",
+      "title": "Tiago Margarido: «É um FC Porto de muita qualidade, com Rodrigo Mora em destaque»",
+      "large_text": "<p>{COACH_LINK|13969|Tiago Margarido}, treinador do {TEAM_LINK|27|Nacional}, realizou a antevis&atilde;o da partida frente ao {TEAM_LINK|9|FC Porto}, marcada para as 18h00 de s&aacute;bado, no {STADIUM_LINK|11|Est&aacute;dio do Drag&atilde;o}.&nbsp;</p>\r\n\r\n<p>O t&eacute;cnico portugu&ecirc;s referiu que este jogo &eacute; a culminar de uma &eacute;poca bastante positiva para o clube madeirense.</p>\r\n\r\n<p>&laquo;Penso que este jogo &eacute; o culminar de uma &eacute;poca desgastante e de grande sucesso, mas tamb&eacute;m muito importante no que concerne &agrave; estabiliza&ccedil;&atilde;o do Nacional. E nada melhor do que terminar uma &eacute;poca de sucesso num dos maiores palcos do futebol portugu&ecirc;s, diante de uma grande equipa, como &eacute; o FC Porto.&raquo;</p>\r\n\r\n<p>&laquo;&Eacute; um FC Porto de&nbsp;muita qualidade, din&acirc;micas interessantes e com o<a href=\"https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/rodrigo-mora-eleito-o-melhor-jogador-do-mes-da-liga-betclic\" rel=\"tag\" target=\"_self\" wbo-id=\"273\">&nbsp;</a>{PLAYER_LINK|545602|Rodrigo Mora} em&nbsp;grande destaque. Portanto, contamos com um FC Porto fort&iacute;ssimo, que vai entrar intenso e, perante os seus adeptos, vai querer marcar uma posi&ccedil;&atilde;o&raquo;, acrescentou, tecendo elogios ao advers&aacute;rio.&nbsp;</p>\r\n\r\n<p>Depois de um empate contra o {TEAM_LINK|31|Rio Ave} (<a href=\"https://www.zerozero.pt/jogo/2025-05-10-nacional-rio-ave/10240213\" target=\"_blank\"><strong>3-3</strong></a>), Tiago Margarido prometeu&nbsp;altera&ccedil;&otilde;es no onze titular da sua equipa: &laquo;Vamos jogar com aqueles que me parecem melhores para este jogo. Posso dizer que o onze vai ser diferente do &uacute;ltimo jogo, mas claramente que v&atilde;o entrar os onze jogadores que acredito que est&atilde;o&nbsp;no melhor momento.&raquo;</p>\r\n\r\n<p>Relativamente &agrave; pr&oacute;xima &eacute;poca, refor&ccedil;ou o desejo de manter parte do plantel atual do Nacional: &laquo;Hoje, s&atilde;o jogadores diferentes daquilo que eram na primeira jornada. Tal como n&oacute;s, enquanto equipa t&eacute;cnica, eles tamb&eacute;m tiveram a sua evolu&ccedil;&atilde;o. Portanto, gostaria de manter alguns jogadores.&raquo;</p>\r\n\r\n<p>De recordar que a equipa insular n&atilde;o contar&aacute; com <a href=\"https://www.zerozero.pt/jogador/lucas-franca/498559?epoca_id=154\" target=\"_blank\"><strong>Lucas Fran&ccedil;a</strong></a> (castigado), {PLAYER_LINK|593758|Miguel Baeza} (les&atilde;o), {PLAYER_LINK|406921|Ivanildo Fernandes} (les&atilde;o) e <a href=\"https://www.zerozero.pt/jogador/dyego-sousa/149038?epoca_id=154\" target=\"_blank\"><strong>Dyego Souza</strong></a> (rescis&atilde;o de contrato) para a visita &agrave; cidade invicta.&nbsp;</p>\r\n",
+      "start_day": "2025-05-15 19:10:06",
+      "fk_agrupamento": "65",
+      "fk_keyword": "0",
+      "agrupamento_descr": "PT - I Liga"
+    },
+    {
+      "id": "816450",
+      "title": "Anselmi e o regresso de Vasco Sousa: «Na altura custou-me muito»",
+      "large_text": "<p>A &uacute;ltima jornada da Liga Portugal Betclic colocar&aacute; frente a frente <a href=\"https://www.zerozero.pt/jogo/2025-05-17-fc-porto-nacional/10240227\"><strong>FC Porto e Nacional</strong></a>. Os <em>drag&otilde;es</em>, sublinhe-se, partem para esta &uacute;ltima rodada de jogos em excelente posi&ccedil;&atilde;o para garantirem o terceiro lugar do p&oacute;dio - continuam na luta com o SC Braga.</p>\r\n\r\n<p>Antes desse embate no Est&aacute;dio do Drag&atilde;o, Mart&iacute;n Anselmi realizou a habitual confer&ecirc;ncia de imprensa de antevis&atilde;o. O treinador argentino falou sobre o regresso aos treinos de Vasco Sousa, deu a sua opini&atilde;o no que toca ao mercado e abordou eventuais mudan&ccedil;as no onze inicial portista para este duelo.</p>\r\n\r\n<h2><strong>Mart&iacute;n Anselmi em discurso direto</strong></h2>\r\n\r\n<p><strong>Nacional:</strong> &laquo;A temporada termina no Mundial de Clubes, mas ser&aacute; a &uacute;ltima partida em casa no campeonato. Queremos despedir-nos da melhor maneira de um campeonato que n&atilde;o foi o que esper&aacute;mos. Prepar&aacute;mos o encontro como fazemos sempre, com todo o foco e aten&ccedil;&atilde;o no advers&aacute;rio. &Eacute; um jogo perante os nossos adeptos, em nossa casa.&raquo;</p>\r\n\r\n<p><strong>Mudan&ccedil;as na equipa: </strong>&laquo;N&oacute;s, enquanto equipa t&eacute;cnica, desenh&aacute;mos planos de jogo onde est&atilde;o os jogadores que v&atilde;o desempenhar essas fun&ccedil;&otilde;es. Tendo em conta a qualidade dos advers&aacute;rios, temos um plano para defender e atacar. Escolhemos os jogadores que ser&atilde;o mais capazes de cumprir essas tarefas.&nbsp;O presente tamb&eacute;m importa, a maneira como os jogadores treinaram, o momento competitivo de cada um. N&atilde;o penso em colocar jogadores s&oacute; por ser o &uacute;ltimo jogo da temporada. Damos oportunidades todos os fins-de-semana.&raquo;</p>\r\n\r\n<p><strong>William Gomes e Tom&aacute;s P&eacute;rez:</strong> &laquo;Qualquer clube&nbsp;contrata jogadores&nbsp;para render de imediato ou para se tornarem refor&ccedil;os a longo prazo. Temos de dar todas as ferramentas nesse sentido.&nbsp;O William teve momentos &oacute;timos, outros normais, e o Tom&aacute;s igual. Sempre que vestiu a camisola, f&ecirc;-lo de uma maneira espetacular. Sabemos que contamos com os jogadores para a pr&oacute;xima &eacute;poca e podem disputar um lugar no onze. Foi este tempo que ganh&aacute;mos nos &uacute;ltimos meses.&raquo;</p>\r\n\r\n<p><strong>Mercado: </strong>&laquo;O tempo &eacute; curto, n&atilde;o gosto de contratar por contratar. Gosto de otimizar o plantel, contratar quem realmente faz falta. N&atilde;o gosto de ter um plantel de 30 jogadores, prefiro ter dois jogadores por posi&ccedil;&atilde;o e&nbsp;que exista&nbsp;competi&ccedil;&atilde;o c&aacute; dentro. Este &eacute; o plantel que vai disputar o Mundial de Clubes, provavelmente com alguma cara nova. N&atilde;o sei ao certo o n&uacute;mero de atletas que vai&nbsp;sair e entrar.&raquo;</p>\r\n\r\n<p><strong>Vasco Sousa: </strong>&laquo;A les&atilde;o do Vasco custou-me muito. &Eacute; um rapaz muito profissional, tem uma capacidade realmente &uacute;nica dentro de campo, n&atilde;o &eacute; f&aacute;cil encontrar jogadores assim. E &eacute; um &#39;mi&uacute;do&#39; da casa, um portista. A partir da les&atilde;o, acho que perdemos um jogador que tinha carater&iacute;sticas &uacute;nicas. Est&aacute; na fase final da recupera&ccedil;&atilde;o, portanto, acredito que pode estar dispon&iacute;vel no Mundial de Clubes.&raquo;</p>\r\n",
+      "start_day": "2025-05-16 13:46:31",
+      "fk_agrupamento": "65",
+      "fk_keyword": "0",
+      "agrupamento_descr": "PT - I Liga"
+    },
+    {
+      "id": "816537",
+      "title": "FC Porto x Nacional: antevisão, ausências e onzes prováveis",
+      "large_text": "<p>{TEAM_LINK|9|FC Porto} e {TEAM_LINK|27|Nacional} v&atilde;o enfrentar-se na 34.&ordf; jornada da Liga Portugal Betclic! <em>Drag&otilde;es</em> e insulares v&atilde;o medir for&ccedil;as &agrave;s 18h00 deste s&aacute;bado, sendo que o conjunto azul e branco parte para esta rodada de jogos em excelente posi&ccedil;&atilde;o para garantir o terceiro lugar do p&oacute;dio, &agrave; frente do SC Braga.</p>\r\n\r\n<p>Para que tal n&atilde;o acontecesse, seria necess&aacute;rio criar um cen&aacute;rio bastante improv&aacute;vel. Os bracarenses terem de golear o Benfica por 7-0, enquanto o FC Porto teria de perder este jogo diante do Nacional. Atualmente, sublinhe-se, os comandados de {COACH_LINK|49094|Mart&iacute;n Anselmi} contam com uma vantagem de tr&ecirc;s pontos (68) relativamente ao SC Braga (65).</p>\r\n\r\n<p>{CONFRONTOS|DIR||0|999999}Os azuis e brancos encaram este duelo num bom momento de forma, pois derrotaram o Moreirense e o Boavista em duas jornadas consecutivas. Caso consigam esta vit&oacute;ria diante dos seus adeptos, voltam a um caminho de tr&ecirc;s triunfos seguidos, algo que j&aacute; n&atilde;o &eacute; verificado desde dezembro, altura em que ganharam quatro encontros em todas as competi&ccedil;&otilde;es.</p>\r\n\r\n<p>Para tal, ter&atilde;o de ultrapassar um Nacional que j&aacute; garantiu o primeiro objetivo da temporada: a manuten&ccedil;&atilde;o na Liga Portugal Betclic. A turma orientada por {COACH_LINK|13969|Tiago Margarido} foi bastante regular em toda a &eacute;poca e acabou por fazer a festa para voltarmos a ter uma equipa da Madeira no principal escal&atilde;o do futebol portugu&ecirc;s em 2025/2026.</p>\r\n\r\n<p>Na confer&ecirc;ncia de imprensa de antevis&atilde;o ao jogo, Mart&iacute;n Anselmi <a href=\"https://www.zerozero.pt/noticias/anselmi-e-o-regresso-de-vasco-sousa-na-altura-custou-me-muito-/816450\"><strong>deu a entender que n&atilde;o far&aacute; muitas altera&ccedil;&otilde;es no onze inicial escalado</strong></a>, tendo em conta que a temporada s&oacute; terminar&aacute; ap&oacute;s a participa&ccedil;&atilde;o no Mundial de Clubes. Do outro lado, Tiago Margarido <a href=\"https://www.zerozero.pt/noticias/tiago-margarido-e-um-fc-porto-de-muita-qualidade-com-rodrigo-mora-em-destaque-/815649\"><strong>admitiu que utilizar&aacute; um esquema diferente relativamente ao encontro com o Rio Ave</strong></a>.</p>\r\n",
+      "start_day": "2025-05-17 00:00:07",
+      "fk_agrupamento": "65",
+      "fk_keyword": "34",
+      "agrupamento_descr": "PT - I Liga",
+      "keyword_descr": "Antevisão"
+    },
+    {
+      "id": "817605",
+      "title": "A sentida homenagem do Dragão a Castro, que anunciou o fim da carreira ",
+      "large_text": "<p>Antes do apito inicial do FC Porto x Nacional, Castro, capit&atilde;o da equipa B portista, subiu ao relvado e foi homenageado no dia em que anunciou que se vai retirar do futebol.</p>\r\n",
+      "start_day": "2025-05-17 18:39:52",
+      "fk_agrupamento": "0",
+      "fk_keyword": "6",
+      "keyword_descr": "com video"
+    },
+    {
+      "id": "817492",
+      "title": "Despedida pintada de azul e branco",
+      "large_text": "<p>A &eacute;poca para o FC Porto na Liga Portugal Betclic j&aacute; vai longa (e com muitos momentos abaixo do esperado), mas terminou com uma vit&oacute;ria diante do Nacional por <a href=\"https://www.zerozero.pt/jogo/2025-05-17-fc-porto-nacional/10240227\"><strong>3-0</strong></a>. Ainda assim, sublinhe-se, os azuis e brancos v&atilde;o contar com poucos dias de descanso, pois j&aacute; se encontram a olhar para a prepara&ccedil;&atilde;o do Mundial de Clubes, que come&ccedil;ar&aacute; em junho.</p>\r\n\r\n<p>Em rela&ccedil;&atilde;o ao duelo com o Boavista, Mart&iacute;n Anselmi mudou duas pe&ccedil;as, uma vez que apostou em Martim Fernandes e Pep&ecirc; nos lugares que pertenceram a Nehu&eacute;n P&eacute;rez e Stephen Eust&aacute;quio. Do outro lado, Tiago Margarido decidiu colocar Jos&eacute; Gomes, Andr&eacute; Sousa, Matheus Dias e R&uacute;ben Macedo&nbsp;para substituir Daniel Penha, Chiheb Labidi, Fuki Yamada e Arvian Appiah no onze inicial escalado.</p>\r\n\r\n<h2><strong>Saber marcar e defender</strong></h2>\r\n\r\n<p>Altura das despedidas. Pelo menos at&eacute; ao Mundial de Clubes. O FC Porto encarou este encontro com o terceiro lugar do campeonato praticamente garantido (seria necess&aacute;rio um aut&ecirc;ntico &#39;milagre&#39; para que tal n&atilde;o acontecesse) e o in&iacute;cio da partida demonstrou isso mesmo perante uma equipa que tamb&eacute;m j&aacute; tinha atingido os seus objetivos - a manuten&ccedil;&atilde;o na I Liga.</p>\r\n\r\n<p>Numa das primeiras jogadas do embate, Martim Fernandes cruzou para o segundo poste e Francisco Moura cabeceou para o 1-0. Tudo simples, tudo f&aacute;cil. Seria dif&iacute;cil pedir uma entrada melhor &agrave; turma da casa, que contou com o apoio de uma plateia a &#39;meio g&aacute;s&#39; - bom ambiente, ainda assim.</p>\r\n\r\n<p>{IMGMED|DIR|1288437|Rodrigo Mora, sempre ele}Ora, esse in&iacute;cio podia ter ganho outro tipo de&nbsp;contornos aos 12 minutos, altura em que o Nacional teve direito a uma grande penalidade, ap&oacute;s falta de F&aacute;bio Vieira. O grande problema para os insulares? Diogo Costa. O guarda-redes portugu&ecirc;s voltou a demonstrar o porqu&ecirc; de ser um dos melhores do mundo ao travar o pen&aacute;lti de Joel Tagueu.</p>\r\n\r\n<p>A partir daqui, o ritmo baixou ligeiramente e contou com um fluxo de jogo constante. Os azuis e brancos tentavam ter o controlo da posse de bola, enquanto o Nacional aproveitava alguns pequenos erros para desenhar contra-ataques r&aacute;pidos nas costas da defesa contr&aacute;ria. Algumas oportunidades de perigo (Diogo Costa ainda efetuou outra grande defesa), mas nenhuma altera&ccedil;&atilde;o no marcador at&eacute; ao intervalo.</p>\r\n\r\n<h2><b>Foram pacientes</b></h2>\r\n\r\n<p>Tiago Margarido n&atilde;o estava satisfeito com o que tinha visto e recorreu ao banco de suplentes para efetuar duas altera&ccedil;&otilde;es na vinda dos balne&aacute;rios. Um treinador ambicioso e sempre na procura pelo empate na casa do terceiro classificado, que procurava terminar o campeonato da melhor forma: a vencer perante os seus adeptos.</p>\r\n\r\n<p>Esse crescimento insular deixou os adeptos portistas intranquilos. Um reflexo do que foi toda esta temporada que come&ccedil;ou com V&iacute;tor Bruno e terminou com Mart&iacute;n Anselmi no banco de suplentes. Aos poucos, a contesta&ccedil;&atilde;o subiu de tom, seja em perdas de bola ou passes para tr&aacute;s para come&ccedil;ar a constru&ccedil;&atilde;o ofensiva.</p>\r\n\r\n<p>Ainda assim, n&atilde;o impediu que os portistas chegassem ao 2-0, agora com Samu no centro das aten&ccedil;&otilde;es. O avan&ccedil;ado espanhol ganhou na velocidade aos seus advers&aacute;rios, mas acabou por ser travado em falta por Z&eacute; V&iacute;tor, que levou segundo amarelo, ap&oacute;s cometer grande penalidade. Chamado &agrave; responsabilidade, o camisola &#39;nove&#39; n&atilde;o tremeu e enganou o guarda-redes para o 2-0.&nbsp;</p>\r\n\r\n<p>At&eacute; ao apito final, nota para mais um golo de Rodrigo Mora, que tem feito um final de temporada espetacular: 3-0 foi o resultado final.&nbsp;Para uns, algumas semanas de f&eacute;rias. Para outros, alguns dias de f&eacute;rias antes de disputarem o Mundial de Clubes em junho. A Liga Portugal Betclic regressa dentro de alguns meses!</p>\r\n",
+      "start_day": "2025-05-17 20:05:16",
+      "fk_agrupamento": "65",
+      "fk_keyword": "36",
+      "agrupamento_descr": "PT - I Liga",
+      "keyword_descr": "Rescaldo"
+    },
+    {
+      "id": "817614",
+      "title": "Construiu a muralha da vitória",
+      "large_text": "<p><em><strong>*Com Jorge Ricardo</strong></em></p>\r\n\r\n<p>O FC Porto recebeu e venceu o Nacional este s&aacute;bado, na partida a contar para a &uacute;ltima jornada da edi&ccedil;&atilde;o de 2024/25 da Liga Portugal Betclic. Estes foram os grandes destaques do duelo que se disputou no Est&aacute;dio do Drag&atilde;o.&nbsp;</p>\r\n",
+      "start_day": "2025-05-17 21:02:43",
+      "fk_agrupamento": "90",
+      "fk_keyword": "68",
+      "agrupamento_descr": "PT - FC Porto",
+      "keyword_descr": "Figuras do Jogo"
+    },
+    {
+      "id": "817647",
+      "title": "Tiago Margarido analisa temporada: «Um ano muito importante para o clube»",
+      "large_text": "<p>O Nacional n&atilde;o conseguiu terminar a temporada da melhor forma, uma vez que perdeu por 3-0 diante do FC Porto. Ainda assim, Tiago Margarido real&ccedil;ou o bom trabalho desenvolvido, que culminou com o objetivo cumprido: manuten&ccedil;&atilde;o na I Liga.</p>\r\n",
+      "start_day": "2025-05-17 22:46:21",
+      "fk_agrupamento": "65",
+      "fk_keyword": "6",
+      "agrupamento_descr": "PT - I Liga",
+      "keyword_descr": "com video"
+    },
+    {
+      "id": "817663",
+      "title": "Martín Anselmi e a vitória contra o Nacional: «Conseguimos surpreender de forma tática» ",
+      "large_text": "<p>Ap&oacute;s o apito final, Mart&iacute;n Anselmi, treinador do FC Porto, fez uma an&aacute;lise ao jogo com o Nacional, onde os azuis e brancos venceram por tr&ecirc;s golos de diferen&ccedil;a. O argentino deixou elogios aos seus jogadores e explicou a estrat&eacute;gia montada.</p>\r\n",
+      "start_day": "2025-05-17 22:55:45",
+      "fk_agrupamento": "65",
+      "fk_keyword": "6",
+      "agrupamento_descr": "PT - I Liga",
+      "keyword_descr": "com video"
+    },
+    {
+      "id": "817662",
+      "title": "Anselmi: «Marcano irá estar connosco no Mundial de Clubes»",
+      "large_text": "<p>Numa altura em que Iv&aacute;n Marcano se encontra associado &agrave; porta da sa&iacute;da do FC Porto, Mart&iacute;n Anselmi explicou a import&acirc;ncia do central e analisou a op&ccedil;&atilde;o do espanhol ter sido capit&atilde;o neste encontro contra o Nacional.</p>\r\n",
+      "start_day": "2025-05-18 11:05:04",
+      "fk_agrupamento": "65",
+      "fk_keyword": "6",
+      "agrupamento_descr": "PT - I Liga",
+      "keyword_descr": "com video"
+    },
+    {
+      "id": "814680",
+      "title": "ONZE ZZ DA JORNADA | Os melhores da jornada 34: concorda com as escolhas?",
+      "large_text": "<p>Tal como aconteceu nas &uacute;ltimas quatro temporadas, o&nbsp;<strong>zerozero&nbsp;</strong>volta esta &eacute;poca a reunir as notas do desempenho dos jogadores ao longo das jornadas de Liga Portugal Betclic e traz-lhe o onze da jornada no final de cada ronda. No final da temporada, um s&oacute; jogador ir&aacute; receber o&nbsp;<strong>Pr&eacute;mio Regularidade - zerozero</strong>, j&aacute; entregue a&nbsp;<a href=\"https://www.zerozero.pt/news.php?id=323748\" target=\"_blank\"><strong>Coates</strong></a>&nbsp;(2020/21),&nbsp;<a href=\"https://www.zerozero.pt/news.php?id=365994\" target=\"_blank\"><strong>Ricardo Horta</strong></a>&nbsp;(2021/22),&nbsp;<a href=\"https://www.zerozero.pt/news.php?id=484621\"><strong>Ot&aacute;vio</strong></a>&nbsp;(2022/23) e&nbsp;<a href=\"https://www.zerozero.pt/noticias/gyokeres-recebeu-o-premio-do-zerozero-em-alcochete-veja-a-cerimonia-de-entrega/631637\"><strong>Gy&ouml;keres&nbsp;</strong></a>(2023/24).</p>\r\n\r\n<p>Nesta 34.&ordf; jornada, a &uacute;ltima deste campeonato, o grande destaque recai num jogador, uma vez que arrecadou &#39;nota nove&#39;, a mais alta desta rodada de jogos:&nbsp;<a href=\"https://www.zerozero.pt/jogador/yanis-begraoui/638491\"><strong>Yanis Begraoui</strong></a>, avan&ccedil;ado do Estoril Praia que marcou tr&ecirc;s golos.</p>\r\n\r\n<p>Recordamos que as notas s&atilde;o atribu&iacute;das pelo jornalista que faz o acompanhamento da partida ao minuto e pelo jornalista que assiste ao encontro no est&aacute;dio, para que o n&iacute;vel de subjetividade seja o mais reduzido poss&iacute;vel, e podem ser consultadas no final de todas as partidas, no campo&nbsp;<a href=\"https://www.zerozero.pt/edicao_performance.php?id=175797\">performance</a>&nbsp;presente na ficha de jogo.</p>\r\n\r\n<p>{IMGFULL|DIR|<b>1289034</b>}</p>\r\n",
+      "start_day": "2025-05-19 16:16:54",
+      "fk_agrupamento": "65",
+      "fk_keyword": "48",
+      "agrupamento_descr": "PT - I Liga",
+      "keyword_descr": "Destaque"
+    }
+  ],
+  "timestamp": 1786382603
+}

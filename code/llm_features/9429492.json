@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.75,
+  "away_availability": -0.25,
+  "home_morale": 0.6,
+  "away_morale": 0.35,
+  "home_tactical_outlook": 0.45,
+  "away_tactical_outlook": 0.3,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.45,
+  "news_balance": 0.35,
+  "evidence_strength": 0.75,
+  "article_count": 6,
+  "has_prematch_news": 1,
+  "summary": "Sporting have only St. Juste unavailable, Bragança recovered and Hjulmand ready. Famalicão report a complete squad but Iván Jaime unavailable to compete. Both coaches describe preparation and confidence positively."
+}

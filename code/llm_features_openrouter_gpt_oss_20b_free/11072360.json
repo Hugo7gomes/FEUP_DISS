@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.5,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 1.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": 1.0,
+  "evidence_strength": 0.5,
+  "article_count": 5,
+  "has_prematch_news": 1,
+  "summary": "Santa Clara cites fatigue from recent matches and requests postponement; no lineup info; no tactical or morale evidence for Arouca."
+}

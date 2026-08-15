@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.5,
+  "away_morale": -0.5,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.5,
+  "away_fatigue": 0.5,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.0,
+  "evidence_strength": 0.2,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Both teams have recent losing streaks, low scoring, and no clear lineup info. No specific positive or negative signals identified."
+}

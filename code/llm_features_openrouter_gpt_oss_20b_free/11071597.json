@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.2,
+  "away_availability": -0.2,
+  "home_morale": 0.0,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 0.3,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.5,
+  "news_balance": 0.0,
+  "evidence_strength": 0.6,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Casa Pia won 0‑2 after heavy defeats, signed Abdu Conté, and has no reported absences; Nacional lost 1‑4 to Sporting, had a red card and missing Pablo Ruan, but earned a point against Rio Ave."
+}

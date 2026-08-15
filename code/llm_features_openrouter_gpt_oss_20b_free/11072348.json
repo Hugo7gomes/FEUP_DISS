@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.8,
+  "away_morale": 0.7,
+  "home_tactical_outlook": -0.5,
+  "away_tactical_outlook": 0.3,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.5,
+  "news_balance": 0.5,
+  "evidence_strength": 0.7,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "AFS on 14-game winless streak, new coach, missing Deivison; Nacional recent home win, breaking six-game winless, Jesus Ramirez key. AFS lower morale, tactical uncertainty; Nacional more positive."
+}

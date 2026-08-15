@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.2,
+  "away_availability": -0.3,
+  "home_morale": 0.5,
+  "away_morale": -0.5,
+  "home_tactical_outlook": 0.4,
+  "away_tactical_outlook": -0.4,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.3,
+  "news_balance": 0.5,
+  "evidence_strength": 0.8,
+  "article_count": 5,
+  "has_prematch_news": 1,
+  "summary": "Vitória SC has fewer suspensions and a solid squad, while Casa Pia faces 11‑game winless run and five key suspensions, weakening their lineup."
+}

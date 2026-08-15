@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.3,
+  "away_availability": 0.2,
+  "home_morale": -0.2,
+  "away_morale": 0.3,
+  "home_tactical_outlook": 0.1,
+  "away_tactical_outlook": 0.2,
+  "home_fatigue": 0.2,
+  "away_fatigue": 0.2,
+  "lineup_certainty": 0.5,
+  "news_balance": -0.2,
+  "evidence_strength": 0.6,
+  "article_count": 5,
+  "has_prematch_news": 1,
+  "summary": "Estrela faces injuries and lineup changes, aiming to dominate but with low recent form. Benfica shows recent win over Juventus, stable lineup, confident tactics, but recent fatigue from Champions League."
+}

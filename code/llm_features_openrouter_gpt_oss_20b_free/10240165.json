@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.3,
+  "away_morale": 0.2,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.1,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.8,
+  "news_balance": -0.2,
+  "evidence_strength": 0.6,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Santa Clara has no recent wins and may keep the same lineup; Arouca won their last game and will adjust due to suspensions. No fatigue or availability issues reported."
+}

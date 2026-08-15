@@ -1,0 +1,16 @@
+{
+  "home_availability": 1.0,
+  "away_availability": 0.5,
+  "home_morale": 0.5,
+  "away_morale": 0.5,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.5,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.2,
+  "lineup_certainty": 0.5,
+  "news_balance": 0.3,
+  "evidence_strength": 0.6,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Est. Amadora has full squad, recent good form; Sporting missing Morita and Morten, but many fit, recent winning streak, moderate fatigue."
+}

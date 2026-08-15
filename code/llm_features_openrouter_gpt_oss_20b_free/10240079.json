@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 1.0,
+  "away_morale": -1.0,
+  "home_tactical_outlook": 0.5,
+  "away_tactical_outlook": -0.3,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.5,
+  "news_balance": 0.5,
+  "evidence_strength": 0.7,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Benfica confident, adjusting lineup; Farense low morale, no recent wins. Benfica’s tactical flexibility noted; Farense’s historical struggles at home highlighted. No fatigue or lineup certainty data."
+}

@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.5,
+  "away_availability": -0.3,
+  "home_morale": 0.0,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.5,
+  "news_balance": -0.2,
+  "evidence_strength": 0.5,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Sporting missing Diomande, Morita, Araújo; Porto missing Veiga, possible Mora. Both squads have key absences, slight disadvantage for Sporting. No clear morale or fatigue signals."
+}

@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.3,
+  "away_availability": -0.4,
+  "home_morale": 0.5,
+  "away_morale": 0.3,
+  "home_tactical_outlook": 0.4,
+  "away_tactical_outlook": 0.4,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.5,
+  "news_balance": 0.2,
+  "evidence_strength": 0.5,
+  "article_count": 6,
+  "has_prematch_news": 1,
+  "summary": "Porto confident, home advantage; Boavista hopeful but with key doubts (Silva, Bozenik). Both expect high intensity. No fatigue or injury reports beyond minor absences."
+}

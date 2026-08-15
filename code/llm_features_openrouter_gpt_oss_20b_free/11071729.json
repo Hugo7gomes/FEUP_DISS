@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.2,
+  "away_availability": 0.1,
+  "home_morale": 1.0,
+  "away_morale": -1.0,
+  "home_tactical_outlook": 0.5,
+  "away_tactical_outlook": 0.5,
+  "home_fatigue": -0.2,
+  "away_fatigue": 0.2,
+  "lineup_certainty": 0.8,
+  "news_balance": 0.5,
+  "evidence_strength": 0.8,
+  "article_count": 4,
+  "has_prematch_news": 1,
+  "summary": "Santa Clara has recent unbeaten streak, stable lineup, positive morale; Tondela has no wins, lower morale, one confirmed absence. Both teams maintain similar tactical setups. No major injuries reported."
+}

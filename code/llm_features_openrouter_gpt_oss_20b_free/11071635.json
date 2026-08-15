@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.2,
+  "away_availability": 0.1,
+  "home_morale": 0.5,
+  "away_morale": -0.3,
+  "home_tactical_outlook": 0.6,
+  "away_tactical_outlook": -0.4,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.7,
+  "news_balance": 0.5,
+  "evidence_strength": 0.6,
+  "article_count": 4,
+  "has_prematch_news": 1,
+  "summary": "Arouca has better record, stronger attack, fewer losses; Casa Pia struggles defensively and has more losses."
+}

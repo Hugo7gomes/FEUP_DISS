@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.5,
+  "away_morale": 0.5,
+  "home_tactical_outlook": -0.3,
+  "away_tactical_outlook": 0.3,
+  "home_fatigue": -0.2,
+  "away_fatigue": -0.2,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.0,
+  "evidence_strength": 0.6,
+  "article_count": 6,
+  "has_prematch_news": 1,
+  "summary": "Alverca missing striker Sandro Lima; Porto missing Bednarek. Both teams report players fit and ready. Alverca coach optimistic, Porto coach confident. No clear lineup certainty."
+}

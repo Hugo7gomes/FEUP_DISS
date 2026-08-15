@@ -1,0 +1,16 @@
+{
+  "home_availability": 1.0,
+  "away_availability": -1.0,
+  "home_morale": 1.0,
+  "away_morale": -1.0,
+  "home_tactical_outlook": 1.0,
+  "away_tactical_outlook": -1.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 1.0,
+  "news_balance": 1.0,
+  "evidence_strength": 1.0,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Famalicão favoured, many absences but still strong; Nacional faces key striker and several players out, likely to struggle."
+}

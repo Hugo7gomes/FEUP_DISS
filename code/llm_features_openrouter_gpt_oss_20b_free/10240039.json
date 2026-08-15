@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.5,
+  "away_morale": 0.3,
+  "home_tactical_outlook": -0.2,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.5,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.5,
+  "news_balance": 0.2,
+  "evidence_strength": 0.6,
+  "article_count": 5,
+  "has_prematch_news": 1,
+  "summary": "Benfica may rotate key players, some absences, high fatigue from Champions League. Nacional has a few injuries, recent win, but less fatigue. Tactical uncertainty for Benfica, stable for Nacional."
+}

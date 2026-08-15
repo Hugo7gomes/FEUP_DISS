@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -1.0,
+  "away_morale": -1.0,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.8,
+  "news_balance": 0.0,
+  "evidence_strength": 0.5,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Both teams have lost their last seven league games, with Arouca also suffering four straight defeats. Arouca faces a doubtful forward, while Nacional’s squad appears largely intact."
+}

@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.5,
+  "away_morale": 0.5,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.5,
+  "lineup_certainty": 0.5,
+  "news_balance": 1.0,
+  "evidence_strength": 0.7,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Braga faces injury to Robson Bambu, plans rotation; Gil Vicente shows instability after coaching change. Braga has recent unbeaten run, Gil Vicente has mixed results."
+}

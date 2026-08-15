@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.8,
+  "away_availability": -0.3,
+  "home_morale": 0.9,
+  "away_morale": 0.7,
+  "home_tactical_outlook": 0.8,
+  "away_tactical_outlook": 0.6,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.6,
+  "news_balance": 0.5,
+  "evidence_strength": 0.6,
+  "article_count": 6,
+  "has_prematch_news": 1,
+  "summary": "Sporting has strong availability and morale; Rio Ave faces a suspended striker and a doubtful Maxi, but shows high motivation. Tactical outlooks favor Sporting, with moderate lineup certainty."
+}

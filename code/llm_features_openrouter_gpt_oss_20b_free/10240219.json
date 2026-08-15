@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.5,
+  "away_availability": 0.3,
+  "home_morale": 0.8,
+  "away_morale": 0.2,
+  "home_tactical_outlook": 0.7,
+  "away_tactical_outlook": 0.4,
+  "home_fatigue": -0.2,
+  "away_fatigue": -0.1,
+  "lineup_certainty": 0.8,
+  "news_balance": 0.3,
+  "evidence_strength": 0.7,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Sporting has key players available, high morale, tactical confidence, and a well‑rested squad. Vitória SC faces some absences, moderate morale, and a slightly less certain lineup."
+}

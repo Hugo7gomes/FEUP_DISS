@@ -1,0 +1,16 @@
+{
+  "home_availability": 1.0,
+  "away_availability": 1.0,
+  "home_morale": 0.0,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 0.5,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 1.0,
+  "news_balance": 0.3,
+  "evidence_strength": 0.7,
+  "article_count": 6,
+  "has_prematch_news": 1,
+  "summary": "Porto has key players available and tactical plans; AFS has no absences but limited recent success. No fatigue or morale issues reported."
+}

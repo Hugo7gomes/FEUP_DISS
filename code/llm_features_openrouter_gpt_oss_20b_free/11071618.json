@@ -1,0 +1,16 @@
+{
+  "home_availability": 1.0,
+  "away_availability": 1.0,
+  "home_morale": 1.0,
+  "away_morale": -1.0,
+  "home_tactical_outlook": 1.0,
+  "away_tactical_outlook": -1.0,
+  "home_fatigue": -1.0,
+  "away_fatigue": 1.0,
+  "lineup_certainty": 0.8,
+  "news_balance": 1.0,
+  "evidence_strength": 1.0,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Rio Ave in best form, three wins, confident coach; Alverca in nine‑game winless run, key players injured, coach optimistic but facing fatigue."
+}

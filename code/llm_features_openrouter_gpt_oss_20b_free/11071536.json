@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.8,
+  "away_availability": 0.0,
+  "home_morale": 0.0,
+  "away_morale": 0.0,
+  "home_tactical_outlook": -0.5,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.3,
+  "news_balance": -0.3,
+  "evidence_strength": 0.6,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Gil Vicente missing key players (Pablo, Andrew, Facundo Cáseres) and uncertain about Konan and Buatu; Nacional has recent hat-trick scorer Jesús Ramírez available."
+}

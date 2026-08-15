@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.0,
+  "away_morale": 0.5,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.3,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": -0.3,
+  "evidence_strength": 0.6,
+  "article_count": 4,
+  "has_prematch_news": 1,
+  "summary": "Vitória SC just appointed new coach, no absences reported. Famalicão in good form, 7 points in last 3 games, one player suspended. No lineup details available."
+}

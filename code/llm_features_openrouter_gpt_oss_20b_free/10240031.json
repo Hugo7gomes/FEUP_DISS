@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.2,
+  "away_availability": 0.1,
+  "home_morale": 0.1,
+  "away_morale": -0.1,
+  "home_tactical_outlook": 0.1,
+  "away_tactical_outlook": -0.1,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.6,
+  "news_balance": 0.2,
+  "evidence_strength": 0.5,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Rio Ave has stable lineup and recent form; AFS has new coach, limited wins, and some absences. Evidence slightly favors home side."
+}

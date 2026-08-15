@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.5,
+  "away_morale": 0.5,
+  "home_tactical_outlook": 0.3,
+  "away_tactical_outlook": 0.2,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.1,
+  "evidence_strength": 0.3,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Rio Ave seeks first win, Casa Pia aims for victory; both teams have recent struggles, no lineup or fatigue info."
+}

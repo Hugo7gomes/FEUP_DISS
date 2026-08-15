@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.7,
+  "away_availability": 0.6,
+  "home_morale": -0.5,
+  "away_morale": 0.5,
+  "home_tactical_outlook": -0.6,
+  "away_tactical_outlook": 0.4,
+  "home_fatigue": 0.8,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.3,
+  "news_balance": -0.5,
+  "evidence_strength": 0.7,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Braga missing key players and fatigued from Europe; Alverca has few absences and a stable lineup."
+}

@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.2,
+  "away_availability": 0.0,
+  "home_morale": 0.0,
+  "away_morale": 0.2,
+  "home_tactical_outlook": 0.1,
+  "away_tactical_outlook": 0.2,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.6,
+  "news_balance": 0.5,
+  "evidence_strength": 0.6,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Tondela has poor home record; Porto strong away but missing key players (Veiga, Pérez, de Jong). Both teams focus on tactics; Porto’s lineup uncertain. Evidence leans toward Porto."
+}

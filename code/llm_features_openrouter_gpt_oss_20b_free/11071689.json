@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.8,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 0.7,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 1.0,
+  "news_balance": 1.0,
+  "evidence_strength": 1.0,
+  "article_count": 4,
+  "has_prematch_news": 1,
+  "summary": "Gil Vicente shows high morale and tactical confidence after recent win; Estoril Praia has neutral morale, no clear tactical edge. Both teams have full lineups confirmed."
+}

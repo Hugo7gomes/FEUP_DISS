@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.5,
+  "away_availability": -0.5,
+  "home_morale": -0.5,
+  "away_morale": -0.5,
+  "home_tactical_outlook": -0.5,
+  "away_tactical_outlook": -0.5,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.5,
+  "news_balance": 0.0,
+  "evidence_strength": 0.8,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Both sides suffer recent heavy defeats, key injuries, and defensive frailties. Estrela missing Encada, Ni Rodrigues, Diogo Fonseca; Arouca missing Esgaio, Fontán, Rocha, Flores. Morale and tactics are low."
+}

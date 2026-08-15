@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": -0.3,
+  "home_morale": 0.0,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 0.2,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": -0.1,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.8,
+  "news_balance": 0.2,
+  "evidence_strength": 0.6,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Estoril missing goalkeeper but stable lineup; Porto missing two internationals. Estoril’s recent form and home advantage give slight positive outlook. Tactical changes favour Estoril; fatigue levels similar for both sides."
+}

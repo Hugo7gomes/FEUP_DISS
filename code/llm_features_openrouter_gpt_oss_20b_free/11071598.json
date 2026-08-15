@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.8,
+  "away_availability": 0.4,
+  "home_morale": 0.7,
+  "away_morale": 0.5,
+  "home_tactical_outlook": 0.6,
+  "away_tactical_outlook": 0.3,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.9,
+  "news_balance": 0.2,
+  "evidence_strength": 0.8,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Nacional recent 4-0 win, same lineup, Casa Pia new coach, central defender injuries, 2-1 win over Porto."
+}

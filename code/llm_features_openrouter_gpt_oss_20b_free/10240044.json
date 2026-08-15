@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.8,
+  "away_availability": 0.0,
+  "home_morale": 0.7,
+  "away_morale": 0.5,
+  "home_tactical_outlook": 0.6,
+  "away_tactical_outlook": 0.4,
+  "home_fatigue": 0.8,
+  "away_fatigue": 0.7,
+  "lineup_certainty": 0.3,
+  "news_balance": 0.0,
+  "evidence_strength": 0.7,
+  "article_count": 7,
+  "has_prematch_news": 1,
+  "summary": "Sporting missing Diomande, Reis, St. Juste; Casa Pia has no lineup info; both teams fatigued from recent travel; Sporting confident, Casa Pia ambitious."
+}

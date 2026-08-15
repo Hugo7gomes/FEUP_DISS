@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.5,
+  "away_availability": -0.5,
+  "home_morale": 0.3,
+  "away_morale": 0.4,
+  "home_tactical_outlook": 0.2,
+  "away_tactical_outlook": 0.1,
+  "home_fatigue": -0.3,
+  "away_fatigue": 0.4,
+  "lineup_certainty": 0.8,
+  "news_balance": 0.0,
+  "evidence_strength": 0.6,
+  "article_count": 6,
+  "has_prematch_news": 1,
+  "summary": "Alverca has no reported absences and is well rested; Sporting faces suspensions and injuries, high fatigue from recent European matches, but remains motivated by recent successes."
+}

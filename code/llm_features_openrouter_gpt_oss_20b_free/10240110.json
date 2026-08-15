@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.3,
+  "away_morale": 0.5,
+  "home_tactical_outlook": 0.2,
+  "away_tactical_outlook": 0.3,
+  "home_fatigue": 0.1,
+  "away_fatigue": 0.2,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.6,
+  "evidence_strength": 0.4,
+  "article_count": 7,
+  "has_prematch_news": 1,
+  "summary": "Sporting shows high morale and confidence; Braga has moderate morale. Both teams have positive tactical outlooks. Fatigue levels are mild for both. No clear lineup certainty. Evidence slightly favors Sporting."
+}

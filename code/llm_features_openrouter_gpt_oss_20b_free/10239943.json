@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": -0.5,
+  "home_morale": 0.7,
+  "away_morale": -0.6,
+  "home_tactical_outlook": 0.5,
+  "away_tactical_outlook": -0.4,
+  "home_fatigue": -0.3,
+  "away_fatigue": 0.2,
+  "lineup_certainty": 0.6,
+  "news_balance": 0.8,
+  "evidence_strength": 0.6,
+  "article_count": 5,
+  "has_prematch_news": 1,
+  "summary": "Gil Vicente unbeaten, Porto has several injuries and recent losses; home team confident, away team fatigued and morale lower."
+}

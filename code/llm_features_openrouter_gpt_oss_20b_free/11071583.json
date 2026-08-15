@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.2,
+  "away_availability": -0.3,
+  "home_morale": 0.3,
+  "away_morale": 0.2,
+  "home_tactical_outlook": 0.1,
+  "away_tactical_outlook": 0.1,
+  "home_fatigue": 0.0,
+  "away_fatigue": -0.1,
+  "lineup_certainty": 0.6,
+  "news_balance": 0.1,
+  "evidence_strength": 0.5,
+  "article_count": 6,
+  "has_prematch_news": 1,
+  "summary": "Benfica confident, Tondela optimistic; Benfica likely to adjust tactics, Tondela offensive; Cícero Alves injured, affecting Tondela availability; lineup info available for both."
+}

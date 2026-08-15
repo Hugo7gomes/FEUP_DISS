@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.8,
+  "away_morale": -0.6,
+  "home_tactical_outlook": 0.7,
+  "away_tactical_outlook": -0.5,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.5,
+  "news_balance": 1.0,
+  "evidence_strength": 0.7,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Mourinho’s return boosts Benfica’s morale and tactics; Rio Ave shows low morale and negative outlook. No clear fatigue or availability data. Lineups uncertain for both sides."
+}

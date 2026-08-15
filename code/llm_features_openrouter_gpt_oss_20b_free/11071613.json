@@ -1,0 +1,16 @@
+{
+  "home_availability": -0.2,
+  "away_availability": 0.1,
+  "home_morale": -0.5,
+  "away_morale": 0.5,
+  "home_tactical_outlook": -0.3,
+  "away_tactical_outlook": 0.3,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.8,
+  "news_balance": 0.5,
+  "evidence_strength": 0.6,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "AFS missing two key players, poor recent form, defensive struggles. Gil Vicente missing one player, strong recent results, high morale, solid defense. No fatigue or lineup uncertainty reported."
+}

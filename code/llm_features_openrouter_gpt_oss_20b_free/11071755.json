@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.0,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 0.5,
+  "away_tactical_outlook": 0.5,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.0,
+  "evidence_strength": 0.5,
+  "article_count": 6,
+  "has_prematch_news": 1,
+  "summary": "Braga hosts Benfica; both teams emphasize collective performance and tactical adjustments. No injury or lineup info reported. Braga aims to improve recent form; Benfica confident after recent wins. No fatigue or availability concerns noted."
+}

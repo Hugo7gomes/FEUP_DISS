@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": -0.2,
+  "home_morale": 0.1,
+  "away_morale": -0.1,
+  "home_tactical_outlook": 0.2,
+  "away_tactical_outlook": -0.1,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.8,
+  "news_balance": 0.3,
+  "evidence_strength": 0.6,
+  "article_count": 7,
+  "has_prematch_news": 1,
+  "summary": "Benfica has full squad, Braga missing Zalazar. Braga faced bus attack but no injuries. No fatigue reports. Home side slightly better positioned."
+}

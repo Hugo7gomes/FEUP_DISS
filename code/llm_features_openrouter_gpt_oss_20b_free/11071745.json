@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.9,
+  "away_availability": 0.2,
+  "home_morale": 0.8,
+  "away_morale": -0.3,
+  "home_tactical_outlook": 0.7,
+  "away_tactical_outlook": -0.4,
+  "home_fatigue": -0.5,
+  "away_fatigue": 0.3,
+  "lineup_certainty": 0.9,
+  "news_balance": 1.0,
+  "evidence_strength": 0.9,
+  "article_count": 7,
+  "has_prematch_news": 1,
+  "summary": "Porto strong, mostly fit, new captain, good rest; AFS poor defense, new coach, low morale, limited lineup info."
+}

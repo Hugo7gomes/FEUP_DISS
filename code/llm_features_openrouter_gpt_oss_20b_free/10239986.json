@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.5,
+  "away_availability": 0.3,
+  "home_morale": 0.7,
+  "away_morale": 0.5,
+  "home_tactical_outlook": 0.6,
+  "away_tactical_outlook": 0.4,
+  "home_fatigue": -0.2,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.8,
+  "news_balance": 0.3,
+  "evidence_strength": 0.6,
+  "article_count": 8,
+  "has_prematch_news": 1,
+  "summary": "Sporting recent 3 wins, 14 goals, 2 conceded; confident, attacking. Porto recent loss but solid; cautious. No injury reports."
+}

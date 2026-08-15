@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.5,
+  "away_morale": -0.3,
+  "home_tactical_outlook": 0.4,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.3,
+  "evidence_strength": 0.6,
+  "article_count": 2,
+  "has_prematch_news": 1,
+  "summary": "Arouca shows recent 6‑win run and tactical gains; Amadora has recent defeats and seeks to improve. No lineup or fatigue data available."
+}

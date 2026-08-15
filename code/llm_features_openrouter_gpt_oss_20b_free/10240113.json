@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": -0.5,
+  "away_morale": 0.5,
+  "home_tactical_outlook": -0.3,
+  "away_tactical_outlook": -0.3,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.0,
+  "evidence_strength": 0.4,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Rio Ave faces coaching uncertainty after Lito Vidigal’s departure; Boavista has multiple injuries, likely to use last lineup. Both teams lack clear tactical plans; no lineup certainty reported."
+}

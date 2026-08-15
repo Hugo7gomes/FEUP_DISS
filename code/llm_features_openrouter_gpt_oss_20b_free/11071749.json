@@ -1,0 +1,16 @@
+{
+  "home_availability": 0.0,
+  "away_availability": 0.0,
+  "home_morale": 0.5,
+  "away_morale": 0.0,
+  "home_tactical_outlook": 0.0,
+  "away_tactical_outlook": 0.0,
+  "home_fatigue": 0.0,
+  "away_fatigue": 0.0,
+  "lineup_certainty": 0.0,
+  "news_balance": 0.2,
+  "evidence_strength": 0.7,
+  "article_count": 3,
+  "has_prematch_news": 1,
+  "summary": "Estoril won 1-0 vs Braga, boosting morale and confidence in tactical adjustments. Alverca suffered a 0-3 loss to Porto but remains competitive. No lineup or fatigue details provided."
+}

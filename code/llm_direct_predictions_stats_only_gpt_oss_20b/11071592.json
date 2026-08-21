@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.7000000000000001,
+  "draw_probability": 0.20000000000000004,
+  "home_win_probability": 0.10000000000000002,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side has a 0.8 win rate and 0.6 goals for in the last five matches, while the home side has zero wins and only 0.12 goals for. The venue averages (AGVA≈1.51, AVGH≈0.93) also favor the away team. These statistics lead to a high probability for an away win, a moderate chance of a draw, and a low chance of a home win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.6667,
+  "draw_probability": 0.1111,
+  "home_win_probability": 0.2222,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Using the last‑five match rates, the probability of a home win is the product of the home win rate (0.4) and the away loss rate (0.2). A draw requires both teams to draw (0.2×0.2). An away win comes from the home loss rate (0.4) times the away win rate (0.6). The raw probabilities (0.08, 0.04, 0.24) are then normalized to sum to 1, yielding the final odds."
+}

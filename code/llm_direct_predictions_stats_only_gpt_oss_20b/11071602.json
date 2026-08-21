@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.4,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Using the five‑match form rates, the home side has a 60% win rate and 40% loss rate, while the away side has a 40% win rate, 40% draw rate, and 20% loss rate. Averaging the complementary outcomes (home win with away loss, home loss with away win, and the two draw rates) gives balanced probabilities of 0.4 for a home win, 0.2 for a draw, and 0.4 for an away win, all positive and summing to 1."
+}

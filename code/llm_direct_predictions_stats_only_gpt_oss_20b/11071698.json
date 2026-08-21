@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.15,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.7,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a high recent win rate (0.6) and strong goal‑for average (0.28), while the away side has no recent wins and a low goal‑for rate (0.04). This imbalance drives the prediction toward a home victory, with a small chance of a draw or away win."
+}

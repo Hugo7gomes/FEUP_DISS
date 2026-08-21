@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.5455,
+  "draw_probability": 0.3636,
+  "home_win_probability": 0.0909,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Using the five‑match form rates, the home team’s win rate (0.20) is multiplied by the away team’s loss rate (0.20) to estimate a home‑win weight of 0.04. The draw weight is the sum of the home draw rate (0.20) times the away draw rate (0.40) and the away draw rate (0.40) times the home draw rate (0.20), giving 0.16. The away‑win weight is the away win rate (0.40) times the home loss rate (0.60), giving 0.24. Normalising these weights (0.04+0.16+0.24=0.44) yields the probabilities above."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.403,
+  "draw_probability": 0.168,
+  "home_win_probability": 0.429,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Home and away teams have identical recent win/draw rates (0.8/0.2).  Home has a slightly higher goal‑for minus goal‑against margin (0.28 vs 0.20), giving it a modest edge.  Using these rates as weights, the home win probability is 0.429, away win 0.403, and draw 0.168, which sum to 1."
+}

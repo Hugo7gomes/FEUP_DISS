@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.15136226034308778,
+  "draw_probability": 0.20282542885973764,
+  "home_win_probability": 0.6458123107971746,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a high recent points and win rate (≈87% and 80%) with no losses, and a strong goal‑scoring average (0.4 goals for, 0.12 against). The away side has only 26% points, 20% win rate, 60% loss rate, and a low scoring average (0.08 for, 0.24 against). Combining these contrasts gives a roughly 64% chance for the home win, 20% for a draw, and 15% for an away win."
+}

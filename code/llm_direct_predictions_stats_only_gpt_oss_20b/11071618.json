@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.086,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.714,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a high points rate (0.667) and a 60% win rate over the last five matches, while the away side has a low points rate (0.267) and no wins in that span. Using the points rates as a simple weighting gives the home side a 71.4% chance of winning, the away side a 8.6% chance of winning, and the remaining 20% as a draw. All probabilities are positive and sum to 1."
+}

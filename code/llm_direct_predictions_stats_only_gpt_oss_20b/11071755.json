@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a higher win rate (0.8) and a lower loss rate (0.2) than the away side, which has no losses but a lower win rate (0.6). Both teams have similar low scoring averages, so the match is expected to be tight, but the home advantage in recent form gives it a higher chance of winning."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.5067,
+  "draw_probability": 0.05,
+  "home_win_probability": 0.4433,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The home side has a 60% win rate and 20% draw rate over its last five matches, giving it a relative strength of 0.7. The away side has an 80% win rate and no draws, giving it a relative strength of 0.8. After allocating a small 5% chance for a draw, the remaining 95% is split proportionally to these strengths, yielding the probabilities above."
+}

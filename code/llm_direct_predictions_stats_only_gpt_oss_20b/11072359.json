@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3496503496503497,
+  "draw_probability": 0.30069930069930073,
+  "home_win_probability": 0.3496503496503497,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Both teams have identical recent form and goal‑scoring rates. The home team’s average goals per match (1.35) is slightly higher than the away team’s (1.0), giving a modest edge to the home side. However, the away team’s defensive record (0.2 goals against) is better than the home team’s (0.28). Balancing these factors yields roughly equal chances for a win, with a slightly higher probability for a draw."
+}

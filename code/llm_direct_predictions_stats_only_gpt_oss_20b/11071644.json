@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.6,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The away team has a strong win rate and goal‑scoring advantage, while the home team has a high loss rate and low goal‑scoring rate. The probabilities reflect these disparities."
+}

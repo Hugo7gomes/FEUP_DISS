@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.6,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Both sides have identical recent form: 60% win, 20% draw, 20% loss over their last five matches. Using these symmetric rates directly gives a 60% chance for the home side to win, 20% for a draw, and 20% for the away side to win."
+}

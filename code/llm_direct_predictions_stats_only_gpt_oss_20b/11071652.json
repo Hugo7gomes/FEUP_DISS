@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.39999999999999997,
+  "draw_probability": 0.39999999999999997,
+  "home_win_probability": 0.19999999999999998,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Both sides have identical recent form: 20% win, 40% draw, 40% loss. Using these rates directly gives the most balanced forecast, with the higher loss rate translating into a higher away‑win chance for the home side."
+}

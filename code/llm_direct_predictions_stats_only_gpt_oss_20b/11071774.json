@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Home side has a higher win rate (0.8) and better goal‑for average (0.36) than the away side (0.6 win rate, 0.28 goals for). The away team’s higher loss rate (0.2) and lower goal‑for average reduce its chances. The probabilities reflect these relative strengths while keeping all values positive and summing to 1."
+}

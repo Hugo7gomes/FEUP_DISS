@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.65,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a 0.8 win rate and a very low loss rate (0.2), while the away side has a 0.4 win rate and a 0.6 loss rate. Home goals for (0.56) far exceed away goals for (0.28), and home goals against (0.08) are much lower than away goals against (0.36). These factors strongly favor a home victory, with a modest chance of a draw and a smaller chance of an away win."
+}

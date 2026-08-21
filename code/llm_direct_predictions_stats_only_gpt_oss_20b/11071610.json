@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.202,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.551,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a 0.8 win rate and no draws in their last five matches, while the away side has a 0.8 win rate but also a 0.2 draw rate and no losses. The home team’s defensive record (0.08 goals against per match) is better than the away team’s (0.12), and the home team’s average goals scored (0.32) is slightly lower than the away team’s (0.48). Combining the stronger recent form and defensive solidity of the home side with the away side’s higher scoring rate, the model assigns a higher probability to a home win, a moderate chance of a draw, and a lower but non‑zero chance of an away win. The probabilities sum to 1.0."
+}

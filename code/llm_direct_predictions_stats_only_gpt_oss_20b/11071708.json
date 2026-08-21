@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3111111111111111,
+  "draw_probability": 0.24444444444444444,
+  "home_win_probability": 0.4444444444444445,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The away team has a higher points rate and win rate than the home team, and the home team has a higher average goal difference. The probability of a win for the away team is 0} The next step? The user wants... Let's read the user request carefully. The user says: "
+}

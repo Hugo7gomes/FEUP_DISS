@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35000000000000003,
+  "draw_probability": 0.30000000000000004,
+  "home_win_probability": 0.35000000000000003,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Both teams have identical recent win rates (0.6) and similar goal‑scoring patterns, suggesting a balanced contest. The away side has a slightly higher draw rate (0.4 vs 0.2), so the draw probability is set a bit higher. The remaining probability is split evenly between home and away wins."
+}

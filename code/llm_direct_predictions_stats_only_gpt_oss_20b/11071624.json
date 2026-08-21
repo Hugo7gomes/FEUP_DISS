@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.30000000000000004,
+  "home_win_probability": 0.25,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The home side has a very low win rate (0%) and a high loss rate (60%) over the last five matches, with only 0.08 goals scored per game and 0.36 conceded. The away side, by contrast, has a 40% win rate, 0.36 goals scored and conceded, and a higher points rate (0.467). The venue averages (AVGH 1.23, AGVA 1.81) suggest the away team is more likely to score. Combining these factors, the model assigns the highest probability to an away win, a moderate chance of a draw, and a lower chance of a home win.}"
+}

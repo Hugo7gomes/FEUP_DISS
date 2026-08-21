@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.28,
+  "draw_probability": 0.22,
+  "home_win_probability": 0.5,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home team has a low win rate (0.2) and high loss rate (0.8), while the away team’s win rate is 0.5?…."
+}

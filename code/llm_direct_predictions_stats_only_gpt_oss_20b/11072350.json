@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.6,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.15,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side has a perfect 5‑match record (100% points, 100% win rate) and a high goal‑for average (0.36) versus a low goal‑against average (0.08). The home side has only 46.7% points, 40% win rate, and equal goals for/against (0.16). The stark contrast in recent form and goal‑scoring efficiency leads to a strong bias toward an away victory, with a modest chance of a draw and a small chance of a home win."
+}

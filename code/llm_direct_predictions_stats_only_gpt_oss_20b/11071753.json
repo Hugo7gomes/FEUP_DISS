@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.28,
+  "draw_probability": 0.32,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home team has a higher win rate (0.2) than the away team (0.2), but the overall goal difference and venue averages are slightly different."
+}

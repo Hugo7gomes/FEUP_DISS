@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2631,
+  "draw_probability": 0.6316,
+  "home_win_probability": 0.1053,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "Using the five‑match points rates, the home side has a low 0.1333 rate, the away side 0.3333. The draw likelihood is derived from the combined draw rates (0.4+0.4=0.8). Normalising these three figures gives the probabilities above."
+}

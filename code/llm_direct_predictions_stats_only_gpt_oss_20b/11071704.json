@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.1,
+  "home_win_probability": 0.65,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a higher recent points rate (0.333 vs 0.133) and better goal‑for/against balance, indicating stronger form. The away side’s points rate is low and they have not won any of their last five matches. A modest draw probability is kept to reflect the possibility of a stalemate, while the majority of the probability is allocated to the home team’s advantage."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.307,
+  "draw_probability": 0.209,
+  "home_win_probability": 0.484,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a higher win rate (0.8) and points rate (0.8667) than the away side (0.6 win rate, 0.7333 points rate). Multiplying each side’s win rate by its points rate gives raw scores (home 0.693, away 0.440). The draw probability is based on the average of the two teams’ draw rates (0.3). Normalising these three scores to sum to 1 yields the final probabilities: home win 48.4%, draw 20.9%, away win 30.7%."
+}

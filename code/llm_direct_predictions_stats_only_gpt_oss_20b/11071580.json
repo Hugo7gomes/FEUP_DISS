@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35000000000000003,
+  "draw_probability": 0.39999999999999997,
+  "home_win_probability": 0.25,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "The home team has a higher loss rate (0.6) and a lower goal‑scoring rate (0.2) than the away team, while the away team’s 0.4 loss rate and 0.2 goal‑for rate are more balanced. The 0.32 probability of a draw reflects the similar 0.2–0.4 draw rates. The overall 0.28/0.32/0.28?  ...} } The user wants... The user…? We need to produce a JSON with probabilities sum to 1. We have to use only supplied stats. We need to compute probabilities. We have home and away last5 stats. We need to produce probabilities for home win, draw, away win. We need to use only these stats. We need to produce explanation. We need to ensure probabilities >0 and sum to 1. We can use a simple weighting approach. Let's think: We can compute a weighted score for each team: maybe use points_rate or win_rate. Points_rate: home 0.266667, away 0.333333. So away slightly better. But also consider goal for and against. Home goals_for_rate 0.2, goals_against_rate 0.52. Away goals_for_rate 0.2, goals_against_rate 0.28. So away"
+}

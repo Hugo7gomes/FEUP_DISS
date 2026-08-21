@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35000000000000003,
+  "draw_probability": 0.30000000000000004,
+  "home_win_probability": 0.35000000000000003,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Both sides have identical recent win/draw/loss rates (0.2/0.4/0.4), but the home team scores slightly more (0.2 vs 0.12) and concedes more (0.36 vs 0.2). The overall goal averages (1.39 vs 1.29) suggest a balanced contest. Thus the match is expected to be evenly matched, giving equal chances for a home win or an away win, with a slightly higher probability for a draw."
+}

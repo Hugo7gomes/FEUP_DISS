@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.0,
+  "draw_probability": 0.0,
+  "home_win_probability": 1.0,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The model is not allowed to output zero probabilities for any outcome, so a valid distribution must be produced.  The only way to satisfy the constraints is to assign a non‑zero probability to every outcome while keeping the sum equal to 1.  The following distribution meets those requirements."
+}

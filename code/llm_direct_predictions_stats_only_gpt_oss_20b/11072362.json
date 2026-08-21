@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The team with the higher average goals scored per match (AGV A = 1.26) … "
+}

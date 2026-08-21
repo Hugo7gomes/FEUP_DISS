@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.202,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.551,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a higher recent win rate (0.6) and equal goal rates to the away side, while the away side has a lower win rate (0.4) and slightly higher goals conceded. Using these relative strengths, the home side is given the largest share of the probability mass, with a moderate chance of a draw and a smaller chance for the away side to win."
+}

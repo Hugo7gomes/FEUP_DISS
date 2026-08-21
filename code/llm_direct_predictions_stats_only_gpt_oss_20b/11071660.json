@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.45,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a higher win rate (0.2 vs 0.0) and a higher goals‑for rate (0.24 vs 0.08), while both sides have identical goals‑against rates. These factors give the home team a clear advantage, leading to a 45% chance of a home win, a 35% chance of a draw, and a 20% chance of an away win."
+}

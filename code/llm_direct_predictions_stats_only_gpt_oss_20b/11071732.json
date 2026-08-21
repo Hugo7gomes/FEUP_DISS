@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.7125,
+  "draw_probability": 0.05,
+  "home_win_probability": 0.2375,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Using the five‑match points rates, the away side (0.8) is roughly three times stronger than the home side (0.2667).  After allocating a small draw probability (0.05) to reflect the home team’s 20% draw rate, the remaining 0.95 probability mass is split proportionally to the points rates, giving 0.2375 for home win and 0.7125 for away win.  All probabilities are positive and sum to 1."
+}

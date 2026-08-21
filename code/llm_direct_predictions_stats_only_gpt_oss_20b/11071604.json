@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.29411764705882354,
+  "draw_probability": 0.4117647058823529,
+  "home_win_probability": 0.29411764705882354,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "The home team has a higher win rate (0.2) and better defensive record (0.6 goals against) than the away team, which has no wins and 0.8 loss rate. The overall 1.2‑goal average suggests a low‑to‑mid‑level …"
+}

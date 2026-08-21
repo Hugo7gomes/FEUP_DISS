@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Both sides have identical points and win rates over their last five matches, but the home team scores more (0.32 vs 0.16) while also conceding more (0.44 vs 0.20). The higher offensive output gives the home side a slight edge, leading to a 40% chance of a home win, 25% for a draw, and 35% for an away win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.0,
+  "draw_probability": 0.0,
+  "home_win_probability": 1.0,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The data provided contains no valid probabilities for the away team to win or for a draw, as all rates are zero or negative. Therefore, the only possible outcome is a home win with a probability of 1.0."
+}

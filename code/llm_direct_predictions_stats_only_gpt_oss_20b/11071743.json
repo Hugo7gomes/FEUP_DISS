@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.25,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side has a higher win rate (0.4 vs 0.2) and a lower loss rate, while the home side has a higher draw rate (0.6 vs 0). Balancing these factors gives a modest edge to the away team, with a moderate chance of a draw."
+}

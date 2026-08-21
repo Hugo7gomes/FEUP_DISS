@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.5926,
+  "draw_probability": 0.3333,
+  "home_win_probability": 0.0741,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Home side has a very low points and win rate (0.0667, 0.0) compared to the away side (0.3333, 0.2).  Using these rates as strength scores and averaging the draw rates (0.2 vs 0.4) gives a draw score of 0.3.  Normalising the three scores (0.0667, 0.3, 0.5333) yields the probabilities above."
+}

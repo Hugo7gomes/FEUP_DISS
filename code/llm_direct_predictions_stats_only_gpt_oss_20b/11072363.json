@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.4,
+  "home_win_probability": 0.35,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "Both sides have identical recent form and low goal‑scoring rates. The high draw rate (40%) and similar defensive records suggest a balanced match, so the draw probability is highest. The home team has a slightly better goal‑for rate (0.12 vs 0.16) and a marginally lower goal‑against rate, giving it a modest edge over the away side."
+}

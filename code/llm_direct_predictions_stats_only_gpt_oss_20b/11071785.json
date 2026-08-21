@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.4,
+  "home_win_probability": 0.4,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "Based on the last five matches, the home side has a 40% win rate, the away side 20%, and both teams have a 40% draw rate. These form rates directly translate into the outcome probabilities, giving a balanced 40% chance for a home win, 40% for a draw, and 20% for an away win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2777777777777778,
+  "draw_probability": 0.3888888888888889,
+  "home_win_probability": 0.33333333333333337,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "The home team has a strong win rate (0.8) and low defensive leakage (0.12). The away team has a average 0.24 goals scored and 0.24 conceded. The overall average goal difference is 1.57."
+}

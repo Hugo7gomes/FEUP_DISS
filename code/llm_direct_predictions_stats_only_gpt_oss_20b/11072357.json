@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.25,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The home side has a low win rate (0.2) and a higher loss rate (0.6), while the away side also has a 0.2 win rate but a lower loss rate (0.8). Goal‑for and goal‑against rates show the home team concedes more (0.28) than it scores (0.12), whereas the away team scores slightly more (0.2) than it concedes (0.24). Combining these factors suggests the away side has a modest advantage, the draw is the most likely outcome, and the home side has the smallest chance of winning."
+}

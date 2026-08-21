@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.34670629024269434,
+  "draw_probability": 0.3021297672114908,
+  "home_win_probability": 0.35116394254581473,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Both teams have identical win rates (0.4) and similar points rates, so the base chance for a win is equal. The home side has a higher draw rate (0.4 vs 0.2), so the draw probability is weighted slightly higher. Adjusting for the small advantage in home points and the higher home draw rate, the final distribution is roughly 35% home win, 35% away win, and 30% draw."
+}

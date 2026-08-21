@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.115,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.735,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Home side has a high recent win rate (0.8) and strong goal‑difference (0.44), giving it a combined strength score of 1.34. The away side’s recent performance is weaker (win rate 0.2, goal‑difference 0.08) with a score of 0.48. Normalising these scores yields a 73.5% chance for home, 15% for a draw, and 11.5% for away."
+}

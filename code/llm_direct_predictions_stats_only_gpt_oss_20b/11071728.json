@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.702,
+  "draw_probability": 0.148,
+  "home_win_probability": 0.15000000000000002,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The home side has lost all five recent matches and scores very few goals while conceding many, giving it a very low chance of winning. The away side has a 60% win rate in its last five games, scores more than the home side, and concedes fewer goals, making an away victory the most likely outcome. A small draw probability is kept to reflect the possibility of a stalemate, while the home win probability is minimal due to the home team's poor recent form."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.4,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The home and away teams have identical recent win rates (0.4 each) and the only draw rate available is 0.2 for the away side. Normalising these figures gives equal chances for a home or away win and a 20% chance of a draw."
+}

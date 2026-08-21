@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.6,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.15,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side has a 60% win rate in their last five matches and a balanced goal‑for/against ratio, while the home side has no wins and a higher loss rate. The home team’s low points and goal‑for rate further reduce their chances, leading to a higher probability for an away victory."
+}

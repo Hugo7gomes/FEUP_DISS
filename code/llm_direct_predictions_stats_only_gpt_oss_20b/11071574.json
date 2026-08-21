@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3333333333333333,
+  "draw_probability": 0.19999999999999998,
+  "home_win_probability": 0.4666666666666666,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home team has a higher points rate and better defensive record, while the away team’s offensive output is lower. This suggests a moderate chance of a home win, but the low overall goal average indicates a low‑tied‑score probability."
+}

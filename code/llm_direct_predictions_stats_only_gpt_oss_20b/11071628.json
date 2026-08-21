@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.35,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Home side has a 40% win rate but also a 60% loss rate, indicating inconsistency. Away side has a 40% win rate and a 20% draw rate, showing more stability. Goal averages are similar (home 1.28, away 1.49), so neither side dominates offensively. The higher away win rate and steadier form give the away side a slight edge, while the home side’s recent wins keep the draw and home win probabilities moderate."
+}

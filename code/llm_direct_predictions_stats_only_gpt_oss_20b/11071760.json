@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.35,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match form shows both sides have identical win rates (0.40) but the away team has a higher points rate (0.533 vs 0.467) and a lower loss rate (0.20 vs 0.40). The away side also has a higher average goal‑for rate (0.24 vs 0.36) and a lower average goal‑against rate (0.24 vs 0.44), indicating a tighter defense. These factors give the away side a slight edge, while the home team’s higher goal‑for rate and the overall draw tendency (0.20 home vs 0.40 away) keep the draw probability moderate. The probabilities are rounded to sum to one and each is greater than zero. "
+}

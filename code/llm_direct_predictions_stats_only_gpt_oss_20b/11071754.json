@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.5000000000000001,
+  "draw_probability": 0.33333333333333337,
+  "home_win_probability": 0.16666666666666669,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Using the five‑match win, draw and loss rates, the away side has a 60% win rate versus the home side’s 20% win rate, while the draw rate is 40% for the home side. Normalising these figures gives a 50% chance of an away win, 33% chance of a draw, and 17% chance of a home win."
+}

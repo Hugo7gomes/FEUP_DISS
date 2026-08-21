@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.6000007999984001,
+  "draw_probability": 0.38999912000175996,
+  "home_win_probability": 0.01000007999984,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side has a 60% win rate in their last five matches, while the home side has no wins. The draw rate is 40% for the home side. Using these rates as a basis and adding a minimal positive value for the home side to avoid zero probability, the probabilities are normalized to sum to 1."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35000000000000003,
+  "draw_probability": 0.30000000000000004,
+  "home_win_probability": 0.35000000000000003,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Both sides have identical recent form: 40% win, 20% draw, 40% loss over their last five matches, and similar goal‑scoring and conceding rates. With no advantage for either side, the probabilities are split evenly between home and away wins, with a slightly lower draw probability reflecting the 20% draw rate in the recent five‑match windows."
+}

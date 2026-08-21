@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.42857142857142866,
+  "draw_probability": 0.23809523809523814,
+  "home_win_probability": 0.33333333333333337,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away team has a higher points and win rate over the last five matches, and their goal‑scoring rate is more than twice the home team's. The home team’s recent draw rate and low goal‑scoring rate suggest a defensive, low‑scoring match, while the away team’s strong offensive output increases the likelihood of a win."
+}

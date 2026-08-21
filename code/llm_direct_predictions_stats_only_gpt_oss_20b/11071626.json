@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.578,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.222,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Using the five‑match points rates as strength indicators, the away side’s 0.867 points rate is roughly 2.6 times the home side’s 0.333. Adding a draw weight from the average draw rates (0.3) and normalising the three weights gives the probabilities above."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4516129032258065,
+  "draw_probability": 0.3548387096774194,
+  "home_win_probability": 0.1935483870967742,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away team has a higher win rate (0.6) and better goal-scoring average (0.64) than the home team, which has only 0.0 win rate and 0.16 goals for. The 0.28 probability for the away win is calculated based on these points."
+}

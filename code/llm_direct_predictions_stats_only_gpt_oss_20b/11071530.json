@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.25,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The home side has a very low points and win rate over the last five matches, with a high loss rate and low goals scored, while the away side shows a better points and win rate, higher goals scored, and a lower goals‑against rate. The venue averages (home 0.77, away 1.31) also favor the away team. These factors lead to a higher probability for an away win, a moderate chance of a draw, and a lower chance of a home win."
+}

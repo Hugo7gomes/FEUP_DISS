@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.5,
+  "home_win_probability": 0.3,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "The home team’s recent form shows a 20% win rate and 60% draw rate, while the away team has a 20% win rate and 40% draw rate. Averaging these complementary outcomes gives a 30% chance of a home win, 50% chance of a draw, and 20% chance of an away win, reflecting the balanced but slightly home‑favoured match."
+}

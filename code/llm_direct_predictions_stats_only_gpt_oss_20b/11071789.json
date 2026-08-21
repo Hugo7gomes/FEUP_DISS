@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.5,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Home team has a 20% win rate and 80% loss rate, while the away team has a 20% win rate, 40% draw rate, and 40% loss rate. Averaging the complementary outcomes (home win vs. away loss, home loss vs. away win, and both teams’ draw rates) yields a 30% chance of a home win, 20% draw, and 50% away win."
+}

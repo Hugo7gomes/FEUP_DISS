@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.30000000000000004,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side has a higher recent points rate (0.533 vs 0.333) and a higher win rate (0.4 vs 0.2), while both teams have identical draw rates (0.4). The away team’s goal‑for rate (0.4) also exceeds the home team’s (0.2), suggesting a stronger attack. These factors lead to a higher probability for an away win, a moderate chance of a draw, and a lower but still realistic chance of a home win."
+}

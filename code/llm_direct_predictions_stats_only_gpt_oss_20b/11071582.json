@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3793569566476779,
+  "draw_probability": 0.5172347204789031,
+  "home_win_probability": 0.10340832287341893,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "The probabilities are derived from the recent five‑match form. Home’s win rate (0.20) and goal differential (0.28‑0.36) give a low score, while the away side’s higher win rate (0.40) and better goal differential (0.24‑0.20) give a stronger score. The draw probability is driven mainly by the home side’s high draw rate (0.60). Normalising these scores yields the final odds."
+}

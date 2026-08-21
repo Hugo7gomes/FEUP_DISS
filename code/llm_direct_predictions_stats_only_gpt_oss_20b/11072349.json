@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.202,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.551,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a 60% win rate and 0% draw rate over the last five matches, while the away side has a 0% win rate and 80% draw rate. Home goals per game (1.34) exceed away goals (0.69), and the home team’s defensive record (0.12 against) is better than the away team’s (0.28). These factors give the home side a clear advantage, but the away team’s high draw rate and decent defensive showing keep a non‑zero chance of a draw or an away win."
+}

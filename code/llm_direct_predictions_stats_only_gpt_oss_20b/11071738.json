@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.28,
+  "draw_probability": 0.32,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home team has a higher points rate and better goal‑scoring rate than the away team, but the away team’s defensive record is slightly better.  The probabilities reflect a modest advantage for the home side, with a draw being the most likely outcome."
+}

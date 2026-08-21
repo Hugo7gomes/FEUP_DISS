@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3493013972055888,
+  "draw_probability": 0.10179640718562874,
+  "home_win_probability": 0.5489021956087825,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a higher recent win and draw rate and a better goal‑for average, giving it a stronger overall form score. The away side’s lower win rate and higher loss rate reduce its probability. A small draw probability reflects the moderate draw rates of both teams."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.202,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.551,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a higher win rate (0.6) and better goal‑for average (0.44) than the away side (0.4 win rate, 0.24 goals for). Both teams have similar defensive rates, but the home team’s recent form and higher points rate give it a clear advantage, while the away side’s 20% loss rate keeps its win chance lower. The draw probability is set between the two to reflect the balanced defensive stats."
+}

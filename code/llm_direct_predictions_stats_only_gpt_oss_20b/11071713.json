@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.10179640718562874,
+  "draw_probability": 0.15169660678642713,
+  "home_win_probability": 0.7465069860279441,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has won all five recent matches and scores very few goals, indicating strong defensive solidity and consistent performance. The away side has a mixed record with only 40% win rate and higher goals conceded. The home team’s superior recent form and defensive record give it a dominant edge, while the away side’s lower win rate and higher loss rate reduce its chances. The probabilities reflect a high likelihood of a home win, a modest chance of a draw, and a small chance of an away win."
+}

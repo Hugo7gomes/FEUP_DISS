@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.1,
+  "home_win_probability": 0.45,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The home side’s recent points rate (0.267) is slightly lower than the away side’s (0.333), suggesting a modest advantage for the visitors. Goal‑scoring trends are similar, with both teams averaging around 1.3–1.5 goals per game. Given the comparable form and goal output, the match is expected to be evenly balanced, so the probabilities are split evenly between home and away wins, with a small draw chance to reflect the tight contest."
+}

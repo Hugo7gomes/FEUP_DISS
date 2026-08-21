@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The away team has a higher win rate (0.2) and a better goal‑scoring rate than the home team, which has no wins and only 0.12 goals per match. The overall average goals per match (1.22) suggests a low‑scoring game, but the away side’s strong defensive record (0.28 goals against) and high draw rate (0.8) indicate that a draw or win is likely. The total probability is 1.0."
+}

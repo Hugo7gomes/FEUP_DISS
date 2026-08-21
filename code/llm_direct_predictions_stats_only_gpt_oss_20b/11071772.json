@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4414,
+  "draw_probability": 0.0069,
+  "home_win_probability": 0.5517,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a 0.8 win rate and no draws in the last five matches, while the away side also has a 0.8 win rate but a 0.2 draw rate and no losses.  Using the win rates adjusted for the opponent’s loss/draw likelihoods gives a relative weight of 0.8 for a home win and 0.64 for an away win.  A small draw weight (0.01) is added to ensure a non‑zero draw probability.  Normalising these weights yields the probabilities above."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.71,
+  "draw_probability": 0.01,
+  "home_win_probability": 0.28,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side’s recent points and win rates are markedly higher than the home side’s, giving it a strong edge. The home team’s low win and high loss rates reduce its chances, while the draw probability remains minimal."
+}

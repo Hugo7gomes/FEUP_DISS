@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home team has a perfect 1.0 point rate and 1.0 win rate over the last five matches, but the goal‑scoring rate is very low (only 0.4 goals per match). The away team …"
+}

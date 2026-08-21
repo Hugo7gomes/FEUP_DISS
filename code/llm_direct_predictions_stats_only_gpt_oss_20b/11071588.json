@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.75,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.10000000000000002,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side has a perfect 5‑match record (100% points, 100% win rate, 0% loss rate) and a strong goal‑for average, while the home side has a low win rate (20%) and higher loss rate (40%). The venue averages (AVGH 0.98 vs AGVA 1.70) also favor the away team. These factors lead to a high probability of an away win, a modest chance of a draw, and a low chance of a home win."
+}

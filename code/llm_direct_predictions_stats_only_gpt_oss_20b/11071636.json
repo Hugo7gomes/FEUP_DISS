@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.6440119760479042,
+  "draw_probability": 0.2373253493013972,
+  "home_win_probability": 0.1186626746506986,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The home side’s recent form shows a 20% win rate and 40% draw rate, while the away side has a strong 60% win rate and no draws. Weighting each team by its points rate (home 0.333, away 0.6) gives the away side a higher influence. After combining these weighted form indicators and normalizing to sum to one, the probabilities reflect a strong advantage for the away team, a moderate chance of a draw, and a low chance of a home win."
+}

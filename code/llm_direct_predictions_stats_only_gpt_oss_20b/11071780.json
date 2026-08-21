@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a higher points rate (0.53 vs 0.33) and win rate (0.40 vs 0.20), plus a stronger goal‑for average (0.52 vs 0.20). The away side’s higher loss rate (0.40 vs 0.20) and lower offensive output reduce its chances. Thus the model assigns a moderate draw probability and a higher likelihood of a home win."
+}

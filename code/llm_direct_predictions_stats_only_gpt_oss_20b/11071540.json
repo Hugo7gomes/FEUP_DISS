@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.75,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.10000000000000002,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side has a flawless recent record (5 wins, 0 draws, 0 losses) and a high goal‑for rate (0.44) with almost no goals conceded (0.04). The home side has a much poorer form (only 2 wins, 2 draws, 1 loss) and a lower goal‑for rate (0.16) with a higher goals‑against rate (0.20). These statistics strongly favour an away victory, with a small chance of a draw and a very low chance of a home win."
+}

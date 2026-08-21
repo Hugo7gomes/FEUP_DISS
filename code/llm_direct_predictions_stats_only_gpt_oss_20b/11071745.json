@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.05,
+  "draw_probability": 0.1,
+  "home_win_probability": 0.85,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a perfect 5‑match win record and an exceptionally low goals‑against rate, while the away side has never won in its last five matches and concedes many more goals. This statistical imbalance strongly favours a home victory."
+}

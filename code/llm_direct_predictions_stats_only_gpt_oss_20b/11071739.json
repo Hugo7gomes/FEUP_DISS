@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.6667,
+  "draw_probability": 0.2222,
+  "home_win_probability": 0.1111,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The home side has a low win rate (0.2) and a high loss rate (0.4), while the away side has a strong win rate (0.6) and a low loss rate (0.2). Multiplying each side’s win probability by the opponent’s loss probability gives a relative strength score: home 0.2×0.2=0.04, away 0.6×0.4=0.24, and draws 0.4×0.2=0.08. Normalising these scores yields the final probabilities."
+}

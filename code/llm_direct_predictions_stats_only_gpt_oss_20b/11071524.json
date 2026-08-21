@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.4,
+  "home_win_probability": 0.4,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "Home side has a strong recent win rate (0.6) and no losses, while away side has a lower win rate (0.2) but equal draw rate (0.4). Averaging the two sides’ win, draw and loss rates gives a balanced outlook: 40% chance for home win, 40% for a draw, and 20% for away win."
+}

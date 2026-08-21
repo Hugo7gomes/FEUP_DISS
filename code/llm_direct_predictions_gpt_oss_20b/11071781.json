@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.75,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.1,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away team has a perfect last‑five record (100 % points, 100 % win rate, 0 % loss rate) and a strong goal‑scoring advantage (0.44 goals for vs 0.04 against). The home side has only 20 % win rate, 40 % loss rate and a low goal‑for average (0.12). Recent news highlights the away side’s confidence and the home side’s lack of recent victories, supporting a high probability of an away win."
+}

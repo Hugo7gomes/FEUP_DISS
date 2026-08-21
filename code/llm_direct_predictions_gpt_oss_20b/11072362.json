@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.28,
+  "draw_probability": 0.32,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Based on the last‑five match data, CD Tondela has a 20 % win rate at home and a 60 % loss rate, while Casa Pia has a 0 % win rate away and a 60 % loss rate. The goal‑scoring rates (0.16 for Tondela, 0.24 for Casa Pia) and the average goals per match (1.71) suggest a modestly open game. The pre‑match news indicates Tondela is eager for a first home win and has a stable lineup, whereas Casa Pia is still struggling for victories. Combining these factors, a slightly higher probability is given to a Tondela win, with a moderate chance of a draw and a smaller but non‑negligible chance of a Casa Pia win.}"
+}

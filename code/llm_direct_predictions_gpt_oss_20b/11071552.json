@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.75,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The last five matches show FC Famalicão with a 66.7 % points rate, 60 % win rate, and a strong goal‑scoring average of 1.34, while Nacional has only 6.7 % points, no wins, and a low 0.7 goal average. The pre‑match news confirms Famalicão’s favorable form and a largely intact squad, whereas Nacional faces several key absences and a recent winless streak. These factors strongly tilt the odds toward a home victory."
+}

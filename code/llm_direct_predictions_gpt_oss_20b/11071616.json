@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.30000000000000004,
+  "draw_probability": 0.35000000000000003,
+  "home_win_probability": 0.35000000000000003,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "The home side, Nacional, has gone five matches without a win and only two draws, with a low goal‑for rate of 0.08 and a high loss rate of 0.8. Their recent form suggests difficulty in securing points. The away side, Est. Amadora, has a better record with 20% win rate, 40% draw rate, and a higher goal‑for rate of 0.28. They also have a lower loss rate of 0.4. Considering the stark contrast in recent performance, the odds lean slightly in favour of the away team, but the home side’s defensive solidity (goals against 0.32 vs 0.24 for the away) keeps the draw and home win probabilities significant. Hence the probabilities are set with a modest edge to the away team, a balanced draw, and a reasonable chance for the home side to pull off a win.}"
+}

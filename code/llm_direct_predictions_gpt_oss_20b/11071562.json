@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "SC Braga’s recent form shows a 40 % win rate and 40 % draw rate over the last five matches, while FC Alverca has a 40 % win rate but no draws and a 60 % loss rate. Braga’s goals‑for and against rates (0.28/0.24) are higher than Alverca’s (0.16/0.36), indicating better offensive output and tighter defence. The pre‑match news notes key absences for Braga but also highlights a strong lineup and recent European experience, whereas Alverca’s squad is largely fit but still chasing a winning streak. Overall, the statistical edge favours Braga, leading to a higher probability for a home win, with a moderate chance of a draw and a lower chance of an away win."
+}

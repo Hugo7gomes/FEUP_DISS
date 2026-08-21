@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.10179640718562874,
+  "draw_probability": 0.15169660678642713,
+  "home_win_probability": 0.7465069860279441,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "FC Porto have won all five of their recent matches (100 % win rate, 5 points from 5 games) and have scored an average of 0.4 goals per game while conceding only 0.04. Gil Vicente have only won one of their last five (20 % win rate) and have drawn 80 % of those games, with an average of 0.32 goals for and 0.28 against. The venue goal averages (2.14 for home, 0.98 for away) also favour the home side. These statistics point to a strong advantage for Porto, with a small chance of a draw and a very low chance of an away win."
+}

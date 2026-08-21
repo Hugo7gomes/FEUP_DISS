@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Both teams have identical 80% win rates over their last five matches, but FC Porto’s home record shows a 20% loss rate versus Sporting’s 0% loss rate. The venue advantage and the fact that Porto has scored 0.32 goals per match while Sporting has 0.48 suggests a slightly higher chance for Porto to win, with a moderate chance of a draw and a smaller chance for Sporting to win away."
+}

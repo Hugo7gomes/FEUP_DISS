@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.75,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The five‑match data shows Vitória SC winning 60% of their games, drawing 20%, and scoring 0.4 goals per game, while Casa Pia has not won any of their last five, drawing only 20% and scoring 0.08 goals per game. The news highlights a large number of key absences for Casa Pia and a strong home advantage for Vitória SC, reinforcing the statistical trend toward a home victory."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The last five matches show Gil Vicente earning 0.33 points per game with a 20% win rate, while Casa Pia has only 0.13 points per game and no wins. Gil Vicente’s average goals for (1.45) outpace Casa Pia’s (1.14), and the news highlights Gil Vicente’s motivation to climb to fifth place and Casa Pia’s lack of recent victories and key injuries. These factors give the home side a clear advantage, leading to a higher probability for a home win, a moderate chance of a draw, and a lower chance of an away win."
+}

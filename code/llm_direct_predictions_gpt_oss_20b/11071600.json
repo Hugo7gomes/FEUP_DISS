@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.10179640718562874,
+  "draw_probability": 0.15169660678642713,
+  "home_win_probability": 0.7465069860279441,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The five‑match data shows Benfica with a 60 % win rate at home, no losses, and a strong defensive record (0.12 goals conceded per game). Alverca has only a 40 % win rate away, 44 % loss rate, and concedes 0.44 goals per game. Recent news highlights Benfica’s unbeaten streak, home dominance, and a deep squad, while Alverca is described as struggling away and lacking recent victories. These factors strongly favour a Benfica win, with a moderate chance of a draw and a low chance of an Alverca win."
+}

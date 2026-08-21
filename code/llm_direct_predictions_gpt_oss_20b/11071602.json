@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3493013972055888,
+  "draw_probability": 0.249500998003992,
+  "home_win_probability": 0.40119760479041916,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The five‑match data show Moreirense winning 60 % of home games and conceding only 0.12 goals per game, while Gil Vicente has a 40 % win rate away and has scored 0.28 goals against. The prop‑news highlights Moreirense’s solid home defence and Gil Vicente’s recent 5‑0 win, giving a modest edge to the home side. Balancing these facts, the probabilities lean slightly toward a home victory, with a reasonable chance of a draw and a smaller but still realistic chance of an away win."
+}

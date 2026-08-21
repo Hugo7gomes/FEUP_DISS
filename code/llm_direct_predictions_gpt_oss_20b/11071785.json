@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a higher recent win rate (40 %) and a better goal‑scoring record (0.24 goals for vs. 0.28 for the visitors) while conceding fewer goals (0.16 vs. 0.28). The overall average goals per match also favour the home team (1.71 vs. 0.68). These statistical indicators suggest a stronger performance at home, leading to a higher probability for a home victory."
+}

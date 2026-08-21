@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.7,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.15,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show Sporting winning 80 % of their recent games, scoring 0.36 goals per match and conceding only 0.12, while Moreirense has won only 40 % of their last five, with a low 0.2 goals‑for average and 0.24 goals‑against. The venue statistics also favour the visitors, with an average of 2.44 goals per match for Sporting and only 1.29 for Moreirense. Recent news highlights Sporting’s strong squad, the return of key forwards, and the absence of several Moreirense players, reinforcing the expectation that Sporting will dominate the match. Thus the model assigns a high probability to an away win, a moderate chance of a draw, and a low chance of a home win."
+}

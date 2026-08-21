@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.6000000000000001,
+  "home_win_probability": 0.15,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "The last five matches show Est. Amadora with no wins and a 60% loss rate, while Casa Pia has a 20% win rate and 60% draw rate. The venue averages (AVGH 1.19, AGVA 1.17) indicate similar scoring levels, and the overall goal difference (AGOLSOFR 1.68) suggests a slightly higher chance of goals. Given the home side’s poor recent form and the away side’s better results, a draw is the most likely outcome, with a modest chance of an away win and a lower chance of a home win."
+}

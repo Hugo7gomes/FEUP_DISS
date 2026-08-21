@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.30000000000000004,
+  "home_win_probability": 0.45,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The last‑five form shows Estoril Praia winning 40 % of their games, drawing 20 % and losing 40 %, while Casa Pia has a 40 % win rate, 40 % draw rate and only 20 % loss rate. Estoril’s average goals per game (1.61) is higher than Casa Pia’s (1.20), and Estoril sits 8th in the table compared to Casa Pia’s 13th. The recent news highlights Estoril’s solid position and a home advantage, whereas Casa Pia has only recently improved under a new coach. These factors suggest a moderate edge for the home side, with a reasonable chance of a draw and a smaller but still realistic chance for an away win."
+}

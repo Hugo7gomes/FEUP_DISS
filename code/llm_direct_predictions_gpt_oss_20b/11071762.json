@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.28,
+  "draw_probability": 0.22,
+  "home_win_probability": 0.5,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "FC Arouca has a higher recent win rate (0.6) and better goal‑scoring rate (0.48) than FC Famalicão, while Famalicão’s home advantage is moderate. The match is likely to be competitive, with a slight edge for the away side."
+}

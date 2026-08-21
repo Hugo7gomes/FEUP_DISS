@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.34,
+  "draw_probability": 0.33,
+  "home_win_probability": 0.33,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Both teams have identical recent form: 20% win, 40% draw, 40% loss over the last five matches, and similar goal rates (0.24 for and 0.24 against). The venue averages (home 0.77, away 0.97) suggest a slightly higher scoring environment for the away side, but the defensive solidity of the home side (no goals conceded in two of the last four games) balances this. With no clear advantage in recent performance or venue, the match is expected to be evenly matched, leading to a roughly equal split between home win, draw, and away win probabilities."
+}

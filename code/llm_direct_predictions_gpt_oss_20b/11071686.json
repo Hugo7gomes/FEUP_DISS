@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.75,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Benfica’s recent form shows 80 % win rate and very low goals‑against (0.08), while AFS has only 20 % win rate and a high goals‑against (0.44). The home advantage and Benfica’s superior squad quality further tilt the odds toward a home victory."
+}

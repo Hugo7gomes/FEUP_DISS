@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show both sides have similar win rates (20 %) but Santa Clara has a higher draw rate (40 %) and a lower loss rate (40 %) than Nacional (20 % draw, 60 % loss). Goal‑scoring rates are low for both teams, with Santa Clara’s offense slightly weaker. Recent form has both teams losing their last games, and the historical head‑to‑head record is balanced. These factors suggest a relatively even contest, with a slight edge to Santa Clara for a draw or a win, and a modest chance for Nacional to win. Hence the probabilities are set at 35 % for an away win, 35 % for a draw, and 30 % for a home win."
+}

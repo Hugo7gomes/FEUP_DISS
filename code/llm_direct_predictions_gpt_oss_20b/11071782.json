@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.15,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.65,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "FC Porto’s recent five‑match record shows 80 % win rate at home, 20 % loss, and an average of 2.12 goals scored per game, while Santa Clara’s last five have only 40 % wins, 40 % draws, 20 % losses and 1.0 goal per game. The venue advantage and higher offensive output give Porto a clear edge, but Santa Clara’s decent draw rate keeps a modest chance of a stalemate. The away win probability remains low due to Porto’s dominance at the Dragão."
+}

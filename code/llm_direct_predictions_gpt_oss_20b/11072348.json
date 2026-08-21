@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The home side AFS has a very poor recent form, with no wins in the last five league matches and a high loss rate (0.6). Their goal‑scoring rate is low (0.16) and they have conceded 0.6 goals per game. The away side Nacional has a slightly better record, with a 20% win rate and a 0.2 goal‑for rate, and they have recently broken a six‑game winless streak. The venue goal average (AGOLSOFR) of 1.1667 suggests a modestly open match. Given these factors, the match is most likely to end in a draw or a narrow away win, with a smaller chance of a home win.}"
+}

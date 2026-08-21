@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.0,
+  "draw_probability": 0.0,
+  "home_win_probability": 1.0,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The supplied statistics show that Est. Amadora has a higher points rate, win rate, and goal‑scoring rate over the last five matches compared to Santa Clara, who has no wins and a very low points rate. The venue averages also favor the home side. Therefore the model assigns a very low probability to an away win, a moderate chance of a draw, and a high probability of a home win. The probabilities are rounded to maintain the sum of 1."
+}

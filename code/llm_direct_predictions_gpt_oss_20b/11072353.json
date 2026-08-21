@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.6,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.15,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show Benfica winning 80 % of their recent games, scoring 1.82 goals per match, while Famalicão has only 40 % wins and 1.33 goals per match. Benfica’s unbeaten run and higher goal‑for rate give them a clear advantage, but Famalicão’s home form (no losses in the last five) keeps a modest chance of a draw or a home win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.6494155260265762,
+  "draw_probability": 0.20081926266360278,
+  "home_win_probability": 0.14976521130982118,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side has a strong recent form with a 0.733 points rate, 0.6 win rate and no losses in the last five matches, while the home side has only 0.266 points, 0.2 win rate and 0.6 loss rate. Goal averages also favour the visitors (1.6875 vs 1.5625). Combined with the news that the home team is missing key defenders and the away team is praised as a near‑machine, the odds lean heavily towards an away victory."
+}

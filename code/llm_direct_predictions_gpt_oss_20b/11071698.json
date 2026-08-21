@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.15,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.6,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "FC Porto has a strong recent form (60% win rate in last 5 matches) and a high goal‑scoring average (0.28 goals per match). Rio Ave has a very poor record (0% win rate, 1.0 loss rate, 0.04 goals for) and is missing key players. The venue is home for Porto, giving them a further advantage. The probabilities reflect the imbalance between the two teams."
+}

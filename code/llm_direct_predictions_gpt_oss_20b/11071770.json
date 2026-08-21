@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.55,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.20000000000000004,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show Santa Clara has not won any of its last five games (0% win rate) and has a high loss rate (60%). Their average goals scored per game is only 0.24, while they concede 0.40. In contrast, Vitória SC has a 40% win rate, 20% draw rate, and 40% loss rate, with a slightly higher average of 0.32 goals scored and 0.32 conceded. The overall average goals per match (AGOLSOFR) is 1.27, indicating a modest scoring environment. These figures suggest Vitória SC is the stronger side on paper, leading to a higher probability of an away win, a moderate chance of a draw, and a lower chance of a home win."
+}

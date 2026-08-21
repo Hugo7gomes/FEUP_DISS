@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.75,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.1,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data shows FC Porto winning all recent games (1.0 win rate) and scoring 1.70 goals per game, while Casa Pia has only 0.24 goals per game and a 0.2 win rate. The venue averages also favor the away side (1.70 vs 0.80). Recent news highlights Porto’s strong form and defensive solidity, and Casa Pia’s struggles to score and win at home. These facts point to a high probability of an away win, a moderate chance of a draw, and a low chance of a home win."
+}

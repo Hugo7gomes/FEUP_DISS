@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.22499999999999998,
+  "draw_probability": 0.27499999999999997,
+  "home_win_probability": 0.5,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Based on the five‑match statistics, Sporting has a 0.6 win rate and a higher goal‑for rate (0.48) than AFS (0.12). The venue averages show Sporting’s average goals scored per match (AGVA) is 2.44898, while AFS’s average goals conceded per match (AVGH) is 0.75. The news reports highlight Sporting’s injuries and lack of depth, but also note that AFS has improved defensively and is playing without pressure. The combination of Sporting’s stronger recent form and AFS’s weaker defensive record suggests a moderate probability for an away win, but the draw remains a reasonable chance. The home team’s 0.6‑point‑per‑match average points rate is 0}."
+}

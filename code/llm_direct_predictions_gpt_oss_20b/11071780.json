@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a higher recent win rate (40%) and a better goal‑for average (0.52 vs 0.20 for the visitors). Their recent form shows more draws than losses, indicating resilience at home, while the away team has a higher loss rate (40%) and lower scoring output. Venue averages also favour the home side (2.9 vs 0.98). Combined with the narrative that Sporting are chasing Champions League qualification and Gil Vicente are fighting for a European spot, the balance tips toward a home victory, with a moderate chance of a draw and a smaller chance of an away win."
+}

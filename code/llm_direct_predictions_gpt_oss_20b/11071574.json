@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3,
+  "draw_probability": 0.1,
+  "home_win_probability": 0.6,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a higher recent win rate (40 %) and better goal‑scoring and defensive figures than the away side, which has only a 20 % win rate and a higher goals‑against rate. The news indicates the home team is in a better league position and has recently returned to winning form, while the away team is struggling. This imbalance leads to a higher probability for a home victory, with a small chance of a draw and a lower chance of an away win."
+}

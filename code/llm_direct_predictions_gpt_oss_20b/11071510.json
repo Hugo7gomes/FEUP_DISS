@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.15,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.6,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Gil Vicente has a higher recent points rate (0.47 vs 0.27), a win rate of 40% versus 0% for Alverca, and better goal-scoring and defensive figures. Alverca’s recent form shows only draws and a single loss, with low goals for. The news highlights Gil Vicente’s intent to regain wins and notes Alverca’s cautious approach. These factors point to a stronger likelihood of a home victory, with a moderate chance of a draw and a lower chance of an away win."
+}

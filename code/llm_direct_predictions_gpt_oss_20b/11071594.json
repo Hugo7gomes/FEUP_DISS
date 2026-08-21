@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.5494505494505494,
+  "draw_probability": 0.2007992007992008,
+  "home_win_probability": 0.24975024975024973,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side has a 60% win rate in their last five matches versus a 20% win rate for the home side. Both teams have similar draw propensities (20%), but the home side has a 60% loss rate while the away side only 20%. Recent news indicates the home team is missing key defensive personnel, whereas the away side retains most of its core squad. These factors suggest a higher likelihood of an away victory, with a moderate chance of a draw and a lower chance of a home win."
+}

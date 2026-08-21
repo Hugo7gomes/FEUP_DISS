@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.4,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Both sides have identical recent points and win/draw/loss rates (0.4/0.2/0.4). Estoril’s recent goal‑for rate (0.32) is double Alverca’s (0.16) and their goal‑against rate (0.44) is higher, indicating a more open game at home. The venue averages (AVGH ≈ 1.45, AGVA ≈ 1.29) suggest a slight home advantage but not decisive. Given the balanced win/draw/loss rates and the modest home edge, the match is best modelled as a 40 % chance for each side to win and a 20 % chance of a draw."
+}

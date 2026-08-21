@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The recent five‑match data shows Moreirense earning 0.2667 points per game with a 20% win rate, while Nacional has only 0.0667 points per game and no wins. Home goals for and against (0.16/0.32) are higher than Nacional’s (0.08/0.32). The average goals per game for Moreirense (1.27) exceeds Nacional’s (0.69). News indicates Moreirense is still in the European race and has shown resilience after a 1-1 draw, whereas Nacional is on a five‑game winless streak. These factors point to a higher likelihood of a home victory.}"
+}

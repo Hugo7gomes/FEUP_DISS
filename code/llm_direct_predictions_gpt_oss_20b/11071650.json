@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.24975024975024973,
+  "draw_probability": 0.2007992007992008,
+  "home_win_probability": 0.5494505494505494,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "SC Braga’s recent home form shows 60% wins and 20% draws in their last five matches, while FC Arouca’s away record is 40% wins and 60% losses. Braga’s goal‑scoring rate (0.36) outpaces Arouca’s (0.24), and Braga’s defense has conceded fewer goals (0.28 vs 0.32). Venue averages (2.0 home goals, 1.31 away goals) also favor the home side. News indicates Braga are missing a few key players but still have a strong squad, whereas Arouca are dealing with injuries and have a less consistent away record. These factors point to a higher likelihood of a home win, with a moderate chance of a draw and a lower chance of an away win."
+}

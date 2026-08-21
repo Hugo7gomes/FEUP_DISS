@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a strong recent form with a 60% win rate and no draws in the last five matches, while the away side has only drawn 80% of its recent games and has never won in that span. Home goal average (1.34) is also higher than the away average (0.69). These factors point to a higher likelihood of a home victory, with a moderate chance of a draw and a lower chance of an away win."
+}

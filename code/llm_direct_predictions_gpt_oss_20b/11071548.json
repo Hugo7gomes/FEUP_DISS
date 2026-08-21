@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.28,
+  "draw_probability": 0.34,
+  "home_win_probability": 0.38,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Both sides have identical recent points, win, draw and loss rates, and similar goal‑for rates. Estoril’s recent home form shows better defensive solidity (only 0.28 goals against per game) compared to Rio Ave’s 0.16, giving the home side a slight edge. The balanced attack and the fact that Estoril has not lost at home in five games suggest a modest advantage for the hosts, while the parity in recent results keeps the draw a strong possibility."
+}

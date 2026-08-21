@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The last‑five form shows the away side (AFS) with a 40% win rate, 60% draw rate, and no losses, while the home side (Moreirense) has a 40% win rate, 20% draw rate, and 40% loss rate. AFS also scores more goals per game (0.36 vs 0.24) and concedes fewer (0.24 vs 0.36). These statistics, combined with the recent unbeaten streak for AFS, suggest a higher likelihood of an away victory, though a draw remains plausible, and a home win is still possible but less likely."
+}

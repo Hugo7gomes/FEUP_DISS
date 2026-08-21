@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Santa Clara’s recent form shows four consecutive matches without a loss and two wins in the last five, while Gil Vicente has not won in their last four games. Home points and win rates are higher for Santa Clara (0.53 points, 0.4 win rate) compared to Gil Vicente (0.33 points, 0.2 win rate). The venue goal averages also favor the home side (0.28 goals for, 0.20 against) versus the away side (0.32 for, 0.40 against). These statistics, combined with the pre‑match news highlighting Santa Clara’s momentum and Gil Vicente’s slump, suggest a higher likelihood of a home victory.}"
+}

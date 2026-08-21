@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.75,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "FC Porto has won all five of its recent matches, scoring 0.32 goals per game and conceding only 0.08, while Estrela da Amadora has a 40 % win rate, 20 % draw rate and 40 % loss rate with 0.44 goals conceded per game. The venue goal averages (2.125 home, 0.575 away) also favour the home side. These statistics point to a strong advantage for Porto, making a home win the most likely outcome."
+}

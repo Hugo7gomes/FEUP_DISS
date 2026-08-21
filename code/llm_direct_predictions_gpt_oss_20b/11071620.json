@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.15136226034308778,
+  "draw_probability": 0.20282542885973764,
+  "home_win_probability": 0.6458123107971746,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Both sides have identical recent points and win rates over their last five matches, but the home side has a higher goals‑for rate (0.44 vs 0.24) and a higher goals‑against rate (0.16 vs 0.04), indicating a more potent attack and a more solid defense. The news notes that the home team is missing a key defender but still retains a strong squad, while the away side has a very solid defensive record and only one injury. Given the home advantage, the stronger attack and the historical dominance of the home side in their head‑to‑head record, the probability of a home win is the highest, with a moderate chance of a draw and a lower chance of an away win."
+}

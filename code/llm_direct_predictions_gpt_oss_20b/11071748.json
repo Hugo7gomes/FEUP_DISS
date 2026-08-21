@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.55,
+  "home_win_probability": 0.10000000000000002,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "Est. Amadora has gone five straight matches without a win and has a 0.0 win rate in the last five games, while FC Famalicão has a 20% win rate and 80% draw rate in their last five matches. The venue goal averages (1.22 for home, 1.1 for away) suggest a low‑scoring encounter. Given the home side’s recent winless streak and the away side’s tendency to draw, the most likely outcome is a draw, with a reasonable chance of an away win and a small chance of a home win."
+}

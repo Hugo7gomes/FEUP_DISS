@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.35,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Both sides have identical points and win rates over their last five matches, but Gil Vicente have a higher recent goals‑for rate (0.32 vs 0.16) and a slightly better goals‑against rate (0.28 vs 0.32). The venue averages also favor the visitors (AGOLSOFR 1.54). The pre‑match report notes Tondela are missing key players and Gil Vicente are eager to regain form, giving the away side a modest edge while still leaving room for a home win or a draw."
+}

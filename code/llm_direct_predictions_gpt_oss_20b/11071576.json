@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.75,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a strong recent form (80% win rate, 86.7% points rate) and a solid defensive record (0.12 goals against in the last five). The away side has a low win rate (20%) and a higher goals‑against rate (0.52). The venue goal averages also favour the home team. Combined, the evidence points to a high probability of a home victory, with a smaller chance of a draw and a low chance of an away win."
+}

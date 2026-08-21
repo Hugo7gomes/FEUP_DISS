@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.4,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The recent five‑match form shows FC Alverca winning 40 % of their games and losing 60 %, while FC Famalicão has a 20 % win rate and 60 % loss rate. Alverca’s goals‑for average (0.16) is lower than Famalicão’s (0.36), but Alverca’s goals‑against average (0.32) matches Famalicão’s (0.32). The venue average goals (AGOLSOFR ≈ 1.27) suggests a low‑scoring match. Combining the stronger recent win rate for Alverca with the higher scoring tendency of Famalicão, a balanced 40 % chance for each side and a 20 % chance of a draw is a reasonable forecast based solely on the supplied statistics and pre‑match news."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.65,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "FC Famalicão have a strong recent form (60 % win rate, no losses in last five) and a solid defensive record (0.12 goals conceded per game). Moreirense have struggled (no wins, 60 % losses, 0.28 goals conceded) and are dealing with injuries. The venue advantage and recent performance give the home side a clear edge, but a draw remains plausible."
+}

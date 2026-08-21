@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.302,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.451,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Both teams have strong recent form, each winning 60% of their last five matches. Braga’s home record shows a higher goal‑scoring rate (≈2.0 goals per game) compared with Famalicão’s 1.08, and the news indicates Braga’s squad is largely fit while Famalicão has no major absences. The slight home advantage and Braga’s higher offensive output give the home side a marginal edge, but the balanced win/draw rates keep the draw and away win probabilities significant."
+}

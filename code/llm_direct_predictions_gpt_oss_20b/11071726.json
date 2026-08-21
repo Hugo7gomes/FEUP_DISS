@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.24977520231791384,
+  "draw_probability": 0.20081926266360275,
+  "home_win_probability": 0.5494055350184833,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The five‑match form shows FC Porto winning 60 % of its home games and conceding only 0.12 goals per game, while FC Arouca has a 60 % win rate away but has been more vulnerable defensively (0.28 goals conceded per game). The venue averages (2.11 goals for Porto, 1.36 for Arouca) suggest a slightly higher scoring home side. Recent news indicates Porto are missing several key defenders but still have a strong squad, whereas Arouca are in good form with four wins in six games. These factors point to a moderate advantage for the home side, with a small chance of a draw and a lower but still realistic chance for an away win."
+}

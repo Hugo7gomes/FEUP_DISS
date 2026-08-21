@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.75,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a strong recent form (0.6 win rate, 0.64 goals for, 0.12 goals against) and a dominant home record, while the away side has a low win rate (0.2) and higher goals conceded. The venue advantage and recent injury concerns for the home team further tilt the balance toward a home victory."
+}

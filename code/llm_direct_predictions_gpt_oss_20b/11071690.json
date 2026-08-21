@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.5494505494505494,
+  "draw_probability": 0.14985014985014983,
+  "home_win_probability": 0.3006993006993007,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show Gil Vicente with a 0.8 win rate and no draws, while Estoril has a 0.6 win rate but also a 0.2 draw rate. Gil Vicente’s recent form (4th place, a win over Braga) and the historical head‑to‑head advantage (last meeting 2‑0 for Gil Vicente) give the away side a clear edge. Estoril’s home goal average (1.58) is higher than Gil Vicente’s away average (0.98), but the overall point and win rates favour the visitors. Hence a moderate probability for an away win, a small chance of a draw, and a lower but non‑negligible chance of a home win.}"
+}

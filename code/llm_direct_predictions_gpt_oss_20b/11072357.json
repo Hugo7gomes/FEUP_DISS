@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Both teams have struggled in their last five matches, with Moreirense winning only 20% and losing 60%, while Estrela da Amadora also has a 20% win rate and 80% loss rate. Home advantage for Moreirense is modest (home points rate 0.27) and the venue goal averages (AVGH 1.20, AGVA 0.61) suggest a low-scoring game. The recent injury list for Moreirense and the managerial change at Estrela da Amadora add uncertainty, making an away win slightly more likely, but a draw remains plausible."
+}

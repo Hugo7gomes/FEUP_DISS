@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Rio Ave’s recent five‑match record shows 60 % wins at home, 20 % draws and 20 % losses, while Alverca has not won in the last five away games and draws 80 % of the time. The venue advantage and the home team’s better form suggest a higher chance of a Rio Ave victory, with a moderate chance of a draw and a low chance of an away win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Based on the five‑match statistics, FC Famalicão has a 40 % win rate and 60 % draw rate, while Estoril Praia has only a 20 % win rate and 80 % loss rate. The goal‑average data shows Famalicão scoring 0.32 goals per match and conceding 0.24, whereas Estoril scores 0.2 and concedes 0.36. The news indicates both teams are on win‑streak droughts, but Famalicão’s recent draws and better defensive record give it a slight edge. The probabilities reflect a higher chance for Famalicão to win, a moderate chance for a draw, and a lower chance for Estoril to win."
+}

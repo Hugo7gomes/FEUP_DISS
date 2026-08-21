@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.55,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Based on the five‑match statistics, Benfica has a strong recent form (80% win rate, 0.44 goals for, 0.08 goals against) and a high points rate, while Santa Clara has struggled (0.0 win rate, 0.8 loss rate, 0.4 goals against). The news indicates a key player (Fred Aursnes) is out and the home team is still adjusting to a new coach, which further favours Benfica. The probabilities sum to 1."
+}

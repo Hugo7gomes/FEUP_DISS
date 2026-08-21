@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.75,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Sporting’s recent form shows a 0.8 win rate and 0.68 goals for per game, while Rio Ave has only a 0.2 win rate and 0.24 goals for. The home venue averages 2.93 goals, far higher than the away average of 0.93, and Sporting’s last five matches have been unbeaten. These factors strongly favour a Sporting victory, with a moderate chance of a draw and a small chance of an away win."
+}

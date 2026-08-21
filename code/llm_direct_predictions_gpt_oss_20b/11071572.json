@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.75,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.1,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show Sporting winning 80 % of their recent games, scoring 0.72 goals per game and conceding only 0.08, while Arouca has won only 40 % of theirs, scored 0.20 and conceded 0.20. The news confirms Sporting’s strong squad and recent Champions League success, whereas Arouca is still recovering from a 6‑0 loss and has key absences. These facts point to a high likelihood of a Sporting win, a moderate chance of a draw, and a low chance of an Arouca victory."
+}

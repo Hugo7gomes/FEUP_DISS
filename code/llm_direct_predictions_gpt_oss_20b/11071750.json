@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.15789473684210525,
+  "draw_probability": 0.2631578947368421,
+  "home_win_probability": 0.5789473684210527,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The away team, Estoril Praia, has a very low points rate (0.0667) and no wins in the last five matches, while the home team, FC Alverca, has a strong points and win rate (0.6). The home team also has a higher average goals scored (0.28) than the away team (0.16). The venue averages show that the home team scores about 1.06 goals per game, and the away team averages 1.46, but the overall match is likely to draw or win for the home side. The probability of a draw is 0.25, and the probability of a home win is 0.6."
+}

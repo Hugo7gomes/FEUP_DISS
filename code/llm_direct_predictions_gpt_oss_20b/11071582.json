@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.30000000000000004,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show the home side has a low win rate (0.20) and a high draw rate (0.60), while the away side has a higher win rate (0.40) and a lower loss rate (0.60). Goal averages favour the home team (1.35 goals for) but the away team has a better defensive record (1.12 goals against). Recent news indicates Gil Vicente has struggled after a defeat and is missing key players, whereas Famalicão has won its last two matches and is returning to form. These factors together suggest a moderate chance of an away win, a reasonable chance of a draw, and a smaller but still realistic chance of a home win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.302,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.451,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "In the last five matches, Nacional has a 40 % win rate and 60 % loss rate at home, while Vitória SC has a 40 % win rate and 40 % loss rate away. The home team’s average goals per game (1.33) slightly exceeds the away team’s (1.04), and the overall goal average for the match (1.36) suggests a modest scoring chance. The news indicates Nacional will field key defenders and a fast‑paced attack, while Vitória SC is missing a central midfielder and may rotate players. These factors give the home side a modest edge, leading to a higher probability for a home win, a moderate chance of a draw, and a lower but still realistic chance for an away win."
+}

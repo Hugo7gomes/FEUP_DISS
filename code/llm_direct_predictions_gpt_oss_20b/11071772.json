@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Based on the recent form, Sporting has a higher win rate (0.8) and a lower goals‑against rate (0.08) than Braga, while Braga’s home form is strong but their goals‑against rate is higher (0.2). The venue averages show Sporting’s average goals for (2.456) is higher than Braga’s (2.022). These factors suggest Sporting has a better chance to win, but the strong home form of Braga keeps the draw probability significant."
+}

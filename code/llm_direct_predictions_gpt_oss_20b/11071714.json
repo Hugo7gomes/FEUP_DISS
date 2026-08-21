@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.75,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.1,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side, FC Porto, has a five‑match points rate of 0.867 and a win rate of 0.8, with an average of 0.48 goals scored and only 0.16 conceded. The home side, Estrela da Amadora, has a points rate of 0.2, a win rate of 0.2 and a loss rate of 0.8, scoring only 0.2 goals and conceding 0.24 on average. The venue averages (1.22 home, 1.71 away) also favour the away team. Recent news confirms Porto’s squad strength and the absence of key defenders for Amadora, reinforcing the imbalance. Thus the model assigns a high probability to an away win, a modest chance of a draw, and a low chance of a home win."
+}

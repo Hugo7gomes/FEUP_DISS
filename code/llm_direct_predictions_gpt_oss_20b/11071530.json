@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4736842105263158,
+  "draw_probability": 0.2631578947368421,
+  "home_win_probability": 0.2631578947368421,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away team has a higher points and win rate over the last five matches, and the home team has a very low win rate. The match is likely to be a strong competition."
+}

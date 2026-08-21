@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.42857142857142866,
+  "draw_probability": 0.23809523809523814,
+  "home_win_probability": 0.33333333333333337,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away team has a higher recent win rate (0.6 vs 0.2) and a lower goals‑against rate, indicating strong defense. The home team’s recent performance is weaker, with a 0.6 loss rate. The venue averages show the home side scores 1.66 goals per match, while the away side averages 1.04, suggesting the home side may struggle to score. The news reports a new coach for the home team, which could lead to instability. The away team’s recent 7‑point gain in the league standings,  "
+}

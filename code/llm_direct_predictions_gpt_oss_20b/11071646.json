@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.55,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away team has a strong recent form with a 60% win rate in the last five matches, scoring 0.64 goals per game and conceding only 0.36. The home team has struggled, with a 0% win rate and a high loss rate of 80%, and a defensive weakness ( 0.52 goals against per game).  The venue average shows a higher average for away goals ( 1.568) than for home goals ( 0.714).  This suggests that the match will likely be a win for the away team."
+}

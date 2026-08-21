@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.5494505494505494,
+  "draw_probability": 0.24975024975024973,
+  "home_win_probability": 0.2007992007992008,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show Rio Ave winning 60 % of their games, drawing 20 % and losing only 20 %, while Vitória SC has a 40 % win rate, 20 % draw and 40 % loss rate. The recent news highlights Rio Ave’s improving form and defensive solidity, whereas Vitória SC’s performance has been irregular. Combining the stronger recent results for the away side with the home team’s weaker recent form gives a higher probability for an away victory, a moderate chance of a draw, and a lower chance of a home win."
+}

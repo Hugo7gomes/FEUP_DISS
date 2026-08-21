@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.65,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has an unbeaten streak in the last five matches, a 60% win rate, and a very low goals‑against average (0.16). The away team has a 60% win rate but also a 40% loss rate and a higher goals‑against average (0.28). The venue goal averages (2.93 for home, 1.09 for away) further favor the home side. Recent news highlights the home team’s dominance at Alvalade and the away team’s struggles away, supporting a higher probability for a home win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.702,
+  "draw_probability": 0.149,
+  "home_win_probability": 0.149,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Rio Ave has lost all five recent matches, scored only 0.04 goals per game and conceded 0.52, while FC Famalicão has won 60% of its last five games, scored 0.32 goals per game and conceded only 0.28. The news highlights Rio Ave’s poor form and key departures, whereas Famalicão is in a strong run with four wins in six games. These statistics and recent performance trends strongly favour an away victory."
+}

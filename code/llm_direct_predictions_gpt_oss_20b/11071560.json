@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Casa Pia AC shows a higher recent win rate (0.20 vs 0.00), better goal‑for average (0.16 vs 0.08) and a stronger defensive record (0.32 vs 0.52). The news notes key absences for AFS and a lack of victories, while Casa Pia is seeking its first win of the season. These factors give the home side a statistical edge, though AFS still has a realistic chance of a draw or upset."
+}

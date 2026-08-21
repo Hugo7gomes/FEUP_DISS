@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.28,
+  "draw_probability": 0.22,
+  "home_win_probability": 0.5,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Based on the last five matches, FC Porto has a 60% win rate and 20% draw rate, while Benfica has an 80% win rate and 20% draw rate. The venue has a higher average goal count for Benfica (2.78) than for FC Porto (1.67). The news reports highlight Benfica’s strong home form and recent unbeaten streak, and FC Porto’s recent …"
+}

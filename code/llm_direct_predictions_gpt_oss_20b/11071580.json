@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The recent form shows both sides struggling – Rio Ave has a 60% loss rate in their last five matches, while Arouca has a 40% loss rate. Rio Ave also lost a key attacker, and Arouca is missing a defender due to suspension. Goal averages are similar (1.39 vs 1.30). These factors give a slight advantage to the away side, but the balanced head‑to‑head record keeps the draw a realistic possibility."
+}

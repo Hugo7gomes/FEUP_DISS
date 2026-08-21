@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.15,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.65,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Sporting’s recent five‑match record shows 80 % wins and a very low goals‑against rate (0.12), while Nacional’s away form is weak (20 % wins, 36 % goals‑against). The venue advantage at Estádio José Alvalade further favours the home side. These factors point to a strong probability for a Sporting win, with a moderate chance of a draw and a smaller chance of an away win."
+}

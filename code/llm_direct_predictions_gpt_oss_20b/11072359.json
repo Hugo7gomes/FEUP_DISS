@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35000000000000003,
+  "draw_probability": 0.30000000000000004,
+  "home_win_probability": 0.35000000000000003,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Both sides have identical recent form: 0.4 win rate, 0.2 draw, 0.4 loss, and similar goal rates. The home team has a slight venue advantage (AVGH 1.35 vs AGVA 1.0), but the away team’s goal‑for rate is higher (0.28 vs 0.28 equal). News indicates Rio Ave is fighting for survival while Gil Vicente is chasing European spots, suggesting both teams are highly motivated. With no clear statistical edge, the probabilities are split evenly, with a modest draw probability reflecting the balanced nature of the matchup."
+}

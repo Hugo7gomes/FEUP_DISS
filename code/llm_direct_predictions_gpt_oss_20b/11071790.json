@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3496503496503497,
+  "draw_probability": 0.2497502497502498,
+  "home_win_probability": 0.4005994005994007,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Both teams have identical points, win, draw and loss rates over their last five matches, and similar defensive records. The home side has a slightly higher recent goals‑for rate (0.28 vs 0.20) and has won its last match, giving it a marginal advantage. The venue average goals (1.32 home, 0.81 away) also favours the home side. Therefore the probabilities are weighted slightly toward a home win, with a moderate chance of a draw and a smaller but still realistic chance of an away win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.55,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.2,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The last five matches show Rio Ave with a 20% win rate and 80% loss rate, scoring only 0.12 goals per game and conceding 0.52. Moreirense has a 40% win rate, 60% loss rate, scores 0.16 goals per game and concedes only 0.20. The venue averages (1.36 goals at home, 1.07 away) also favor Moreirense. Recent news highlights Rio Ave’s loss of key attackers and a string of defeats, while Moreirense is still competitive. These factors point to a higher probability of an away win, with a moderate chance of a draw and a lower chance of a home win."
+}

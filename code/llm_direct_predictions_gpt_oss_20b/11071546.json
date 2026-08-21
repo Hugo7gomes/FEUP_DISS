@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Recent five‑match data shows Moreirense winning only 20% of games but drawing 40%, while Arouca has a 20% win rate and no draws. Moreirense’s home form is slightly better than Arouca’s away form. News indicates Moreirense is missing several key players and has a very short bench, whereas Arouca is also without two of its top scorers. The combination of Moreirense’s home advantage and Arouca’s injury issues gives Moreirense a moderate edge, but the lack of a strong attacking lineup for Arouca keeps the draw and away win probabilities non‑zero."
+}

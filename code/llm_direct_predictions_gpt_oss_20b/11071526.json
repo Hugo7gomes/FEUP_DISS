@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.55,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.25,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away team SC Braga has a higher recent points rate (0.53) and win rate (0.40) than the home side CD Tondela, which has a low points rate (0.20) and win rate (0.20). Braga’s recent form and the news highlighting their struggles but also the return of key player Zalazar suggest they are more likely to secure a win. Tondela’s poor recent results and low goal‑scoring rate (0.20) reduce their chances of a home victory, while the possibility of a draw remains moderate."
+}

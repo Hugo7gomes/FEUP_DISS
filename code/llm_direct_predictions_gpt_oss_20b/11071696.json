@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a strong recent win rate (60%) and a solid defensive record, while the away side has a lower win rate (20%) and a higher loss rate (60%). Goal‑scoring averages also favor the home team (1.24 vs 0.71). The pre‑match news highlights the home team’s recovery and defensive solidity, and the away team’s recent struggles and lack of recent wins. These factors together suggest a higher likelihood of a home victory, with a moderate chance of a draw and a smaller chance of an away win."
+}

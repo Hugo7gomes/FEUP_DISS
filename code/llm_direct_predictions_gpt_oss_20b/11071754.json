@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Based on the historical statistics, the away team (Nacional) has a higher win rate (0.6) and a lower goals‑against rate (0.16) compared to the home team (Santa Clara). The home team’s recent form shows more losses and a higher goals‑against rate, while the away team’s recent victories give them a better chance to secure a win. The draw probability is lower because the teams’ recent performances suggest a clear advantage for the away side."
+}

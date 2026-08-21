@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.55,
+  "home_win_probability": 0.2,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "The home side has a very poor recent form (0 wins, 80% loss rate) and low goal‑scoring average, while the away side has a better defensive record and higher goal‑for rate. Both teams have zero recent wins, but the away team’s higher draw rate (60%) and better goal statistics suggest a higher chance of a positive result for them. The home team’s low win rate and high loss rate reduce their chances of a win, making a draw the most likely outcome."
+}

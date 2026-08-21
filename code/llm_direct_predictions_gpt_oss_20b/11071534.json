@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "FC Alverca’s recent form shows 40 % wins and 60 % losses at home, with no draws, and a low goal‑for rate (0.12). Moreirense, in contrast, has 40 % wins, 40 % draws and only 20 % losses away, with a higher goal‑for rate (0.24). The overall average goals per match (AGOLSOFR ≈ 1.37) suggests a modest scoring game. Combining these facts, the odds lean slightly toward an away win, with a reasonable chance of a draw, and a smaller chance for a home victory.}"
+}

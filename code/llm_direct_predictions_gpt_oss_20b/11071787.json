@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3,
+  "draw_probability": 0.4,
+  "home_win_probability": 0.3,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "Both sides have identical recent form and similar goal rates; home advantage is modest and historical head‑to‑head favours Rio Ave but only slightly. The balanced stats suggest a high chance of a draw, with equal chances for each side to win."
+}

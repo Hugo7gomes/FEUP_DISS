@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.302,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.451,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The five‑match data show the home side has a 20% win rate, 40% draw rate and 40% loss rate, while the away side has a 20% win rate, 20% draw rate and 60% loss rate. The home team also averages 1.4 goals per game, whereas the away team averages 0.907, indicating a higher offensive output at home. The news highlights the home side’s recent struggles but also notes their stronger attacking threat and the away side’s defensive focus. Combining these factors, the home team is given the highest probability, with a moderate chance of a draw and a lower but non‑negligible chance of an away win."
+}

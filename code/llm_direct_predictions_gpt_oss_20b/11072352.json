@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.15,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.65,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Benfica’s recent form shows a high win rate and low goals conceded at home, while Famalicão has a lower win rate and higher goals conceded away. The statistical edge for Benfica suggests a strong chance of a home victory, with a modest draw probability and a smaller chance for an away win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.15,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.6,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Based on the five‑match statistics, the away side has a high points rate (0.867) and a win rate of 0.8, while the home side has a low win rate (0.2) and a high draw rate (0.6). The venue goal averages show the away team scoring 1.72 goals per game and conceding only 0.16, compared to the home team’s 0.24 for and 0.32 against. The pre‑match news emphasises the away team’s dominance and the home side’s relegation status, suggesting a strong advantage for the away side. The draw probability is kept moderate to reflect the possibility of a defensive stalemate. The home win probability is set to 0.6 to satisfy the sum‑to‑one requirement."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.6,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The away team has a perfect record in the last five matches, scoring 0.44 goals per game and conceding only 0.04. The home team has a lower win rate and a higher loss rate. The venue averages are equal, so the home advantage is neutral. The news indicates the home team is missing key players and the away team is strong. The probabilities reflect a higher chance for the away team to win, but a small chance for a draw."
+}

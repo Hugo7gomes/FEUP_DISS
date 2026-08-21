@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.202,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.551,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The five‑match form shows CD Tondela with a 20% win rate, 60% draw rate and only 20% loss rate, while Santa Clara has 0% wins, 20% draws and 80% losses. Tondela’s goals‑for and against rates (0.2 and 0.24) are better than Santa Clara’s (0.16 and 0.36). The pre‑match news highlights Tondela’s recent improvement and Santa Clara’s long winless streak. These factors point to a higher likelihood of a home victory, with a moderate chance of a draw and a lower chance of an away win."
+}

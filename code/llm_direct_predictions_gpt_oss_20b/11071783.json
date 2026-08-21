@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.75,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Benfica’s recent form shows a 60% win rate and no losses in the last five matches, while Estoril has a 40% win rate and 40% loss rate. Benfica’s average goals for (0.4) and against (0.16) are superior to Estoril’s (0.32 for, 0.36 against). The historical head‑to‑head record heavily favours Benfica (57 wins out of 76). These factors point to a strong advantage for the home side, with a modest chance of a draw and a low chance of an away win."
+}

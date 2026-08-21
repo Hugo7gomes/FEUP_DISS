@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.7,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.15,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side has a 0.8 win rate and 0.2 loss rate over the last five matches, while the home side has only a 0.4 win rate and a 0.4 loss rate. The away team’s average goals for (1.80) also exceeds the home team’s (1.46), and the away team’s goals against (0.16) is far lower than the home team’s (0.44). These statistical indicators, combined with the news that the away team is in a strong form and the home team is on a four‑game winless streak, point to a higher likelihood of an away victory. Hence the probabilities are weighted heavily toward an away win.}"
+}

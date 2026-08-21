@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The last‑five data show Santa Clara has a 20% win rate and 40% draw rate, while Famalicão has a 20% win rate and 80% loss rate. Famalicão’s goal‑scoring average (1.12) slightly exceeds Santa Clara’s (0.96), suggesting a marginal offensive edge. The news indicates Santa Clara is struggling for wins and may need a response, whereas Famalicão is aiming for European qualification and has improved defensively. Combining the statistical edge for Famalicão with the home team’s recent lack of victories, the probabilities are set to favor an away win, a draw, and a home win in roughly a 35/35/30 split.}"
+}

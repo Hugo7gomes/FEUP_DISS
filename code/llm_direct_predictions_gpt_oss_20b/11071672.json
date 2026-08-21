@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.30000000000000004,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The last‑five statistics show the away side, FC Alverca, has a 40% win rate and 40% draw rate, while the home side, Nacional, has only a 20% win rate and 20% draw rate, with a 60% loss rate. Additionally, the pre‑match news highlights significant absences for Nacional and recent consecutive victories for Alverca, reinforcing the statistical advantage for the visitors. This evidence supports a higher probability for an away win, a moderate chance of a draw, and a lower chance of a home win."
+}

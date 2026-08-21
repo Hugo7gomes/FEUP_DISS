@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.05,
+  "draw_probability": 0.1,
+  "home_win_probability": 0.85,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "FC Porto has a perfect 5‑match win record, averages 0.4 goals scored and only 0.04 conceded, while AFS has never won, 60 % loss rate, 0.16 goals scored and 0.6 conceded. The news confirms Porto’s dominance and AFS’s defensive weakness, making a home win overwhelmingly likely."
+}

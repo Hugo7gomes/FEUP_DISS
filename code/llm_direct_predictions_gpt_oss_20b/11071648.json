@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.55,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.25,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match form shows FC Porto winning 60 % of their recent games, drawing only 20 % and losing 20 %, while Nacional has won only 20 % of its last five, drawing 40 % and losing 40 %. Porto’s recent away record is almost flawless (10 wins in 11 away games) and they have a strong defensive record. The news highlights Porto’s superior squad depth, recent goal‑scoring streaks and the fact that they are the league leaders, whereas Nacional is fighting for stability. These factors give Porto a clear advantage, but the home side’s recent unbeaten home run and the possibility of a draw keep the probabilities balanced."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.75,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Sporting’s recent form shows a 66.7% points rate and 60% win rate over the last five matches, with a strong goal‑for average of 0.44 and a low 0.24 goals‑against rate. In contrast, CD Tondela have only 13.3% points, no wins, and a high 60% loss rate, scoring just 0.08 goals per game while conceding 0.44. The venue advantage at José Alvalade further boosts Sporting’s chances. These disparities lead to a high probability of a Sporting win, a modest chance of a draw, and a low chance of a Tondela victory."
+}

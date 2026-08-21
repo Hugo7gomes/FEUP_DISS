@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.65,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.20000000000000004,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The last‑five‑match data shows Benfica (away) with a 0.7333 points rate, 60% win rate, 48% goals for and only 24% goals against, while Estoril (home) has a 0.1333 points rate, 0% win rate, 12% goals for and 28% goals against. The venue averages (AVGH 1.52, AGVA 1.82) also favour the away side. Pre‑match news highlights Benfica’s unbeaten run, Mourinho’s confidence, and Estoril’s seven‑game winless streak, reinforcing the statistical edge for Benfica. Thus the model assigns a higher probability to an away win, a moderate chance of a draw, and a lower chance of a home win."
+}

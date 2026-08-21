@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.75,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Estoril Praia’s recent form shows three consecutive wins and a high points rate (0.8), with a strong attack (0.72 goals for) and solid defense (0.32 goals against). In contrast, CD Tondela has only one win in five matches, a low points rate (0.27), and a weak attack (0.12 goals for) while conceding 0.24. The venue advantage and the news highlighting Estoril’s momentum further support a high probability of a home victory."
+}

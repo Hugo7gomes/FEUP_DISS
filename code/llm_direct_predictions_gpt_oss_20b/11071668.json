@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.10179640718562874,
+  "draw_probability": 0.15169660678642713,
+  "home_win_probability": 0.7465069860279441,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side, Rio Ave, has won 4 of its last 5 matches (80% win rate) and has a high points rate of 0.8, while the away side, AFS, has not won any of its last 5 games and only 20% points rate. The goal‑scoring rates also favor Rio Ave (0.32 goals for vs 0.04 for AFS). These recent form indicators strongly suggest a home advantage, leading to a high probability for a home win, a moderate chance of a draw, and a low chance of an away win."
+}

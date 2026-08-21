@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.75,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Benfica’s recent five‑match record shows 80 % wins at home, 0.4 goals scored and only 0.12 conceded per game, while Moreirense has only 20 % wins, 0.08 goals scored and 0.24 conceded. The home advantage at Estádio da Luz is strong, and recent news highlights Mourinho’s confidence and a full squad for Benfica. These factors give Benfica a clear edge, though a draw or away win remain possible."
+}

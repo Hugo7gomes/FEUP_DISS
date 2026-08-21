@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.30000000000000004,
+  "draw_probability": 0.35000000000000003,
+  "home_win_probability": 0.35000000000000003,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "Both sides have identical points and win/draw/loss rates over the last five matches, but the home side has a higher goals‑for rate (0.28 vs 0.12) and a slightly better defensive record (0.52 vs 0.36). The news indicates the away team is still finding its identity after a poor start, while the home side has been improving steadily. These factors give a modest advantage to the home side, but the overall parity keeps the draw and away win probabilities significant."
+}

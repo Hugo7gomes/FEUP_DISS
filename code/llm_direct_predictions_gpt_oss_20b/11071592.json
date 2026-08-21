@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.65,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.2,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The last five matches show Santa Clara with no wins and a high loss rate, while Estoril Praia has a strong win rate of 80 % and no draws. Goal averages also favor Estoril, scoring 0.6 goals per game versus Santa Clara’s 0.12, while both concede similar amounts. These statistics suggest a higher likelihood of an Estoril victory, with a moderate chance of a draw and a lower chance of a Santa Clara win."
+}

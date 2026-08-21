@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.75,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "SC Braga’s recent form shows 60 % win rate, no losses, and a solid defensive record (0.2 goals conceded per game) at home, while Rio Ave has a 20 % win rate, 80 % loss rate, and a high goals‑against average (0.56). The pre‑match report highlights Braga’s confidence and offensive potency versus Rio Ave’s struggling attack and recent three‑game goal drought. These factors strongly favour a Braga victory, with a modest chance of a draw and a low chance of a Rio Ave win."
+}

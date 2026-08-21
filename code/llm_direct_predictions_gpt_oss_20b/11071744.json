@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The last‑five data show Moreirense has a higher win rate (0.40 vs 0.20) and similar goal‑scoring rates, while Tondela’s recent form is weaker. The venue goal averages (0.6875 home, 1.06 away) also favour the visitors. Combined, the evidence points to a modest edge for Moreirense, a reasonable draw chance, and a still‑viable home win probability."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.7,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.15,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The home side, FC Arouca, has lost all five of its recent matches and has not secured any points, while the away side, FC Alverca, has a positive points rate and a 40% win rate in its last five games. The venue goal averages also favor the visitors, with a higher average goal output and lower goals conceded. These factors suggest a strong advantage for the away team, though a draw remains a realistic possibility."
+}

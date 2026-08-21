@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The last‑five data show FC Alverca with a higher win rate (0.4 vs 0.2) and a lower draw rate, indicating a more decisive style. FC Famalicão has a very high draw rate (0.8) and no recent losses, suggesting a cautious approach. Venue averages (1.34 home, 1.06 away goals) are similar, so neither side has a clear scoring advantage. Overall, the evidence points to a slightly better chance for the away side, a moderate chance for a draw, and a lower but still realistic chance for the home side to win."
+}

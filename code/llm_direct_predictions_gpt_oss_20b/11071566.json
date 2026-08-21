@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a 40% win rate and 20% draw rate in their last five matches, while the away side has no wins and only 40% draws. Home goal‑for and against rates are slightly higher than the away side’s, and the venue averages (1.31 home, 1.0 away) favour the home team. The pre‑match news also notes Moreirense’s recent form and home advantage, giving the home side a clear edge."
+}

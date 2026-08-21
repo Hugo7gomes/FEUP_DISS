@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.202,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.551,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Benfica’s recent five‑match record shows 60 % wins, 40 % draws and no losses, with a higher goal‑for average (0.44) than Braga’s (0.24). Braga’s last five include 40 % wins, 40 % draws and 20 % losses. The venue statistics also favour Benfica, who have a higher average of goals scored at home. Pre‑match reports highlight Mourinho’s confidence and Braga’s motivation, but the statistical edge remains with Benfica, leading to a higher probability for a home win."
+}

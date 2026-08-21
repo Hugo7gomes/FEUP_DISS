@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.302,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.451,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The five‑match form shows CD Tondela with a 20 % win rate and 60 % draw rate at home, while AFS has only a 20 % win rate and 40 % draw rate away. Tondela’s recent goal‑scoring average (0.28) is higher than AFS’s (0.12), and their defensive record (0.24 against) is slightly better than AFS’s (0.16). The historical head‑to‑head record favours Tondela (two wins, one draw). All these factors point to a modest advantage for the home side, but the low win rates and high draw rates for both teams keep the draw probability significant. The probabilities above reflect a 45 % chance of a Tondela win, 25 % chance of a draw, and 30 % chance of an AFS win."
+}

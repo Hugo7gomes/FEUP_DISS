@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Sporting’s recent form shows a 0.8 win rate and 0.8667 points per game over the last five matches, with a high goal‑for average of 2.89 and a very low goals‑against rate of 0.12. Santa Clara, while unbeaten in their last five, has a lower win rate (0.6) and a much lower goal‑for average (0.28). The venue advantage for Sporting (Alvalade) and the absence of key Santa Clara players noted in the news further tilt the balance toward a Sporting win, though a draw remains plausible."
+}

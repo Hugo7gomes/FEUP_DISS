@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.20000000000000004,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home side has a higher recent win rate (40 %) and a better goal‑scoring average (1.31) compared to the away side (20 % win, 0.63 goals). Recent news highlights a positive turnaround for the home team under a new tactical setup, while the away side is still struggling to avoid relegation. These factors suggest a moderate advantage for the home side, with a reasonable chance of a draw and a smaller but non‑zero chance of an away win."
+}

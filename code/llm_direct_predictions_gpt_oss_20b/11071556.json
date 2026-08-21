@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The away side has a higher recent win rate (0.8 vs 0.6) and a lower goals‑against rate (0.12 vs 0.28), indicating stronger defense and attack. The home side’s recent form is solid but slightly less dominant. Considering the venue advantage for Braga and the balanced recent performances, a moderate edge is given to Porto while still leaving a significant chance for Braga to win or draw."
+}

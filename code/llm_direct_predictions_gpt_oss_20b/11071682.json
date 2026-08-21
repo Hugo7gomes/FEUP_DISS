@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.10179640718562874,
+  "draw_probability": 0.15169660678642713,
+  "home_win_probability": 0.7465069860279441,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "FC Porto’s recent form shows a 73% points rate with 60% wins and no losses in the last five matches, while CD Tondela has a 20% points rate, zero wins and 40% losses. Porto’s goal‑scoring rate (0.48) far exceeds Tondela’s (0.16), and Porto concedes only 0.24 goals per game versus Tondela’s 0.40. The venue averages (2.15 home goals, 0.77 away goals) also favour the home side. These statistics, combined with the pre‑match news highlighting Porto’s dominance and Tondela’s defensive struggles, support a high probability of a home win, a moderate chance of a draw, and a low chance of an away win."
+}

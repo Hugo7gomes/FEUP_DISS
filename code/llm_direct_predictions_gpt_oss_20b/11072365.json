@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show Vitória SC winning 60% of their recent games, while Sporting have only 40% wins and a 20% loss rate. Both teams score similarly (0.36 goals per game), but Vitória’s defense is tighter (0.16 goals against vs. Sporting’s 0.28). Recent news highlights Sporting’s poor form and injury concerns, whereas Vitória have been on a winning streak and are motivated to finish the season strongly. These factors point to a higher probability of an away win, with a moderate chance of a draw and a lower but still realistic chance of a home win."
+}

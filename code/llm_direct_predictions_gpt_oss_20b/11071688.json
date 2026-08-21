@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.30000000000000004,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show FC Famalicão winning 60 % of home games but drawing none, while Casa Pia have a 40 % win rate and 40 % draw rate away. Casa Pia’s recent unbeaten run, including a win over the league leader, suggests they are in good form. Famalicão’s home advantage is moderate, but their recent loss away and the lack of draws in the last five games reduce the likelihood of a home win. Combining these factors points to a higher probability for an away win, with a reasonable chance of a draw, and a smaller chance of a home victory."
+}

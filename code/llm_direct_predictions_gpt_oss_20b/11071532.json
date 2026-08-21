@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.35,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The last five matches show Est. Amadora with a 40% win rate and 0.4 goals for, while Estoril Praia also has a 40% win rate but scores 0.36 goals for and concedes 0.44. Estoril’s higher goals‑for rate and slightly better points per game (0.467 vs 0.533) suggest a marginal edge for the visitors, though the home side’s recent 0.4 win rate and 0.4 draw rate keep the contest close. The venue averages (1.23 home, 1.43 away) and the overall goal average of 2.07 support a competitive match with a small advantage for the away team. Hence the probabilities are set with a slight tilt toward an away win, a moderate chance of a draw, and a lower but still realistic chance of a home win."
+}

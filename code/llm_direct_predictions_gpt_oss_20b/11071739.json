@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.55,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.2,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side, Vitória SC, has a recent five‑match win rate of 60 % and a lower goals‑against rate (0.16) than the home side (0.28). The home team’s recent form shows only 20 % wins and a higher loss rate (40 %). Goal‑scoring averages are similar, but the away team’s defensive solidity and better recent results give it a clear edge, while the home side’s weaker record keeps the draw and home‑win probabilities lower."
+}

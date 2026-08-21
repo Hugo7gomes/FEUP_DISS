@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show the home side has a low win rate (20%) and a high draw rate (60%), while the away side has a 20% win rate but a 60% loss rate, indicating more volatility. Recent news highlights the home team missing key players and a managerial change, whereas the away side has maintained stability and a recent positive run. These factors suggest the away side has a better chance of winning, with a moderate draw probability and a lower but still realistic chance for the home side to secure a win."
+}

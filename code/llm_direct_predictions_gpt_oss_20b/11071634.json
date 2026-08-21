@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.30000000000000004,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show the home side has not won any game, drawing 40 % and losing 60 %, while the visitors have won 40 % of their last five, drawing 20 % and losing 40 %. The home team averages only 0.6 goals per game, whereas the visitors average 1.1. These figures, combined with the news that the home side is looking to return to victory after a recent draw and the away side is eager to secure three points after a loss, suggest a higher likelihood of an away win, a moderate chance of a draw, and a lower but still non‑zero chance of a home win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.55,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.20000000000000004,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side, SC Braga, has a higher recent points rate (0.467) and a win rate of 0.4 over the last five matches, while Moreirense has a win rate of 0.0 and a loss rate of 0.6. Braga’s goals‑for and goals‑against rates are equal to Moreirense’s, but the overall average goals per match for Braga (1.81) is higher than Moreirense’s (1.23). The news indicates Moreirense is dealing with injuries and a poor run, whereas Braga remains a strong side with a solid squad depth. These factors point to a higher likelihood of an away victory, with a moderate chance of a draw and a lower chance of a home win."
+}

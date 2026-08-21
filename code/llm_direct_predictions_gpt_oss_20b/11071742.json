@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.45,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Recent form shows Gil Vicente winning 40% of their last five and drawing 40%, while Arouca has a 40% win rate but also a 40% loss rate. Gil Vicente’s goal‑scoring average (1.46) exceeds Arouca’s (1.28), and key Arouca players are injured. These factors give Gil Vicente a slight edge, leading to a higher home‑win probability."
+}

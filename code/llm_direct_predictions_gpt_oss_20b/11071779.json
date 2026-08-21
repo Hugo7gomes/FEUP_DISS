@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.7,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.15,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side, Sporting, has a strong recent form with an 80% win rate and 86.7% points rate over their last five matches, while the home side, Gil Vicente, has not won any of their last five games and only 26.7% points. Sporting’s goal‑scoring rate (0.76) far exceeds Gil Vicente’s (0.20) and their defensive record (0.08 against) is markedly better than Gil Vicente’s 0.24 against. The venue statistics also show Sporting’s average goals for (2.52) versus Gil Vicente’s 1.34. These quantitative indicators point to a high probability of an away victory, with a smaller chance of a draw or home win."
+}

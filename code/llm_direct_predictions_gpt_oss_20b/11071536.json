@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.55,
+  "home_win_probability": 0.1,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "The home side has a recent streak of five consecutive draws and no wins in the last five matches, indicating a defensive but low-scoring pattern. The away team has a 20% win rate and 36% goals for in the same period, showing some offensive capability. Venue averages show the home side scores 1.33 goals per game while the away side averages 0.69, suggesting the home team may hold the draw but the away side’s recent form gives it a better chance to break the stalemate. Hence a higher probability is assigned to a draw, with a moderate chance for an away win and a smaller chance for a home win."
+}

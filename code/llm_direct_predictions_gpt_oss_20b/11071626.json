@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.78,
+  "draw_probability": 0.12,
+  "home_win_probability": 0.1,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Casa Pia’s recent form shows only 20 % wins, 40 % draws and 40 % losses, with a low goal‑for rate (0.16) and a higher goal‑against rate (0.36). Benfica, in contrast, has an 80 % win rate, 86.7 % points rate and a strong goal‑for rate (0.48) versus a low goal‑against rate (0.16). The pre‑match news confirms Benfica’s injury to Tomás Araújo but still leaves a solid squad, while Casa Pia faces suspensions and a lack of recent victories. These factors point to a high probability of a Benfica win, a modest chance of a draw, and a low chance of a Casa Pia win."
+}

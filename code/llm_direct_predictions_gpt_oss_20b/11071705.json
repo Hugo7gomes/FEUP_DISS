@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.4,
+  "draw_probability": 0.3,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The home side has not won in their last five matches and has a high loss rate, while the away side has a 20% win rate in the same period. Both teams have low goal-scoring rates, suggesting a low-scoring game. The away team’s better recent form and the home team’s struggles point to a higher chance of an away victory, but the balanced goal averages keep a draw and a home win within realistic bounds."
+}

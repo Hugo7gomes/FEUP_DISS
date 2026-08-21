@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.7,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "SC Braga’s recent form shows a 0.8 win rate and strong goal‑scoring (0.52 goals for) with only 0.16 goals conceded in their last five matches, while Santa Clara has a 0.4 win rate and 0.2 goals for. Braga also holds a home advantage with an average of 1.13 goals per home match. The news highlights Braga’s momentum and historical dominance over Santa Clara, supporting a high probability of a home win, a moderate chance of a draw, and a lower chance of an away win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.102,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.651,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "FC Porto’s recent form shows 60 % wins, 40 % draws and no losses in the last five home games, while Moreirense has only 20 % wins, 40 % draws and 40 % losses in their last five away matches. The goal‑scoring rates (0.32 for Porto, 0.20 for Moreirense) and defensive rates (0.16 for Porto, 0.32 for Moreirense) further favour the home side. News reports highlight Porto’s confidence and strong squad rotation, whereas Moreirense face injury concerns and a poor recent run. All evidence points to a high probability of a Porto win, with a modest chance of a draw and a low chance of an away win."
+}

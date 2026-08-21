@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3888888888888889,
+  "draw_probability": 0.2777777777777778,
+  "home_win_probability": 0.33333333333333337,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Based on the recent five‑match statistics, Estoril Praia has a higher win rate (0.2) and a higher average goals scored (0.2) than Moreirense, who has not won any of their last five matches. The venue averages show a slightly higher average for away goals (1.5) compared to home (1.208). This suggests that the away team is more likely to score and win, while the home team’s recent form is weak. The draw probability is set to 0.25 to reflect the close‑tied‑tournament‑tournament."
+}

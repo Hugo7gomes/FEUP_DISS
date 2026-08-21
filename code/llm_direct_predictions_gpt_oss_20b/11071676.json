@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.202,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.551,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The five‑match form shows Sporting winning 80 % of their games at home with a high goal‑for rate (2.91) and no losses, while Benfica has a 60 % win rate away and a lower goal‑for average (1.81). The news indicates Sporting will field a strong lineup despite a few doubtful players, whereas Benfica’s key players are fit and the squad is considered solid. The venue advantage and recent offensive potency give Sporting a clear edge, but Benfica’s recent away form keeps the draw and away win probabilities non‑negligible."
+}

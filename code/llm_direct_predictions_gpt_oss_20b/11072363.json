@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.302,
+  "draw_probability": 0.395,
+  "home_win_probability": 0.303,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "Both Casa Pia and CD Tondela have identical recent form: no wins in the last five matches, 40 % draws and 60 % losses, with very low goal‑scoring rates (0.12 and 0.16 for Casa Pia, 0.16 and 0.52 for Tondela). The pre‑match news highlights the high stakes for both sides but does not indicate any significant advantage for either team. Given the symmetrical, low‑scoring, and evenly balanced recent performances, the most likely outcome is a draw, with a modest chance of either side breaking the deadlock for a win."
+}

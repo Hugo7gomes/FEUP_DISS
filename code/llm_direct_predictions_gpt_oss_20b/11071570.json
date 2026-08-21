@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Based on the last five matches, Estoril Praia has a 60 % win rate and 1.51 average goals per game, while Vitória SC has a 40 % win rate and 1.02 average goals. The home team also has no draws in the recent five games, indicating a tendency to finish decisively. The away side has a 20 % draw rate and a higher loss rate. These factors point to a higher likelihood of a home victory, with a moderate chance of a draw and a smaller chance of an away win."
+}

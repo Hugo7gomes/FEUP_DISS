@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.2,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show the home side has a 20% win rate and a 60% loss rate, while the visitors have a 20% win rate but a 40% loss rate and a higher 40% draw rate. Goal‑scoring rates are low for both sides, but the visitors have a slightly higher goals‑for rate (0.16 vs 0.08). The overall average goals per match (AGOLSOFR) is 1.61, suggesting a modestly open game. Combining these facts, the match is most likely to end in a draw or an away win, with a smaller chance of a home victory."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.402,
+  "draw_probability": 0.247,
+  "home_win_probability": 0.351,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The last five matches show FC Alverca has not won any game (0% win rate) but has drawn 80% of its games, while AFS has a 20% win rate and 60% loss rate. Goal‑scoring data indicates Alverca scores 0.2 goals per game and concedes 0.24, whereas AFS scores 0.16 and concedes 0.4. These figures suggest AFS has a slightly better offensive and defensive balance, and the high draw rate for Alverca points to a defensive, low‑scoring style. Combining these insights, the model assigns a moderate probability to an away win, a lower probability to a draw, and a slightly lower probability to a home win. The probabilities sum to 1 and each is greater than zero."
+}

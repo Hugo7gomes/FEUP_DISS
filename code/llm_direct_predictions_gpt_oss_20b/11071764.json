@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.1,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.65,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The home team has a 20% win rate and 80% draw rate in their last five matches, with no losses, while the away team has a 0% win rate and 80% loss rate. The venue goal averages also favor the home side. These statistics suggest a strong advantage for the home side, making a home win the most likely outcome."
+}

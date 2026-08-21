@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.28,
+  "draw_probability": 0.34,
+  "home_win_probability": 0.38,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Both teams have identical recent points and win rates (0.4667) and similar goal‑scoring patterns. Arouca’s home goal‑for rate (0.32) slightly exceeds Vitória’s away rate (0.20), while their defensive rates are comparable (0.28 vs 0.24). The venue averages (1.20 vs 1.05) suggest a modest home advantage. The news indicates a competitive match with both sides in good form, supporting a balanced outcome with a slight edge for the home side."
+}

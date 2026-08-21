@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.45,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Based on the last five matches, Moreirense has a 20 % win rate at home and a 60 % draw rate, while CD Tondela has a 40 % win rate away but no draws. The home advantage (AVGH ≈ 1.32 vs. AGVA ≈ 0.75) and the recent 2‑0 win for Moreirense suggest a higher chance of a home win, with draws still plausible. The probabilities reflect these relative strengths and are normalized to sum to 1."
+}

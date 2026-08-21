@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "Based on the recent form, FC Arouca has a higher win rate (0.6) and better goal-scoring (0.36) compared to Casa Pia AC (0.2 win rate, 0.24 goals for). The venue averages show Arouca scoring 1.34 goals per match, while Casa Pia has 1.0. This suggests a stronger offensive performance for the visitors, increasing the likelihood of an away win."
+}

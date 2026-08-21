@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "SC Braga have a 0.8 win rate and 0.2 loss rate over their last five home matches, while Benfica have a 0.6 win rate and no losses in their last five away games. Braga’s recent home form and the fact that the match is played at their ground give them a statistical edge. Benfica’s slightly higher goals‑for and goals‑against rates suggest they can score, but the lack of recent home losses for Braga and the venue advantage tilt the balance toward a home win, with a moderate chance of a draw and a smaller chance of an away win."
+}

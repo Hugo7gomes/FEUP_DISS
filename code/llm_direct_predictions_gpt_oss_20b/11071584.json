@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.05,
+  "draw_probability": 0.101,
+  "home_win_probability": 0.849,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The five‑match data shows Benfica winning 80 % of their recent games, scoring 0.48 goals per match and conceding only 0.12, while Tondela has lost 80 % of its last five, scored only 0.16 and conceded 0.32. The news confirms Benfica’s unbeaten run, recent 4‑2 win over Real Madrid, and a strong squad under Mourinho, whereas Tondela is struggling with three consecutive defeats and no goals in the last three matches. These facts point to a dominant home performance for Benfica, making a home win the most likely outcome."
+}

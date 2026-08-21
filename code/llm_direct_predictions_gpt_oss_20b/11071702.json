@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.55,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "SC Braga’s recent form shows a 0.8 win rate and only 0.2 loss rate in their last five matches, while Vitória SC has a 0.4 win rate and 0.6 loss rate. Braga’s goal‑scoring rate (0.56) also outpaces Vitória’s (0.28). The venue averages (2.0 home goals, 1.07 away goals) favor the home side. These factors point to a higher likelihood of a Braga victory, with a moderate chance of a draw and a smaller chance for Vitória to win."
+}

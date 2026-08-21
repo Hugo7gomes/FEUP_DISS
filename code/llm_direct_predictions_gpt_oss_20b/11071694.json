@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.0,
+  "draw_probability": 0.0,
+  "home_win_probability": 1.0,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The supplied statistics show the away team has zero points in the last five matches and has not won or drawn any of those games, while the home team has a 20% win rate and a 40% draw rate. The venue goal averages also favor the home side. Given these facts, the probability of an away win is effectively zero, and the match is most likely to end in a draw or a home win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.28,
+  "draw_probability": 0.32,
+  "home_win_probability": 0.4,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Both sides have identical points, win, draw and loss rates over their last five matches, but Santa Clara has a slightly higher recent goal‑for rate (0.32 vs 0.24) and a better home‑goal average (1.0 vs 0.875). The pre‑match report also notes Santa Clara’s three‑game winning streak and a new tactical system that has improved competitiveness, giving the home side a modest advantage. The probabilities reflect this small edge while keeping all outcomes possible."
+}

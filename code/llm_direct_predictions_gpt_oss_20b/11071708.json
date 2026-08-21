@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.55,
+  "draw_probability": 0.2,
+  "home_win_probability": 0.25,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away team SC Braga has a higher recent points rate (0.667 vs 0.467) and win rate (0.6 vs 0.4), and their recent goal-scoring and defensive figures (0.24 for, 0.16 against) are better than Santa Clara’s (0.16 for, 0.24 against). These statistics suggest Braga is in stronger form, making an away win the most likely outcome, though a draw remains plausible and a home win is still possible."
+}

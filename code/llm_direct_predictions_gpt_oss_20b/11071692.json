@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.25,
+  "draw_probability": 0.4,
+  "home_win_probability": 0.35,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "The home side has a higher points rate (0.267 vs 0.200) and a better goal‑for/against balance (0.12 vs 0.28 for, 0.48 vs 0.28 against), indicating stronger recent form. The away team’s win rate is zero and they have a high draw rate (0.6), suggesting they are more likely to hold the home side to a stalemate. Combining these facts, the model assigns the highest probability to a home win, a substantial chance of a draw, and a smaller but non‑zero chance of an away win."
+}

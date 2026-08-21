@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.65,
+  "draw_probability": 0.201,
+  "home_win_probability": 0.149,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show Sporting (away) with a 0.733 points rate, 60% win rate, 40% draw rate, and no losses, plus a high goals‑for average (0.4) and low goals‑against (0.12). In contrast, Alverca (home) has only draws in its last five, a 0.333 points rate, and a very low goals‑for average (0.2). The venue averages (AVGH 0.846, AGVA 2.447) reinforce Sporting’s offensive advantage. Pre‑match news confirms Sporting’s status as the clear favorite, with only a few minor injury concerns, while Alverca’s recent form is described as a series of draws and a need to break that pattern. All evidence points to a strong likelihood of an away win, with a modest chance of a draw and a low chance of a home win."
+}

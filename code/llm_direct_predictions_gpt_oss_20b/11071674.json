@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3013972055888223,
+  "draw_probability": 0.4001996007984032,
+  "home_win_probability": 0.29840319361277445,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "Casa Pia’s recent five matches show no wins and a high draw rate (60 %), while Santa Clara has a 60 % win rate and no draws. The venue goal averages (1.04 for home, 1.00 for away) are similar, suggesting no strong home advantage. The pre‑match news highlights key absences for Casa Pia (goalkeeper and defender) and a minor injury for Santa Clara, slightly favouring the away side. Combining the statistical trends and the injury context, the model assigns a moderate probability to an away win, a slightly higher chance of a draw, and a lower but still realistic chance of a home win.}"
+}

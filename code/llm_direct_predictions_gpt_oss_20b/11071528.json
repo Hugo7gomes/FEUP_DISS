@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.5,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Based on the recent five‑match performance, Benfica (away) has a 60 % win rate and 0 % loss rate, while Rio Ave (home) has a 40 % win rate and 40 % loss rate. The average goals scored per match for Benfica is 0.44 and conceded 0.16, compared with Rio Ave’s 0‑point‑rate‑‑………"
+}

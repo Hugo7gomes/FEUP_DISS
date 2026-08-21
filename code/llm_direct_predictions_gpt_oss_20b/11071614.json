@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.45,
+  "draw_probability": 0.25,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away team AFS has a higher draw rate (0.6) and a lower goal‑for rate (0.0) but a better goal‑against rate (0.16) than Gil Vicente, who has a higher goal‑for rate (0.24) but a higher loss rate (0.6). The venue average goals (1.446808 for home, 0.666667 for away) suggest a low‑scoring match. The news indicates key absences for Gil Vicente and a potential lineup change, which could weaken their attack. Thus, the match is likely to end in a draw or an away win, with a higher probability for the away team. The overall probability distribution reflects this."
+}

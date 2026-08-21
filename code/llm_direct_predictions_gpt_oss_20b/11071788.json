@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35000000000000003,
+  "draw_probability": 0.30000000000000004,
+  "home_win_probability": 0.35000000000000003,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The five‑match data show both sides have similar win rates (20% each) but the away team has a higher draw rate (40% vs 20%) and a better points rate (33% vs 27%). Goal‑scoring figures are low for both, with the away side slightly better in goals for (0.20 vs 0.08). The venue averages (0.98 home, 0.88 away) and the overall goal‑difference indicator (1.62) suggest a modestly open game. News indicates the home coach is suspended, which could reduce home advantage, while the away side is in a more relaxed phase. These factors balance the match, leading to a roughly equal chance for home and away wins, with a slightly higher probability for a draw.}"
+}

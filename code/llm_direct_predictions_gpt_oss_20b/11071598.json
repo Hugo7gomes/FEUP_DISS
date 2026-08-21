@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.2497502497502498,
+  "draw_probability": 0.30069930069930073,
+  "home_win_probability": 0.4495504495504496,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "Based on the last‑five performance, both teams have similar win rates (20%) but the away side has a higher draw rate (40%) while the home side has a higher loss rate (60%). The home team’s recent 4‑0 victory and overall better goal‑scoring average (1.5 vs 1.25) give it a slight advantage, while the away team’s recent win over the league leader and a lower goal‑against rate (0.4) keep them competitive. The injury situation for the away side also slightly reduces their edge. Hence a modest home‑team advantage is reflected in the probabilities."
+}

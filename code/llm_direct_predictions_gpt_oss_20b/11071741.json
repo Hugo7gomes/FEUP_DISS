@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.3,
+  "draw_probability": 0.4,
+  "home_win_probability": 0.3,
+  "predicted_class": 1,
+  "predicted_outcome": "draw",
+  "explanation": "Based on the last five matches, both teams have similar points rates (0.267) but Gil Vicente has a higher draw rate (0.8) and a lower loss rate (0.2) compared to Arouca’s 0.6 loss rate. Arouca’s recent defensive improvement is noted, yet their goal‑for rate is slightly higher (1.19 vs 0.95). The balance of recent form and goal averages suggests a fairly even contest, with a slight edge toward a draw."
+}

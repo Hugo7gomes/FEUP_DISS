@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.35,
+  "draw_probability": 0.35,
+  "home_win_probability": 0.3,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The away side has a slightly higher recent goal‑for rate (1.35 vs 1.04) and a better win rate over the last five matches (20% vs 20% but with no draws for the away side). However, the home side boasts a markedly better defensive record (0.20 goals against vs 0.52 for the away side) and a higher points rate in recent fixtures. The venue advantage for Santa Clara, combined with the defensive solidity, tilts the balance modestly toward a home win, while the comparable offensive output and the away team’s recent form keep the draw and away win probabilities significant. Thus, a distribution of 35% for an away win, 35% for a draw, and 30% for a home win reflects the relative strengths and recent performances of both sides.}"
+}

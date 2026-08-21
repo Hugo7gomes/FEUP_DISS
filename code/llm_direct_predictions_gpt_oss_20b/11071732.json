@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.75,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.1,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "SC Braga’s recent form shows a 0.8 win rate and high goal‑for average (0.64), while Nacional has a 0.2 win rate and low goal‑for (0.2). Braga’s defensive solidity (0.16 goals against) contrasts with Nacional’s 0.24. The news indicates several key Nacional players are injured, further weakening their attack. Braga’s confidence after a recent derby win and a strong squad depth also support an away advantage. Thus the odds favor an away win, with a small chance of a draw and a low chance of a home win."
+}

@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.10179640718562874,
+  "draw_probability": 0.15169660678642713,
+  "home_win_probability": 0.7465069860279441,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "SC Braga’s recent form shows a 40 % points rate with 20 % wins and 60 % draws, while Est. Amadora has only a 6.7 % points rate and no wins in the last five matches. Braga’s average goals per game (1.96) far outpaces Amadora’s 0.64, and the venue goal averages reinforce Braga’s offensive advantage. The pre‑match news highlights key absences for Braga but still expects a strong lineup, whereas Amadora must win to stay up, adding pressure. These factors give Braga a clear edge, leading to a high probability of a home win, a moderate chance of a draw, and a low chance of an away win."
+}

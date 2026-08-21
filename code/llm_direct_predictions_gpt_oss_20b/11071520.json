@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.15,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.7000000000000001,
+  "predicted_class": 2,
+  "predicted_outcome": "home win",
+  "explanation": "The five‑match data shows Benfica with a 0.8 win rate and 0.2 draw rate, while Arouca has a 0.4 win rate and 0.6 loss rate. Benfica’s goal‑scoring average (1.83) exceeds Arouca’s (1.28). Recent news indicates Benfica are missing several key defenders and Mourinho is absent, but the squad still retains depth and a strong offensive record. Arouca’s recent form is improving but they remain in the lower part of the table. Overall, the statistical advantage and squad depth favour Benfica, making a home win the most likely outcome, with a smaller chance of a draw or an away win."
+}

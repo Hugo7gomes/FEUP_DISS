@@ -1,0 +1,8 @@
+{
+  "away_win_probability": 0.75,
+  "draw_probability": 0.15,
+  "home_win_probability": 0.1,
+  "predicted_class": 0,
+  "predicted_outcome": "away win",
+  "explanation": "The last‑five data show Sporting winning 80 % of their matches, scoring 0.64 goals per game and conceding only 0.20, while Est. Amadora win only 20 % of games, score 0.28 and concede 0.24. The average goals for Sporting (2.48) far exceed the home average (1.25). News highlights Sporting’s unbeaten run and dominant attack, and the home side’s recent struggles. All evidence points to a strong advantage for the away side."
+}

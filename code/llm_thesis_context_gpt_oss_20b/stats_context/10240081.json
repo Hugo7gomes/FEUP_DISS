@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.3
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.4
+  },
+  "summary": "Both teams have poor recent results with high loss rates and low points. Fatigue and tactical stability are unknown, so neutral. Confidence and form trend are low due to consistent losses. Match stakes are neutral. Home has a slight advantage in recent performance, so match difficulty is marginally lower for them."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 5,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.5,
+    "confidence": 0.8,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.5,
+    "confidence": 0.8,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "summary": "Both teams have identical recent performance metrics: 80% win rate, 20% draw, no losses, high points rate, and low goals conceded. No evidence of fatigue, tactical changes, or declining form. Confidence is high due to consistent results. Match stakes and difficulty are neutral as the fixture is a regular league match with no clear favourite."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.3
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.7
+  },
+  "summary": "Home team has a 26.7% points rate with 20% wins and 60% losses, indicating low form sustainability and confidence. Away team has a 20% points rate, 60% draws, 40% losses, slightly better stability but still no wins. No tactical or stakes data available, so neutral values used. Home is a modest favorite, away a slight underdog."
+}

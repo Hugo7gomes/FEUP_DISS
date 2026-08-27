@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 5,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "All features are set to 0.5 except match_difficulty, which reflects the statistical evidence that the home team is the underdog and the away team is the favorite based on recent win rates and goal statistics."
+}

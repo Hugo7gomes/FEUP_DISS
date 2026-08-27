@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.6,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.3
+  },
+  "away": {
+    "fatigue": 0.4,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.7
+  },
+  "summary": "Home team has higher loss rate and lower win rate, indicating fatigue and lower confidence. Away team shows more balanced results, suggesting better form sustainability and confidence. Tactical stability and match stakes are unknown, set to neutral. Home is slightly favoured, so match difficulty is lower for home and higher for away."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 5,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.5,
+    "confidence": 0.8,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Home team shows strong recent performance with no losses and high points, indicating good form and confidence. Away team has a lower points rate with more draws and losses, suggesting weaker form and confidence. Tactical stability and match stakes are unclear, so neutral values are used. Home is the clear favourite, making the match easier for them and harder for the away side."
+}

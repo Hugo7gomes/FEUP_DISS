@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 7,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.6,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.4,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Home team Benfica shows strong recent points and goal rates, indicating stable form and confidence, while Chaves has lower points and goal output, suggesting weaker form and lower confidence. No tactical or fatigue data available, so neutral values are used. Match stakes are considered neutral. Benfica is the clear favourite, reflected in lower match difficulty for them and higher for Chaves."
+}

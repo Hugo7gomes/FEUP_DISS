@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.8,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "away": {
+    "fatigue": 0.8,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "summary": "Both teams have shown poor recent form with high loss rates and low goal output, indicating low confidence and form sustainability. Tactical stability is unknown, so a neutral value is used. Match stakes are considered neutral, and match difficulty is balanced due to similar performance levels."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.7,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.4
+  },
+  "away": {
+    "fatigue": 0.7,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.6
+  },
+  "summary": "Both sides have low win rates and high draw/loss rates, indicating unstable recent form and low confidence. Fatigue is inferred from the high loss rates. Tactical stability is unknown, so neutral. Match stakes are normal league fixtures. Home team has slightly better defensive record, making them marginally favored; away team is a modest underdog."
+}

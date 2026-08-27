@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "summary": "Based on the last‑5 match statistics, both teams show no clear evidence of fatigue, form stability, tactical changes, confidence shifts, or trend changes. The match stakes are unknown, so a neutral 0.5 is used. Home team has a higher points rate, indicating a slight advantage, so match difficulty is set to 0 for home and 1 for away."
+}

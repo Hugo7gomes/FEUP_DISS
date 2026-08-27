@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "summary": "Both teams exhibit low form stability and confidence, with the home side slightly more fatigued and under greater match difficulty. Tactical stability and match stakes are indeterminate due to lack of data."
+}

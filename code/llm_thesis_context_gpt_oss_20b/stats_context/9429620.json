@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 8,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 0.5,
+    "confidence": 0.8,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 0.5,
+    "confidence": 1.0,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Home shows strong recent win rate but no losses, indicating stable form; away has perfect record, suggesting even higher confidence. Tactical stability and stakes are unclear, so neutral values are used. Home is the underdog based on comparative stats, hence higher difficulty score."
+}

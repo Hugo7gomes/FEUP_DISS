@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "summary": "Both teams have identical points and win rates over the last five matches, indicating similar recent performance. The away side has a higher goals‑for rate, suggesting a slight offensive advantage, while the home side has a lower goals‑for rate, making them the underdog in this fixture. No specific data on fatigue, tactical changes, confidence, or match stakes is available, so neutral values are assigned."
+}

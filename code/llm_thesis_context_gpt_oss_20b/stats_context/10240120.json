@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.3
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.7
+  },
+  "summary": "All features are set to 0.5 unless the supplied statistics provide a clear indication. Fatigue, confidence, form sustainability, tactical stability, form trend, and match stakes lack specific evidence, so they default to 0.5. Match difficulty is inferred from the relative points rates: the home team has a slightly higher points rate (0.4 vs 0.2667), suggesting a modest home advantage, hence 0.3 for home and 0.7 for away."
+}

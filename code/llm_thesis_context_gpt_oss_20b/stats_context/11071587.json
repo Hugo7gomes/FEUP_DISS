@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 7,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.9,
+    "tactical_stability": 0.5,
+    "confidence": 1.0,
+    "form_trend": 1.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "summary": "The contextual prior reflects FC Porto’s dominant recent form and high confidence, while Casa Pia AC shows moderate form and lower confidence. Fatigue, tactical stability, and match stakes are indeterminate, so 0.5 is used. Match difficulty is set to 0.0 for the favourite and 1.0 for the underdog."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 5,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.6,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Home side shows better recent points and win rates, indicating higher confidence and form sustainability. Away side has low points and win rates, suggesting lower confidence and form sustainability. Both teams lack tactical stability data, so neutral values are used. Match stakes are neutral. Home is the favourite, away the underdog, reflected in match difficulty values."
+}

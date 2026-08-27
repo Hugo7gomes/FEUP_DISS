@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 0.5,
+    "confidence": 1.0,
+    "form_trend": 1.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.0,
+    "tactical_stability": 0.5,
+    "confidence": 0.0,
+    "form_trend": 0.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Both teams have identical fatigue, tactical stability, and match stakes. Home side shows perfect recent form and confidence, while away side has poor recent results and low confidence. The match difficulty reflects the home side’s strong advantage."
+}

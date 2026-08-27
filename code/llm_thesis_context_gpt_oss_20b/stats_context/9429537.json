@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.5,
+    "confidence": 0.8,
+    "form_trend": 0.6,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Home team Benfica shows strong recent points and win rates, indicating stable form and high confidence, while Portimonense’s low points and high loss rate suggest weaker form and lower confidence. Both teams lack specific tactical or fatigue data, so neutral values are used. The match stakes are considered average, and Benfica is the clear favourite, making Portimonense the underdog."
+}

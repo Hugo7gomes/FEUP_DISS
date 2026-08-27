@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.3,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.3
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.7
+  },
+  "summary": "Home team shows low points and high loss rate indicating poor form and low confidence; away team has higher draw rate and better defensive record suggesting moderate confidence and stability. Tactical stability and match stakes are unknown, set to neutral. Match difficulty leans slightly in favor of home based on goal‑for advantage, but away’s defense gives them a modest edge."
+}

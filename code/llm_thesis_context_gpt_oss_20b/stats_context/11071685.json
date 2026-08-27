@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 8,
+  "home": {
+    "fatigue": 1.0,
+    "form_sustainability": 0.1,
+    "tactical_stability": 0.1,
+    "confidence": 0.1,
+    "form_trend": 0.2,
+    "match_stakes": 0.8,
+    "match_difficulty": 0.8
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "summary": "}?analysis to=assistant?commentary?final?commentary?analysis?comment?analysis??????We need to produce JSON object with features for home and away. Must not reveal match result. Use 0-1 values. Use 0.5 when evidence absent. Use only supplied stats. We have stats: last5 points, win, draw, loss, goals for, against. We need to infer features: fatigue, form_sustainability, tactical_stability, confidence, form_trend, match_stakes, match_difficulty. We must use only supplied stats. Let's analyze each feature for home and away based on stats. We need to interpret what each feature means. We have no direct info about fatigue, but maybe we can infer from recent performance: high loss rate indicates fatigue? But we can't assume. We can use 0.5 if ambiguous. But we can use some logic: For home: last5 points rate 0.066667 (i.e., 0.0667 points per game? Actually points rate maybe average points per game? 0.0667? That seems low. But maybe it's points per match? Actually 0.0667 points per match? That "
+}

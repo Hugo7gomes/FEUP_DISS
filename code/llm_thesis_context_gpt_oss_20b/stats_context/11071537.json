@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.5,
+    "confidence": 0.8,
+    "form_trend": 0.8,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "summary": "Home team shows low recent points and high loss rate, indicating poor form and low confidence; away team has high points, win rate, and low loss rate, suggesting strong form and confidence. Both teams lack tactical or fatigue data, so neutral values are used. Match stakes are neutral as it is the season opener. Home is the underdog based on recent performance, while away is the favorite."
+}

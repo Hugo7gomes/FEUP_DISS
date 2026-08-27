@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Based on the last‑5 match statistics, the home side shows lower points and goal rates, indicating a weaker recent performance, while the away side has higher points, win, and goal rates, suggesting better form. No specific data on fatigue, tactical changes, confidence, or trend, so neutral values are used. The match stakes are considered neutral. The home side is the underdog, hence a higher difficulty score for home and lower for away."
+}

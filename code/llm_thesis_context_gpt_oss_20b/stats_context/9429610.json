@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.1,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.8,
+    "confidence": 0.1,
+    "form_trend": 0.8,
+    "match_stakes": 0.1,
+    "match_difficulty": 0.1
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "summary": "}?} The user wants JSON only. The assistant must produce only JSON. The user wants contextual prior. We need to produce JSON object with features for home and away. Must not mention match result. Use 0.5 when evidence absent. Use definitions. We have historical stats: home last5 points rate 0.466667, win 0.4, draw 0.2, loss 0.4, goals for 0.36, against 0.32. Away last5 points 0, win 0, draw 0, loss 1, goals for 0.04, against 0.28. Also average goals home 2.0, away 1.0, AGOLSOFR 1.5. We need to compute features: fatigue, form_sustainability, tactical_stability, confidence, form_trend, match_stakes, match_difficulty. Use only supplied stats. We need to interpret. For fatigue: 0 fully rested; 1 severely fatigued. We have no info about fatigue. So 0.5. For form_sustainability: stable vs erratic. We can look at points rate and win/draw/loss rates. Home has 0.4667 points rate, 0.4 win, 0.2 draw, 0.4 loss. That seems somewhat balanced. Away has 0 points, 0 win, 0 draw, 1 loss. That is very er"
+}

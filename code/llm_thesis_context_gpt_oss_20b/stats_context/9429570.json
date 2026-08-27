@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.6,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.4,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Home team shows higher loss rate and lower goal output, indicating fatigue and low confidence. Away team has better win rate and goal stats, suggesting higher confidence. Tactical stability and form sustainability are unclear, set to neutral. Match stakes are unknown, set to neutral. Home is the underdog, away the favorite."
+}

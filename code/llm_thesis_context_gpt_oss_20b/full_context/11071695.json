@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 6,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.7,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.4
+  },
+  "summary": "Nacional’s coach remains confident and maintains a stable 4‑3‑3 setup, boosting confidence and tactical stability. Arouca’s coach may tweak the lineup but keeps the same tactical plan, leaving stability unchanged. No evidence of fatigue or form trend changes for either side. Home side is the underdog, raising match difficulty to 1.0, while away side is slightly favored, lowering difficulty to 0.4."
+}

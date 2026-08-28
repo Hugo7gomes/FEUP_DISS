@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.0,
+    "tactical_stability": 0.5,
+    "confidence": 0.0,
+    "form_trend": 0.0,
+    "match_stakes": 0.8,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.0,
+    "tactical_stability": 0.5,
+    "confidence": 0.0,
+    "form_trend": 0.0,
+    "match_stakes": 0.8,
+    "match_difficulty": 0.0
+  },
+  "summary": "Both teams are in poor recent form, with Farense showing a nine-game winless streak and Boavista only three wins in twenty. Confidence and form sustainability are low for both. The match is highly important for both sides, raising stakes. No evidence of fatigue, tactical changes, or significant confidence boosts. The home side remains the underdog."
+}

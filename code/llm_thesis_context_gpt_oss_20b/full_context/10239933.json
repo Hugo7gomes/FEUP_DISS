@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.7,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Home team Moreirense shows a recent decline with five games without a win, indicating lower form sustainability, confidence, and a sharp negative trend. Away team Farense has only two defeats in nine games, suggesting improved form sustainability, confidence, and a positive trend. No evidence of fatigue or tactical disruption for either side; match stakes remain neutral. Home is still considered the underdog, while away is the favourite."
+}

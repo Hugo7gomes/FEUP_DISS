@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 7,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.5,
+    "confidence": 0.8,
+    "form_trend": 0.7,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.3
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.5,
+    "confidence": 0.8,
+    "form_trend": 0.7,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.7
+  },
+  "summary": "Both sides have strong recent win rates and low loss rates, indicating stable form and confidence. Fatigue and tactical stability are unclear, so neutral values are used. The match is a regular league fixture, so stakes are moderate. Home team has a slightly higher goals‑for rate but also a higher goals‑against rate, making them a modest favourite, while the away side is a mild underdog."
+}

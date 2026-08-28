@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.3,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.7,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.7,
+    "confidence": 0.4,
+    "form_trend": 0.2,
+    "match_stakes": 0.4,
+    "match_difficulty": 1.0
+  },
+  "summary": "Benfica shows some tactical uncertainty due to possible rotation, but maintains confidence and high stakes. Moreirense appears less stable in form, yet keeps a solid tactical setup and moderate confidence, facing a high difficulty as the away underdog."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.7,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.7,
+    "match_difficulty": 0.3
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.4,
+    "confidence": 0.3,
+    "form_trend": 0.2,
+    "match_stakes": 0.7,
+    "match_difficulty": 0.7
+  },
+  "summary": "Home side shows recent tactical stability and modest confidence from a 2‑win, 1‑draw, 1‑loss run, slightly better form sustainability and a higher match stake. Away side has lower stability, confidence and form sustainability, a recent decline trend, and is the underdog with higher match difficulty."
+}

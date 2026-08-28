@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.6,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "summary": "Home team Casa Pia has a recent record of 3 wins and 2 losses in the last five matches, indicating a moderately stable form (0.6) and a slight positive trend (0.6). The coach emphasizes maintaining a balanced structure, supporting a confidence level of 0.6. Away team Famalicão has 3 draws and 2 losses, reflecting low form sustainability (0.2) and a flat trend (0.2). The manager cites the current season as the best yet, justifying a confidence of 0.6. Both teams are tied on points, giving a moderate match stakes (0.5). Home is the stronger side, hence a higher match difficulty (0.8) for the away side (0.2). No evidence of fatigue or tactical upheaval was found for either side."
+}

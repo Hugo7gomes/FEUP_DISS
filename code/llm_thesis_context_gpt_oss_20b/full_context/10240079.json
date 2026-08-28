@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 8,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 0.5,
+    "confidence": 1.0,
+    "form_trend": 1.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.0,
+    "tactical_stability": 0.5,
+    "confidence": 0.0,
+    "form_trend": 0.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "summary": "Benfica’s lineup may see minor adjustments but overall tactical stability and confidence remain high; Farense remains an underdog with low confidence and no evidence of fatigue or form improvement."
+}

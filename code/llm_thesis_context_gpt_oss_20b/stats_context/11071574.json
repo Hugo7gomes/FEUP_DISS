@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Home team has a 40% points rate with 60% loss rate, indicating moderate instability; away team has 20% points and 80% loss rate, showing higher instability. No tactical or stakes data available, so neutral values used. Confidence is neutral for home, lower for away due to poorer recent results. Match difficulty reflects home as favourite (0.2) and away as underdog (0.8)."
+}

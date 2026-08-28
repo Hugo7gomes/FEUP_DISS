@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Both sides show limited recent success with more losses than wins, indicating low confidence and a slight downward trend. Home team has a marginally better points rate, suggesting a slight advantage in difficulty. No tactical or fatigue data available, so neutral values are used."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 5,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.3,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.9,
+    "tactical_stability": 0.5,
+    "confidence": 0.9,
+    "form_trend": 0.9,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.1
+  },
+  "summary": "Only tactical stability for the home team was adjusted from 0.5 to 0.3 based on evidence of a recent tactical change by the coach."
+}

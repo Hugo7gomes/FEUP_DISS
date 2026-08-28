@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.7
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.3,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.3
+  },
+  "summary": "Home shows many draws and no wins, indicating low confidence and unstable form; away has a few wins but high loss rate, suggesting moderate confidence but declining trend. Tactical stability and stakes are unclear, so neutral values are used. Home is the underdog, away the favorite."
+}

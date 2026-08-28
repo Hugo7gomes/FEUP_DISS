@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 8,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.8,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.8,
+    "match_difficulty": 1.0
+  },
+  "summary": "No evidence of fatigue or tactical changes; both teams remain stable and confident. The derby is highly important, raising match stakes. Home side is the clear favourite, making away the underdog."
+}

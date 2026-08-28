@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.6,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.0,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "summary": "No article evidence contradicts or updates the prior statistics for either team; all feature values remain as per the statistical prior."
+}

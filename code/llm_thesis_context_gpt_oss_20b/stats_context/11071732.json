@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 0.5,
+    "confidence": 0.8,
+    "form_trend": 0.8,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Home team shows low recent points and goal rates, indicating poor form and possible decline. Away team has high points, win rate, and goal output, suggesting strong, improving form. No data on fatigue, tactical changes, or stakes, so neutral values are used."
+}

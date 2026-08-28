@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.4,
+    "confidence": 0.4,
+    "form_trend": 0.2,
+    "match_stakes": 0.7,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.3,
+    "match_stakes": 0.4,
+    "match_difficulty": 0.8
+  },
+  "summary": "Braga shows recent decline with two defeats and high goals conceded, lowering form sustainability, confidence, and trend, but stakes are high to maintain fourth place. Farense has modest form, stable tactics, moderate confidence, and is an underdog, increasing match difficulty."
+}

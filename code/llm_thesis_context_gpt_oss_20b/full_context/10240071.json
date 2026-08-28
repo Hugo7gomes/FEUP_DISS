@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.0,
+    "tactical_stability": 0.5,
+    "confidence": 0.0,
+    "form_trend": 0.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Boavista is in a sharp decline with seven straight losses and no recent goals, indicating low form sustainability and a flat form trend. Santa Clara shows a more stable recent record, with a positive trend and consistent performance, but no clear evidence of a significant morale boost or tactical overhaul."
+}

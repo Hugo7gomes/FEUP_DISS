@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.7,
+    "confidence": 0.8,
+    "form_trend": 0.8,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Estoril shows a recent decline in results (four games without a win) suggesting a lower form_trend, while Braga has maintained a strong run (four games unbeaten) indicating higher confidence and form_trend. No explicit fatigue or tactical changes are reported for either side. The home side remains the underdog, and the away side the favorite."
+}

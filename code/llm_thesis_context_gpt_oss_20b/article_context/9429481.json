@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.1,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.4,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Casa Pia’s recent 4‑game losing streak, goal drought and poor home record lower confidence, sustainability and trend; Boavista’s similar slump, missing key players and squad uncertainty slightly reduce confidence, sustainability, trend and tactical stability. No evidence on fatigue or stakes; match difficulty remains home underdog, away favourite."
+}

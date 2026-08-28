@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.3,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "summary": "No explicit evidence to modify any feature from the prior."
+}

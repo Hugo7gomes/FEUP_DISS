@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.3,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.8,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "away": {
+    "fatigue": 0.4,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "summary": "Moreirense appears fresher with no recent cup matches, showing a 5‑game winning streak indicating stable form and rising confidence. FC Famalicão has a mixed recent record but remains relatively rested, with stable form and confidence. No tactical changes or significant morale shifts reported for either side."
+}

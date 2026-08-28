@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 6,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.5,
+    "confidence": 0.8,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Home team faces injury issues but no clear fatigue spike; confidence remains moderate. Away team shows strong recent form and high confidence, with no change to other metrics."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 6,
+  "home": {
+    "fatigue": 0.7,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.6,
+    "confidence": 0.6,
+    "form_trend": 0.6,
+    "match_stakes": 0.6,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.6,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.4,
+    "match_difficulty": 0.8
+  },
+  "summary": "Benfica shows signs of fatigue from a tight schedule but maintains stable form, tactics, and confidence after recent wins. Casa Pia has improved stability under new coach, remains moderately confident, with a mixed form trend and higher match difficulty as underdogs."
+}

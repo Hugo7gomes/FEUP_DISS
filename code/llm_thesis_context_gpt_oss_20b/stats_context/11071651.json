@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "summary": "Based on the last‑five match statistics, Gil Vicente shows a higher points and win rate, better goal‑for and goal‑against ratios, and a lower loss rate than CD Tondela. No specific data on fatigue, tactical changes, confidence, or recent form trend is available, so neutral values (0.5) are assigned. The match is considered a moderately important fixture (0.5). Gil Vicente is the clear favourite, reflected in a higher match_difficulty score for the home side (0.8) and a lower score for the away side (0.2)."
+}

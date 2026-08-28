@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.4
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.6
+  },
+  "summary": "Home confidence raised to 0.7 due to reported \"total confidence\" and consolidated lineup; tactical stability remains 0.5 as lineup changes are minor. Away features unchanged; underdog status keeps difficulty at 0.6."
+}

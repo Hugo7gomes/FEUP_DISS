@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 8,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 0.3,
+    "confidence": 1.0,
+    "form_trend": 0.8,
+    "match_stakes": 0.9,
+    "match_difficulty": 0.1
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.6,
+    "confidence": 0.7,
+    "form_trend": 0.8,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Sporting faces key absences (Hjulmand, Esgaio, etc.) lowering tactical stability but remains confident and in good form; Vitória has recent strong results, moderate confidence, and is the underdog."
+}

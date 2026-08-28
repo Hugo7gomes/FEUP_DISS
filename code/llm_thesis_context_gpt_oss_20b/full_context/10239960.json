@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.8,
+    "confidence": 0.7,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.6
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.4
+  },
+  "summary": "Home tactical stability and confidence boosted by stable 3-4-3 setup; away confidence modest, slight edge in recent form; home slightly underdog based on recent results."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 5,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 1.0,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.5,
+    "match_stakes": 0.0,
+    "match_difficulty": 0.0
+  },
+  "summary": "Only match_stakes for home and match_difficulty for home were updated based on explicit evidence that Boavista faces high stakes to avoid play‑off and is the favourite over Vizela. All other features remain at their prior values."
+}

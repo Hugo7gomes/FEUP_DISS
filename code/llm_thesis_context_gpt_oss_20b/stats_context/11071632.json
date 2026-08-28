@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Home team has a high loss rate and low points in recent matches, indicating unstable form and low confidence. Away team also shows erratic results with a high loss rate, but their goals against suggest they are more vulnerable. Both teams lack clear tactical stability data, so neutral values are used. Stakes are moderate for both sides. Home is the stronger favourite, giving them a lower match difficulty score, while away is the underdog, receiving a higher difficulty score."
+}

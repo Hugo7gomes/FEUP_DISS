@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 8,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.7,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.7,
+    "match_stakes": 0.7,
+    "match_difficulty": 0.0
+  },
+  "summary": "Coates injury noted but no clear fatigue impact; recent losses for Sporting suggest no major confidence drop; Porto’s recent wins and stable form raise confidence and form trend; match stakes high for both as title leaders; Sporting remains underdog."
+}

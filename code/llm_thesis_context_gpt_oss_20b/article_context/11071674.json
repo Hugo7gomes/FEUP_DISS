@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.0,
+    "tactical_stability": 0.5,
+    "confidence": 0.0,
+    "form_trend": 0.0,
+    "match_stakes": 1.0,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 1.0,
+    "form_trend": 0.5,
+    "match_stakes": 1.0,
+    "match_difficulty": 0.0
+  },
+  "summary": "Casa Pia are in a poor run with no wins in six games, showing erratic form, declining trend, low confidence, and high stakes as a relegation battle. Santa Clara have a slightly better recent run with three wins and two draws, stable form, improving trend, high confidence, and also high stakes, but are the favourites."
+}

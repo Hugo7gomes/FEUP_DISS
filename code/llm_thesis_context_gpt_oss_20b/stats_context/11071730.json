@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.7,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.3,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Home shows higher win/draw rates and lower loss rate, indicating better form and confidence. Away has high loss rate and no wins, suggesting lower confidence and form trend. No data on fatigue, tactical stability, or stakes, so neutral values used. Match difficulty reflects home advantage."
+}

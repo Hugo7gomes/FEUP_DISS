@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.0,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.0,
+    "confidence": 0.5,
+    "form_trend": 0.0,
+    "match_stakes": 1.0,
+    "match_difficulty": 0.8
+  },
+  "summary": "No changes to fatigue, form_sustainability, confidence, form_trend (away), match_stakes (home), or match_difficulty. Tactical stability lowered for both teams due to reported potential changes. Away form_trend set to 0.0 reflecting recent decline. Away match_stakes set to 1.0 reflecting European qualification pressure."
+}

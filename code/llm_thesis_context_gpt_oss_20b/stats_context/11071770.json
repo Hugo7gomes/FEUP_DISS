@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "summary": "}analysis to=assistantcommentary 1=???>We need to produce JSON object with features for home and away. Must not mention match result. Use 0.5 when evidence absent. We have stats: points, win/draw/loss rates, goals for/against. We need to infer features: fatigue, form_sustainability, tactical_stability, confidence, form_trend, match_stakes, match_difficulty. Use only supplied stats. We can derive some: form_sustainability: stable if rates consistent? Hard. Use 0.5. Fatigue: maybe based on recent matches? Not enough. Use 0.5. Confidence: maybe based on win rate? Home win rate 0, away win 0.4. Could set confidence higher for away? But ambiguous. Use 0.5. Form_trend: maybe improvement? Not enough. Use 0.5. Match_stakes: no info. Use 0.5. Match_difficulty: maybe compare points rates: home 0.133 vs away 0.467. So away stronger, home underdog. So match_difficulty for home: 1 (underdog). For away: 0 (favorite). But definition: match_difficulty: 0 team is strong favourite; 1 team is strong unde"
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.3
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.7
+  },
+  "summary": "Home team has a higher loss rate (60%) and lower win/draw rates, indicating lower confidence. Away team has a higher draw rate (40%) and lower loss rate (40%), suggesting slightly better stability. No data on tactical changes or match stakes, so neutral values are used. Home team is a modest favorite based on higher average goals (1.5 vs 1.25)."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 6,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Based on the last five matches, the home side has a higher points and win rate, indicating a more stable and confident form, while the away side shows lower consistency and higher loss rate. Tactical stability and match stakes are uncertain, so neutral values are used. The home team is the clear favourite, reflected in a low match difficulty score, whereas the away team is the underdog with a higher difficulty score."
+}

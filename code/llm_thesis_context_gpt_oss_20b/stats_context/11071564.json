@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 6,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 0.5,
+    "confidence": 1.0,
+    "form_trend": 1.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.7
+  },
+  "summary": "Home team shows perfect recent points and win record, indicating high form and confidence, but fatigue and tactical stability are unknown. Away team has a high draw rate and moderate points, suggesting stable but unremarkable form; match difficulty leans toward underdog status."
+}

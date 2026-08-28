@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.6,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.4,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Home team AFS shows recent losses and high underdog status; away team Estoril Praia has stable form and confidence, but recent winless streak suggests slight decline. No new fatigue or tactical changes reported."
+}

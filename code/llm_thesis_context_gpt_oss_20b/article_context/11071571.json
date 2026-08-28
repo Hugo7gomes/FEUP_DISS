@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 7,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.5,
+    "confidence": 0.8,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.4,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Only the home confidence value was updated from 0.7 to 0.8 based on explicit evidence of high confidence after a recent win."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.7,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "summary": "Home team shows physical issues and mixed recent results, indicating moderate fatigue, low form sustainability, and moderate confidence. Away team has a poor recent run with no wins in six games, low form sustainability, and high match difficulty as underdog."
+}

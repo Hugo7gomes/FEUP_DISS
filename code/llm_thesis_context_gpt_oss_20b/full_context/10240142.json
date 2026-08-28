@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 5,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.7,
+    "match_difficulty": 0.3
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.7,
+    "match_difficulty": 0.7
+  },
+  "summary": "Both teams face a decisive survival clash; Farense remains the favorite with stable form, while Boavista’s new coach Stuart Baxter has injected confidence, though the side remains the underdog."
+}

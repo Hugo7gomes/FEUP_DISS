@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.4,
+    "confidence": 0.6,
+    "form_trend": 0.0,
+    "match_stakes": 0.1,
+    "match_difficulty": 0.7
+  },
+  "away": {
+    "fatigue": 0.7,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.8,
+    "confidence": 0.8,
+    "form_trend": 1.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.3
+  },
+  "summary": "Arouca’s recent four‑game losing streak and expected rotation suggest lower form sustainability, tactical stability, confidence, and a sharp decline in form trend, while they remain underdogs. Braga’s congested schedule indicates higher fatigue, but their strong recent results and stable tactics give them higher form sustainability, confidence, and a positive form trend, with them being the favorites."
+}

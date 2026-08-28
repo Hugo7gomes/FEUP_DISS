@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Boavista maintains a stable tactical setup (4-5-1) with no major lineup changes, keeping fatigue and form sustainability at prior levels. Their confidence remains modest (0.3) despite an urgent need for points. Estoril shows a slight tactical tweak (possible 4-3-1-2) but overall stability is preserved; confidence stays low (0.2) with a strong underdog status (0.8). No new evidence alters fatigue, form trend, or match stakes for either side."
+}

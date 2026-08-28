@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 6,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 1.0,
+    "confidence": 1.0,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.0,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.6
+  },
+  "summary": "Only tactical stability for home increased to 1 due to unchanged 4x3x3 formation; away tactical stability decreased to 0 because of potential lineup changes. Confidence for home raised to 1 from coach’s optimism. All other features remain at their prior values."
+}

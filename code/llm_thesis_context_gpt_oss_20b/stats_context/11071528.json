@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 5,
+  "home": {
+    "fatigue": 0.0,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.8,
+    "confidence": 0.5,
+    "form_trend": 1.0,
+    "match_stakes": 0.8,
+    "match_difficulty": 0.8
+  },
+  "away": {
+    "fatigue": 0.0,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "summary": "}?} The user wants a JSON object with contextual prior features for home and away. Must not reveal match result. Use only supplied stats. We need to compute each feature from 0 to 1. Use 0.5 when evidence absent or ambiguous. We have stats: points rate, win/draw/loss rates, goals for/against rates, matches available. Also AVGH, AGVA, AGOLSOFR. We need to derive features: fatigue, form_sustainability, tactical_stability, confidence, form_trend, match_stakes, match_difficulty. We must use only supplied stats. We need to interpret these stats to assign values. Let's think: fatigue: 0 fully rested; 1 severely fatigued. We have no info about fatigue. So 0.5. form_sustainability: 0 erratic; 1 stable. We can look at last5 points rate, win/draw/loss rates. For home: points rate 0.466667, win 0.4, draw 0.2, loss 0.4. For away: points 0.733333, win 0.6, draw 0.4, loss 0.0. The away team has no losses in last 5, stable. So away form_sustainability maybe high, say 0.8. Home has losses 0.4, so less"
+}

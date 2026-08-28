@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.0,
+    "tactical_stability": 1.0,
+    "confidence": 1.0,
+    "form_trend": 1.0,
+    "match_stakes": 1.0,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 1.0,
+    "confidence": 1.0,
+    "form_trend": 1.0,
+    "match_stakes": 1.0,
+    "match_difficulty": 1.0
+  },
+  "summary": "All changes are based on explicit evidence from the current_build_up article dated 2025-04-05. No other articles provide relevant transient information."
+}

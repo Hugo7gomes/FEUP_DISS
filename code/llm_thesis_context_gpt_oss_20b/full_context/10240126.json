@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.0,
+    "tactical_stability": 0.5,
+    "confidence": 0.0,
+    "form_trend": 0.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 0.5,
+    "confidence": 1.0,
+    "form_trend": 1.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Arouca’s recent five matches show a sharp decline in performance (0 points, 0 wins, 0.4 draws, 0.6 losses) and low confidence, while Benfica has maintained a perfect record with high confidence and a strong upward trend. Both teams are expected to keep their current lineups, indicating tactical stability. Arouca is the clear underdog, whereas Benfica is the favourite."
+}

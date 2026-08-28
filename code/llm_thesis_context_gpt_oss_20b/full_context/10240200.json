@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.7,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Arouca’s recent 1‑1‑4 record suggests a decline in form trend, while Gil Vicente’s 3‑game unbeaten run indicates improving form trend. No evidence of fatigue, tactical changes, or confidence shifts beyond the prior. Match stakes remain neutral; Arouca is the underdog, Gil Vicente the favorite."
+}

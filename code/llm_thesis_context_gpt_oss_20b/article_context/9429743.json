@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.0,
+    "form_trend": 0.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Home side Estrela da Amadora shows a sharp recent decline in results (no wins in eight games, no goals in three), indicating low confidence and a negative form trend. No evidence of fatigue, tactical changes, or stakes beyond the normal. Away side Gil Vicente has no evidence of fatigue or morale issues; their form trend and confidence remain neutral. Match difficulty remains as per prior: home underdog, away favourite."
+}

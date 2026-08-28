@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 5,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "summary": "Home team SC Braga shows a solid recent points rate (0.667) and win rate (0.6) indicating stable form and positive confidence. Away team Estoril Praia has zero points and 100% loss rate in last five, reflecting low confidence. No tactical or fatigue data available, so neutral values used. Match stakes are normal for a league fixture. Home is a clear favourite, away an underdog."
+}

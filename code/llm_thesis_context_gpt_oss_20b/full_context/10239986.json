@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 8,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 0.5,
+    "confidence": 1.0,
+    "form_trend": 1.0,
+    "match_stakes": 1.0,
+    "match_difficulty": 0.5
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 0.5,
+    "confidence": 1.0,
+    "form_trend": 1.0,
+    "match_stakes": 1.0,
+    "match_difficulty": 0.5
+  },
+  "summary": "Both teams have maintained perfect win streaks over the last five matches, indicating strong form and confidence. No evidence of fatigue or tactical upheaval. The fixture is highly consequential, raising stakes for both sides. Home advantage is balanced, keeping difficulty neutral."
+}

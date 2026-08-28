@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.0,
+    "match_stakes": 1.0,
+    "match_difficulty": 1.0
+  },
+  "summary": "Portimonense’s recent 3 draws and 2 losses suggest a decline in form trend, and the club’s emphasis on avoiding play‑off relegation indicates high match stakes. No explicit evidence alters fatigue, tactical stability, confidence, or form sustainability for either side. Farense’s situation remains neutral with no change to match difficulty or stakes."
+}

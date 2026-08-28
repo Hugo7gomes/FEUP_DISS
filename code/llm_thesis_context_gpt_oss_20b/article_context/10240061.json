@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 6,
+  "home": {
+    "fatigue": 0.7,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.3,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.5,
+    "confidence": 0.8,
+    "form_trend": 0.7,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Adjusted fatigue, confidence, and form trend for Sporting; adjusted form trend for Estoril based on injury and recent performance evidence."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 5,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.4,
+    "confidence": 0.3,
+    "form_trend": 0.0,
+    "match_stakes": 0.7,
+    "match_difficulty": 0.6
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.6,
+    "confidence": 0.6,
+    "form_trend": 0.3,
+    "match_stakes": 0.7,
+    "match_difficulty": 0.4
+  },
+  "summary": "Casa Pia shows recent decline and low confidence after three straight losses, with some tactical instability. Rio Ave has modest confidence after a win but overall low form sustainability and a slight decline trend. Both teams face significant stakes with a 7‑point gap, but Casa Pia is the slight underdog based on recent performance."
+}

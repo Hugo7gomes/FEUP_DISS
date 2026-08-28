@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.1,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.1,
+    "tactical_stability": 0.5,
+    "confidence": 0.1,
+    "form_trend": 0.1,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Home team Boavista shows unstable recent form (no wins in last 4, 1 win in 8) and a slight decline trend, but remains the favorite. Away team Arouca has a very poor recent record (all losses in last 5, no wins in 10) indicating low confidence and form sustainability, and is the clear underdog."
+}

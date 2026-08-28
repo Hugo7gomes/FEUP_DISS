@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 7,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.3,
+    "confidence": 0.5,
+    "form_trend": 0.0,
+    "match_stakes": 0.8,
+    "match_difficulty": 0.8
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.8,
+    "match_difficulty": 0.2
+  },
+  "summary": "Chaves faces lineup changes and a poor recent run, lowering tactical stability and form trend, while Porto has minor lineup tweaks but maintains confidence and a strong form trend. Both teams have high stakes for the match, with Chaves as underdog and Porto as favourite."
+}

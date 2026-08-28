@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 6,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Home team Vitória SC has shown a strong recent run with four wins in the last five matches, indicating stable form and confidence, but no clear evidence of fatigue or tactical changes. Away team FC Porto suffered a heavy defeat to Estoril and has mixed recent results, suggesting stable form but no definitive shift in confidence or fatigue. Both teams maintain their prior difficulty ratings, with Vitória SC as favorites and FC Porto as underdogs."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "summary": "Estoril’s coach expresses confidence but recent results (two draws, two losses) suggest low form sustainability and no change in fatigue or tactical stability. Nacional’s coach also shows confidence; recent oscillation (win then two losses) indicates moderate form sustainability but no clear trend. No evidence of fatigue or tactical disruption for either side. Match stakes remain moderate, with Estoril as underdogs and Nacional slightly more balanced."
+}

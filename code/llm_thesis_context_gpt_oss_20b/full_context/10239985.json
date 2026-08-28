@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 7,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "summary": "Benfica, the league leader, faces Moreirense, a lower‑table side. Recent form shows Benfica with a 40% points rate over the last five matches, while Moreirense has a 20% points rate. No significant injuries or tactical changes reported. Both teams are in current build‑up phase with no evidence of fatigue or morale swings. Benfica remains the clear favourite, Moreirense the underdog."
+}

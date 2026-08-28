@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 5,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.6,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Estrela Amadora shows signs of instability and low confidence, with recent winless run and squad changes. Benfica displays higher confidence after a Champions League win, slight form improvement, and remains the favourite."
+}

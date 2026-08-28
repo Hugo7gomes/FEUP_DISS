@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.6,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "summary": "Home side lost key player Sidny Cabral but maintains tactical stability; confidence slightly above neutral due to recent win. Away side missing Ricardo Horta yet coach emphasizes focus; recent win rate suggests a positive form trend. Home is underdog based on goal stats, away is favourite. No evidence of fatigue or major tactical changes for either side."
+}

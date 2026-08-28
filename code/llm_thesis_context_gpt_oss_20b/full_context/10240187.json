@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 6,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.2,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.6,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Rio Ave’s recent 5‑match record (1W‑1D‑7L) indicates low confidence, poor form sustainability and a sharp decline, while Est. Amadora’s 2W‑0D‑3L record suggests better stability and confidence. No evidence of fatigue or tactical changes for either side. The home side is the underdog based on points and goal rates."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 1.0,
+    "tactical_stability": 1.0,
+    "confidence": 0.5,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.5,
+    "confidence": 1.0,
+    "form_trend": 1.0,
+    "match_stakes": 1.0,
+    "match_difficulty": 0.0
+  },
+  "summary": "Home: Rio Ave shows stable tactical setup (5x2x3 unchanged) and consistent home form, raising form_sustainability and tactical_stability to 1. Away: SC Braga’s four consecutive wins and positive momentum raise confidence and form_trend to 1, and the match is deemed important, raising match_stakes to 1. No other features have explicit evidence, so they retain prior values."
+}

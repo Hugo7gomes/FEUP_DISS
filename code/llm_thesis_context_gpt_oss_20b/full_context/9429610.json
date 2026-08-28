@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.1,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.8,
+    "confidence": 0.1,
+    "form_trend": 0.8,
+    "match_stakes": 0.1,
+    "match_difficulty": 0.1
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "summary": "Farense has recently broken a three‑game winless run with a 3‑4 victory, suggesting a modest positive trend and stable tactics, while Arouca remains in a five‑match losing streak with minimal goal output, indicating a sharp decline in form, low confidence, and unstable sustainability."
+}

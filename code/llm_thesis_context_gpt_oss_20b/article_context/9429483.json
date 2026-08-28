@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "article_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.0,
+    "match_stakes": 1.0,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.0,
+    "match_stakes": 1.0,
+    "match_difficulty": 1.0
+  },
+  "summary": "Both teams have suffered four straight defeats, indicating a sharp recent decline in form (form_trend=0). Their current league positions are precarious, raising the competitive stakes of the match (match_stakes=1). No explicit evidence of fatigue, tactical changes, confidence shifts, or form sustainability was found, so those remain at neutral 0.5. The home side’s historical advantage does not alter the prior match_difficulty, while the away side remains a strong underdog (match_difficulty=1)."
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.4,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.3
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.6,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.6
+  },
+  "summary": "Santa Clara shows recent inconsistency with two losses and no goals, slightly lowering form trend. Vitória SC has two consecutive wins, boosting their form sustainability and trend. Confidence remains moderate for both, with a modest lift for Vitória SC. Match stakes unchanged; home advantage keeps Santa Clara’s difficulty lower, while Vitória SC’s difficulty slightly reduced due to recent form."
+}

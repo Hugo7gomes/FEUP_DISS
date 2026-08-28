@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.3,
+    "form_trend": 0.2,
+    "match_stakes": 0.6,
+    "match_difficulty": 0.6
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.4,
+    "match_stakes": 0.6,
+    "match_difficulty": 0.4
+  },
+  "summary": "AFS recent poor results and single win in last five suggest low confidence and form sustainability; FC Famalicão’s consistent draws indicate stable form and confidence. No evidence of fatigue or tactical changes for either side. Match stakes moderate due to 4‑point gap; home side is underdog, away side favoured."
+}

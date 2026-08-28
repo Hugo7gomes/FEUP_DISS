@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.8,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.7,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.4,
+    "form_trend": 0.7,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "summary": "Estoril Praia are on a strong seven-game unbeaten run with five wins, showing stable form and confidence. Rio Ave have improved from 14th to 10th, not losing in the last five, indicating a positive trend, though they remain underdogs. No significant fatigue or tactical upheaval reported for either side."
+}

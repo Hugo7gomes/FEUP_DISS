@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "stats_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.45,
+    "form_trend": 0.5,
+    "match_stakes": 0.7,
+    "match_difficulty": 0.7
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.4,
+    "tactical_stability": 0.5,
+    "confidence": 0.55,
+    "form_trend": 0.5,
+    "match_stakes": 0.7,
+    "match_difficulty": 0.3
+  },
+  "summary": "Home has higher loss rate and lower points, indicating less stable form and lower confidence. Away shows slightly better points and win rate, suggesting marginally better form and confidence. Tactical stability and fatigue are unknown, so neutral. Match stakes are high for both as a late-season league fixture. Home is the underdog based on recent performance, while away is the favorite."
+}

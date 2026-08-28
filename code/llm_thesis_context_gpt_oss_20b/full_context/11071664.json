@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.6,
+    "confidence": 0.7,
+    "form_trend": 0.7,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.4
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.6,
+    "confidence": 0.7,
+    "form_trend": 0.7,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.6
+  },
+  "summary": "Santa Clara shows recent win streak and stable tactics, modest fatigue, confidence and form trend up. Rio Ave has improved after early losses, new 4-2-3-1 stable, confidence up, form trend up, moderate fatigue, higher match difficulty as underdog."
+}

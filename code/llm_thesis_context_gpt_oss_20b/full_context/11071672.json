@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.0,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.8
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.6,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "summary": "Nacional faces a squad with several key absences and a recent decline in results, lowering confidence and indicating a likely underdog position. FC Alverca, with a stronger recent record and stable lineup, maintains higher confidence and is viewed as the favourite."
+}

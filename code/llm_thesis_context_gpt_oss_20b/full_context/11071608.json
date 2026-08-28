@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 3,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.8,
+    "confidence": 0.7,
+    "form_trend": 0.6,
+    "match_stakes": 0.6,
+    "match_difficulty": 0.5
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.6,
+    "tactical_stability": 0.7,
+    "confidence": 0.6,
+    "form_trend": 0.6,
+    "match_stakes": 0.6,
+    "match_difficulty": 0.55
+  },
+  "summary": "Home team shows stronger recent form, stable tactics, and higher confidence; away team has modest improvement and stable tactics but slightly lower confidence and marginal underdog status."
+}

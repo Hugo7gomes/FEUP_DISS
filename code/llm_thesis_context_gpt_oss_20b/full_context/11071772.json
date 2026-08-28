@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 7,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.7,
+    "confidence": 0.8,
+    "form_trend": 0.7,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.2
+  },
+  "away": {
+    "fatigue": 0.7,
+    "form_sustainability": 0.7,
+    "tactical_stability": 0.7,
+    "confidence": 0.8,
+    "form_trend": 0.7,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.5
+  },
+  "summary": "SC Braga enjoys a week of rest versus Sporting’s recent game against Porto, suggesting lower fatigue and higher tactical stability for Braga. Sporting’s recent match indicates higher fatigue and slightly lower match difficulty. Confidence, form sustainability, form trend, and match stakes remain consistent with prior values."
+}

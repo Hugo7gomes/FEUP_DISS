@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 4,
+  "home": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.5,
+    "form_trend": 0.0,
+    "match_stakes": 0.7,
+    "match_difficulty": 0.0
+  },
+  "away": {
+    "fatigue": 0.5,
+    "form_sustainability": 0.5,
+    "tactical_stability": 0.5,
+    "confidence": 0.2,
+    "form_trend": 0.0,
+    "match_stakes": 0.7,
+    "match_difficulty": 1.0
+  },
+  "summary": "Home: recent 4-game winless run suggests a decline in form trend, but no clear evidence of fatigue or tactical upheaval; confidence remains neutral. Away: new coach signals ambition but team’s 8-game winless streak indicates low confidence and a sharp decline in form trend; underdog status confirmed by prior statistics."
+}

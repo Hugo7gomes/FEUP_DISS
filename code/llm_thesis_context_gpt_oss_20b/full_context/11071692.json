@@ -1,0 +1,24 @@
+{
+  "config_version": "2026-08-27-v1-team-context",
+  "variant": "full_context",
+  "article_count": 2,
+  "home": {
+    "fatigue": 0.7,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.6,
+    "form_trend": 0.5,
+    "match_stakes": 0.5,
+    "match_difficulty": 1.0
+  },
+  "away": {
+    "fatigue": 0.7,
+    "form_sustainability": 0.3,
+    "tactical_stability": 0.5,
+    "confidence": 0.7,
+    "form_trend": 0.2,
+    "match_stakes": 0.5,
+    "match_difficulty": 0.0
+  },
+  "summary": "Home side shows signs of fatigue and inconsistent recent form, yet coach confidence is moderate. Away side also fatigued with poor recent results, but manager expresses higher confidence. Both teams have stable tactics and similar stakes; home is the clear underdog based on recent performance."
+}

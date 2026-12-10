@@ -22,7 +22,7 @@ const response = await fetch(endpoint, {
   method: "POST",
   headers: {
     "Content-Type": "multipart/form-data",
-    'x-api-key': "[REDACTED]",
+    'x-api-key': process.env.IAEDU_API_KEY,
   },
   body: formData,
 });
